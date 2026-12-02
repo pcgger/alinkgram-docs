@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "ALinkgram Notes",
+  "description": "Notes on ALinkgram, an unofficial third-party Telegram client for iPhone.",
+  "sidebar": [
+    {
+      "group": "Notes",
+      "pages": [
+        {
+          "title": "Introduction",
+          "href": "/"
+        },
+        {
+          "title": "Try it alongside the official app",
+          "href": "/you-can-try-alinkgram-without-giving-up-the-official-telegram-app"
+        },
+        {
+          "title": "Video and 3D tools",
+          "href": "/short-video-jobs-and-3d-file-conversions-that-stay-in-the-tab"
+        }
+      ]
+    }
+  ]
+}
