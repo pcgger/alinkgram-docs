@@ -11,32 +11,40 @@
           "href": "/"
         },
         {
-          "title": "Try it alongside the official app",
-          "href": "/you-can-try-alinkgram-without-giving-up-the-official-telegram-app"
+          "title": "ALinkgram does not provide the NAS: you bring your own storage",
+          "href": "/alinkgram-does-not-provide-the-nas-you-bring-your-own-storage"
         },
         {
-          "title": "Video and 3D tools",
-          "href": "/short-video-jobs-and-3d-file-conversions-that-stay-in-the-tab"
-        },
-        {
-          "title": "How to send a useful report",
-          "href": "/how-to-send-a-useful-question-or-bug-report-about-alinkgram"
-        },
-        {
-          "title": "Signing and filling PDFs",
-          "href": "/signing-filling-and-cropping-a-pdf-in-the-browser"
-        },
-        {
-          "title": "NAS auto-saving while the app is running",
-          "href": "/nas-auto-saving-in-alinkgram-only-runs-while-the-app-is-running"
-        },
-        {
-          "title": "Filters and official sponsored messages",
+          "title": "ALinkgram's filters do not block official Telegram sponsored messages",
           "href": "/alinkgrams-filters-do-not-block-official-telegram-sponsored-messages"
         },
         {
-          "title": "You bring your own NAS",
-          "href": "/alinkgram-does-not-provide-the-nas-you-bring-your-own-storage"
+          "title": "Auto-saving to a NAS and deleting the phone copy are separate options in ALinkgram",
+          "href": "/auto-saving-to-a-nas-and-deleting-the-phone-copy-are-separate-options-in-alinkgram"
+        },
+        {
+          "title": "How to send a useful question or bug report about ALinkgram",
+          "href": "/how-to-send-a-useful-question-or-bug-report-about-alinkgram"
+        },
+        {
+          "title": "NAS auto-saving in ALinkgram only runs while the app is running",
+          "href": "/nas-auto-saving-in-alinkgram-only-runs-while-the-app-is-running"
+        },
+        {
+          "title": "Short video jobs and 3D file conversions that stay in the tab",
+          "href": "/short-video-jobs-and-3d-file-conversions-that-stay-in-the-tab"
+        },
+        {
+          "title": "Signing, filling and cropping a PDF in the browser",
+          "href": "/signing-filling-and-cropping-a-pdf-in-the-browser"
+        },
+        {
+          "title": "What a second ALinkgram install can show, and what the official app will not",
+          "href": "/what-a-second-alinkgram-install-can-show-and-what-the-official-app-will-not"
+        },
+        {
+          "title": "You can try ALinkgram without giving up the official Telegram app",
+          "href": "/you-can-try-alinkgram-without-giving-up-the-official-telegram-app"
         }
       ]
     }
