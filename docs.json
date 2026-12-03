@@ -25,6 +25,10 @@
         {
           "title": "Signing and filling PDFs",
           "href": "/signing-filling-and-cropping-a-pdf-in-the-browser"
+        },
+        {
+          "title": "NAS auto-saving while the app is running",
+          "href": "/nas-auto-saving-in-alinkgram-only-runs-while-the-app-is-running"
         }
       ]
     }
