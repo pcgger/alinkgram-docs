@@ -7,10 +7,6 @@
       "group": "Notes",
       "pages": [
         {
-          "title": "Introduction",
-          "href": "/"
-        },
-        {
           "title": "ALinkgram does not provide the NAS: you bring your own storage",
           "href": "/alinkgram-does-not-provide-the-nas-you-bring-your-own-storage"
         },
@@ -31,6 +27,10 @@
           "href": "/counting-words-reading-time-and-top-keywords-in-the-alink-tools-browser-tab"
         },
         {
+          "title": "Finding the right tool in ALink Tools: search, categories, and the note about what runs in your browser",
+          "href": "/finding-the-right-tool-in-alink-tools-search-categories-and-the-note-about-what-runs-in-your-browser"
+        },
+        {
           "title": "Hashing a file or comparing two texts in the ALink Tools browser tab",
           "href": "/hashing-a-file-or-comparing-two-texts-in-the-alink-tools-browser-tab"
         },
@@ -41,6 +41,10 @@
         {
           "title": "How to send a useful question or bug report about ALinkgram",
           "href": "/how-to-send-a-useful-question-or-bug-report-about-alinkgram"
+        },
+        {
+          "title": "Introduction",
+          "href": "/"
         },
         {
           "title": "NAS auto-saving in ALinkgram only runs while the app is running",
