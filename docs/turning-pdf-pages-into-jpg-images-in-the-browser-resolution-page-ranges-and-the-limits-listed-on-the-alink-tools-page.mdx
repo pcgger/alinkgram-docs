@@ -1,0 +1,16 @@
+---
+title: Turning PDF pages into JPG images in the browser: resolution, page ranges and the limits listed on the ALink Tools page
+description: A short public note on the PDF to JPG Converter in ALink Tools.
+---
+
+Sometimes a PDF page has to become a picture, for a slide, a chat message or a form that only takes images. The PDF to JPG Converter in ALink Tools does it in the browser, and the page is open about its limits.
+
+You add a PDF, optionally type the pages you want, such as 1-3, 7, and pick a resolution. The page says 150 DPI suits screens and documents, while 300 DPI suits printing, and that at 150 DPI an A4 page comes out at about 1240 by 1754 pixels. You can download each JPG or all pages as a ZIP, named like your-file-page-01.jpg.
+
+Rendering uses pdf.js on your device, and the page says files are not uploaded. A few limits are listed under a Limits heading. JPG is lossy and has no transparency, so pages are rendered on white. Rare PDF features, such as some blend modes, unusual fonts and XFA forms, may look slightly different from Adobe Acrobat. Very large pages are rendered at lower resolution to stay under the browser's canvas limit of about 16 megapixels, and the page tells you when that happens. Password-protected PDFs must be unlocked first.
+
+There is also practical advice. High resolutions on long documents make big files and take time, so on phones convert fewer pages at a time. And for pages with small text or line art, the page suggests the PDF to PNG tool for crisper, lossless images.
+
+My habit is to convert one page first, zoom in and check that small text is readable, then do the rest at the same setting. If a page looks different from how it appears in your usual reader, that is the pdf.js note at work.
+
+The page is at [tools.alinkgram.com/pdf-to-jpg](https://tools.alinkgram.com/pdf-to-jpg/), and the full tool list is at [tools.alinkgram.com](https://tools.alinkgram.com). No account is needed.

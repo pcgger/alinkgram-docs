@@ -1,0 +1,18 @@
+---
+title: Fixing sideways pages in a scanned PDF: how Rotate PDF in ALink Tools works, and what it does not carry over
+description: A short public note on Rotate PDF in ALink Tools.
+---
+
+Scanners sometimes return a few pages upside down or sideways, and the rest are fine. The Rotate PDF page in ALink Tools fixes only the pages that need it, in the browser.
+
+You add a PDF and thumbnails of every page appear. You can rotate a single page with the arrows on its thumbnail, use the Rotate all buttons, or type a range such as 2, 5-7 and apply it. Rotation is in 90 degree steps, with 180 degrees available by repeating, and then you save the rotated PDF.
+
+The page explains how: it changes each page's rotation flag in the PDF itself, so the result opens rotated in every reader, and nothing is re-compressed. If a page was already rotated, your change is added on top of the existing rotation. Text, links and image quality stay the same because content is copied as it is.
+
+The limits are listed under a Limits heading and are worth reading. Pages are copied into a new PDF, so bookmarks, form-field logic and digital signatures are not carried over, and a signed PDF loses its signature when changed. Password-protected PDFs must be unlocked first. And thumbnails are rendered on your device, so very long PDFs of 1,000 pages or more can be slow on phones.
+
+The page says everything happens in your browser and the file is not uploaded.
+
+Practical advice: keep the original if the PDF is signed, because the saved copy will not carry the signature. For ordinary scans, look at the thumbnails before saving and check the last page as well, since mistakes tend to hide at the end of a long document.
+
+The page is at [tools.alinkgram.com/rotate-pdf](https://tools.alinkgram.com/rotate-pdf/), and the full tool list is at [tools.alinkgram.com](https://tools.alinkgram.com). No account is needed.
