@@ -1,0 +1,18 @@
+---
+title: Reading a broken JSON payload: what the JSON Formatter in ALink Tools tells you about line, column and strictness
+description: A short public note on the JSON Formatter page in ALink Tools.
+---
+
+When an API response or a config file refuses to parse, the error message is often less helpful than it should be. A good formatter turns that into a specific place to look. The JSON Formatter page in ALink Tools is described as a tool to beautify, minify, sort keys and catch syntax errors inside your browser.
+
+The first useful detail is strictness. The page says it validates against RFC 8259, which means double-quoted keys and strings, and no trailing commas or comments. Those are exactly the things that slip in when someone copies a JavaScript object or a commented config into a JSON field. According to the page's FAQ, when the input has one of those problems, the validator points to the line and column.
+
+The second detail is the stats. The page says it reports payload byte size, nesting depth, and top-level key or array counts. That helps when you are trying to understand an unfamiliar payload quickly, or checking whether a response is much bigger than you expected.
+
+Third, formatting choices. You can pick 2 spaces, 4 spaces or tabs, or minify to remove extra whitespace. There is also a sort keys option, which the page says alphabetizes object property names recursively while leaving array order alone. That is handy before comparing two payloads, because it removes differences that are only about key order.
+
+Then privacy, which is the reason many people look for a browser tool in the first place. The page says parsing, formatting, sorting and validation run in your browser's JavaScript engine and that nothing is sent over the network or logged. It also offers a button to load a local .json file instead of pasting. As always, treat that as the site's description: if a payload contains real secrets, it is still wise to remove them first.
+
+A simple routine: paste the payload, read the line and column of the first error, fix that one thing, and run it again. Fixing the first error often clears several later ones.
+
+The page is at [tools.alinkgram.com/json-formatter](https://tools.alinkgram.com/json-formatter/), and the full list of tools is at [tools.alinkgram.com](https://tools.alinkgram.com). It is free to open, and the page does not ask you to create an account.
