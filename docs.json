@@ -67,6 +67,10 @@
           "href": "/nas-auto-saving-in-alinkgram-only-runs-while-the-app-is-running"
         },
         {
+          "title": "Pulling two signed pages out of a forty-page PDF: the Split PDF modes in ALink Tools and what stays intact",
+          "href": "/pulling-two-signed-pages-out-of-a-forty-page-pdf-the-split-pdf-modes-in-alink-tools-and-what-stays-intact"
+        },
+        {
           "title": "Reading a broken JSON payload: what the JSON Formatter in ALink Tools tells you about line, column and strictness",
           "href": "/reading-a-broken-json-payload-what-the-json-formatter-in-alink-tools-tells-you-about-line-column-and-strictness"
         },
@@ -77,6 +81,10 @@
         {
           "title": "Short video jobs and 3D file conversions that stay in the tab",
           "href": "/short-video-jobs-and-3d-file-conversions-that-stay-in-the-tab"
+        },
+        {
+          "title": "Shrinking a scanned PDF in the browser: Auto, Downscale Pages and Lossless Structure Cleanup in Compress PDF from ALink Tools",
+          "href": "/shrinking-a-scanned-pdf-in-the-browser-auto-downscale-pages-and-lossless-structure-cleanup-in-compress-pdf-from-alink-tools"
         },
         {
           "title": "Signing, filling and cropping a PDF in the browser",
