@@ -1,0 +1,18 @@
+---
+title: Getting a photo under 100 KB for an upload form: how Compress Image to 100KB in ALink Tools reaches the limit
+description: A short public note on Compress Image to 100KB in ALink Tools.
+---
+
+Application portals love tiny limits, and a phone photo is often several megabytes. The Compress Image to 100KB page in ALink Tools is built for that one job, and its page describes the method clearly.
+
+Instead of asking you to guess a quality slider, the tool encodes the image at different JPEG or WebP quality levels and keeps the highest quality whose file is at or below your target. The page says this takes six or seven quick encodes per image. If even a low quality is still too large, it scales the picture down a little and repeats, so you get the largest picture that fits rather than an over-compressed one.
+
+The target is editable. The page says 100 KB is preset, but you can type another number, for example 98 KB if a portal is strict about rounding. Sizes are counted as 1 KB equals 1,024 bytes, matching Windows and most upload forms, so a result is at most 102,400 bytes. If a site counts kilobytes as 1,000 bytes, the page suggests aiming for 97 KB to be safe. There is also a separate 50 KB page that uses the same engine.
+
+Some limits from the FAQ. PNG is lossless and has no quality dial, so hitting an exact size is not reliable; JPG is the default output and WebP is available if the destination accepts it. Transparent areas in PNGs are filled with white. An image that is already under the limit comes back unchanged. And if a portal still rejects the file, the problem may be dimensions or the file extension rather than the byte count, in which case the Image Resizer is the next step.
+
+The page says nothing is uploaded and the tool runs in your browser, with batch and ZIP download available. Each result shows its final size, quality and dimensions, which is useful for checking before you submit a form.
+
+I would still open the result and look at it, particularly for ID or signature photos where fine detail matters.
+
+Try it at [tools.alinkgram.com/compress-image-to-100kb](https://tools.alinkgram.com/compress-image-to-100kb/). The full list is at [tools.alinkgram.com](https://tools.alinkgram.com).

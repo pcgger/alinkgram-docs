@@ -1,0 +1,18 @@
+---
+title: Converting iPhone HEIC photos to JPG in the browser with ALink Tools: what stays on your device and what to expect
+description: A short public note on the HEIC to JPG Converter in ALink Tools.
+---
+
+Anyone who has emailed an iPhone photo to a Windows laptop knows the problem: the file is HEIC, and the receiving program does not open it. The HEIC to JPG Converter in ALink Tools handles this in the browser, and its page explains how.
+
+According to the page, the converter bundles a WebAssembly HEIF decoder inside the page. Decoding runs on your own processor and memory, and the FAQ says your photos are not uploaded to a server. You choose JPG or PNG, set a quality level, drop in one or more .heic or .heif files, and download the results one by one or as a ZIP.
+
+Two details are worth knowing. First, file size. The FAQ explains that HEIC stores similar detail in roughly half the bytes of JPEG, so a high-quality JPG can come out larger than the original. It suggests that lowering quality to about 80 to 85 percent keeps the files compact, while 90 to 95 percent preserves more detail at a bigger size.
+
+Second, batches. The page says very large photos or long batches depend on your browser tab's memory, and that converting 10 to 30 photos at a time works most reliably on phones and laptops. If a tab struggles, split the job into smaller groups.
+
+There are also things the converter does not do. For Live Photos it converts the main still frame only; the paired video clip is not included. And because the pictures are re-encoded in the browser, the page says camera EXIF metadata is stripped by default. That can be a feature if you share photos publicly, but it matters if you rely on dates or locations in the metadata. The site also has a separate EXIF remover for existing JPEGs.
+
+My habit is to convert a single photo first, open it on the target computer, and only then process the whole batch. That catches a wrong quality setting before it costs time.
+
+The page is at [tools.alinkgram.com/heic-to-jpg](https://tools.alinkgram.com/heic-to-jpg/), and the full list of tools is at [tools.alinkgram.com](https://tools.alinkgram.com). No account is needed.
