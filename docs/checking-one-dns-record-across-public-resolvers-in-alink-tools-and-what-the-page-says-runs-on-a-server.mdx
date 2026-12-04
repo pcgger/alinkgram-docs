@@ -1,0 +1,18 @@
+---
+title: Checking one DNS record across public resolvers in ALink Tools, and what the page says runs on a server
+description: A short public note on comparing DNS records across public resolvers in ALink Tools.
+---
+
+When a DNS change seems to work on your laptop but not for someone else, the first question is usually whether different resolvers are giving different answers. ALink Tools has several browser pages for that kind of check. This note covers what the pages are described as doing, and one detail about where the work happens.
+
+The DNS Lookup page is at [tools.alinkgram.com/dns-lookup](https://tools.alinkgram.com/dns-lookup/). Next to it there is a DNS propagation page at [tools.alinkgram.com/dns-propagation](https://tools.alinkgram.com/dns-propagation/). The tool list describes the propagation check as comparing a DNS record across 12 public DNS resolvers at once. That is useful when you changed a record and want to see whether the old value is still being returned somewhere.
+
+The list also has related pages for narrower jobs. A DKIM checker looks at DKIM DNS records by selector or probes common selectors and inspects key strength. A DMARC checker looks at _dmarc records, policy enforcement, alignment and reporting addresses. A DNSSEC checker looks at DS and DNSKEY records and the resolver validation status. A reverse DNS page checks PTR records for an IPv4 or IPv6 address and verifies forward-confirmed reverse DNS.
+
+Here is the detail worth knowing. ALink Tools says most file tools work in your browser. But the site description is explicit that public DNS, Whois and SSL checks use its server. That makes sense: a browser tab cannot query a list of public resolvers on its own. So these pages are different from, say, an image or PDF page, where the file stays in the tab. For a DNS check you type a hostname, not a file, and that hostname is sent for the lookup.
+
+A reasonable routine: make the record change, wait a little, run the propagation page, and compare the answers. If one resolver still shows the old value, wait for the old time-to-live to pass before you change anything again. Do not take one lookup as final. Results can differ from moment to moment, and a page like this shows a snapshot.
+
+The pages are free to open and do not ask you to create an account, as far as the site describes. If something looks wrong, check it with a second method as well.
+
+ALink Tools is part of the ALink family of apps. The family site is [https://alinkgram.com](https://alinkgram.com/), and the tools are at [https://tools.alinkgram.com](https://tools.alinkgram.com). The ALinkgram client is an unofficial third-party Telegram client for iPhone, not affiliated with Telegram, and is on the [App Store](https://apps.apple.com/us/app/alinkgram/id6834787235).
