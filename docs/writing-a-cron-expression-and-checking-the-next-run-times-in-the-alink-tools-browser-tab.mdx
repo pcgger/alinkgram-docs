@@ -1,0 +1,22 @@
+---
+title: Writing a cron expression and checking the next run times in the ALink Tools browser tab
+description: A short public note on writing a cron expression and checking next runs in ALink Tools.
+---
+
+A cron expression is five short fields that are easy to mistype and hard to read back. The Cron Generator at [tools.alinkgram.com](https://tools.alinkgram.com/cron-generator/) is a browser page for writing one and checking what it means before you put it anywhere that matters.
+
+The page accepts the usual five fields, which are minute, hour, day of month, month, and day of week. It also accepts a six-field form with a leading seconds field. Names such as JAN and MON work. You can use the field helpers or type an expression directly, for example a quarter-hourly schedule on weekdays during office hours.
+
+Two outputs are useful. The first is a plain-English reading of the expression, which the page produces with an open-source library called cronstrue. The second is a list of upcoming run times, up to 20, shown in UTC or in your computer's time zone. Reading the sentence tells you what you wrote, and reading the dates tells you what it will do.
+
+The page is clear about its limits. It follows Unix cron, so it does not support Quartz or Spring characters such as L, W and #, and it has no year field. Next runs are only listed inside a five-year window. An impossible date such as 31 February produces no runs. One detail trips people up: when both day of month and day of week are restricted, Unix cron matches if either one matches, and the page follows that rule.
+
+Time zones deserve care. Local-time results follow your device's time zone and daylight-saving rules, so they can differ from a server in another zone. If you need a schedule that stays stable across daylight-saving changes, the page suggests using UTC. It also notes that the explanation may read an unusual expression slightly differently from your scheduler, so always confirm the next-run list.
+
+The page does not install a crontab and does not talk to a scheduler. It is a calculator, nothing more. On privacy, the site says everything runs in your browser tab and nothing you type is sent to a server. Other systems use their own variants, such as a leading extra field, so check the documentation of whatever will run the job.
+
+If you work with schedules often, the page also lets you copy the expression or download it as a text file.
+
+More ALink software is listed on [alinkgram.com](https://alinkgram.com/). Questions can go to support@alinkgram.com or the contact page on the tools site.
+
+*Disclosure: I work on ALink software, including ALink Tools.*
