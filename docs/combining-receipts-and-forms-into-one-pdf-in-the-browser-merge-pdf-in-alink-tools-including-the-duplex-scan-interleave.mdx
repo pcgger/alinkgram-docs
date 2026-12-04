@@ -1,0 +1,20 @@
+---
+title: Combining receipts and forms into one PDF in the browser: Merge PDF in ALink Tools, including the duplex scan interleave
+description: A short public note on Merge PDF in ALink Tools.
+---
+
+Putting several PDFs into one file is a task people usually hand to an upload site. The Merge PDF page in ALink Tools does it in the browser tab, and a couple of its details are worth knowing.
+
+The basic steps from the page: add two or more PDF files, reorder them with the Up and Down buttons, set an output filename, and merge. The merged file keeps the exact top-to-bottom order shown in the list, and page counts are shown before you merge.
+
+Under the hood, the page says each PDF is read in browser memory with pdf-lib and every page object is copied intact into a new document. That means text stays selectable and vector charts stay sharp, since pages are not turned into images. The page says there is no artificial page cap, though very large files depend on your browser tab's memory.
+
+Two limits are stated clearly. Encrypted or owner-locked PDFs have to be unlocked first, for example by printing to an unencrypted PDF, before they can be merged. And, as always with browser tools, a huge multi-hundred-megabyte file may strain a phone.
+
+The page also has a Duplex scan interleave section. If you scanned a double-sided stack in two passes, one PDF with the odd pages 1, 3, 5 and another with the even pages 2, 4, 6, it can interleave them, and each side has a Reverse order option for scanners that return the back pages in the opposite order. I have only read the description rather than tested it on a real stack, so try it with a short document first.
+
+On privacy, the page says documents are not uploaded or stored, which matters for bank statements and contracts.
+
+A habit I like: name the output file clearly, open it and scroll through before sending, and keep the originals until you are sure.
+
+The page is at [tools.alinkgram.com/merge-pdf](https://tools.alinkgram.com/merge-pdf/), and the list of tools is at [tools.alinkgram.com](https://tools.alinkgram.com). No account is needed.

@@ -1,0 +1,18 @@
+---
+title: Checking what a photo reveals before you post it: the EXIF & Metadata Remover in ALink Tools, step by step
+description: A short public note on the EXIF and Metadata Remover in ALink Tools.
+---
+
+Phone photos carry more than pixels. The EXIF & Metadata Remover in ALink Tools lets you see what a picture contains and strip it before sharing, and the page explains what it covers.
+
+According to the page, smartphones embed GPS coordinates, device models and exact timestamps in JPEG files, and phone and camera photos can also hold lens details, software versions and embedded thumbnails. The page warns that messaging apps, marketplaces, forums and email attachments often forward the original file untouched, so removing the data yourself is the safer habit.
+
+The workflow has three steps: add JPG, PNG or WebP photos, review the number of detected EXIF tags and highlights for each image, then download the cleaned files singly or as a ZIP. The tool re-scans each JPEG after cleaning and shows the count of tags before removal versus remaining afterwards, which is a handy way to confirm the job was done.
+
+For JPEG files, the page says it removes EXIF, XMP, IPTC and comment segments at the container level without re-compressing the pixels, so quality is unchanged by default. PNG and WebP images are re-encoded through the browser's canvas to drop their metadata chunks. There is also an optional checkbox to re-encode JPEG pixels, which strips colour profiles and bakes in rotation; the page suggests using it only if you want that.
+
+On privacy, the page says all inspection and removal happen in your browser and photos are never uploaded, which is the point of the exercise.
+
+A habit I would suggest: clean a copy rather than your only original, check the tag count shown after cleaning, and remember that a picture can still reveal a location by what is in it, such as a street sign or a window view. Metadata removal does not cover that.
+
+The page is at [tools.alinkgram.com/exif-remover](https://tools.alinkgram.com/exif-remover/), and the full list of tools is at [tools.alinkgram.com](https://tools.alinkgram.com). No account is needed.
