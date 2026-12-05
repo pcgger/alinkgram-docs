@@ -1,0 +1,31 @@
+---
+title: First ten minutes in the ALink Apps terminal: built-in commands worth trying before you bring your own programs
+description: A short tour of the built-in mksh and toybox commands in the ALink Apps terminal, and what they tell you about the environment.
+---
+
+ALink Apps puts a Linux terminal on iPhone and iPad. Before copying in your own programs, spend a few minutes with what is already there. This note uses only what the App Store listing and product page say, plus ordinary shell usage.
+
+## What the terminal starts with
+
+The shell is mksh, and the commands come from toybox, about 240 standard ones. There is no package manager, so this fixed set, plus the arm64 programs you bring in through the Files app, is what you work with.
+
+## A short tour
+
+1. `pwd` and `ls -la` to see where you start and what is in your folder.
+2. `echo hello > a.txt`, then `cat a.txt`, to make a small file to practise on.
+3. `grep`, `sed` and `awk` on that file. Most everyday text work in scripts is some mix of these three.
+4. `tar` to pack and unpack a folder.
+5. `vi a.txt` to edit. The key row above the keyboard supplies Esc, Tab, Ctrl and the arrows.
+6. `toybox` on its own prints the commands it provides, so you can see the whole set.
+
+## What the tour tells you
+
+- It is a command-line environment. There is no graphical Linux desktop.
+- Programs are interpreted, so they run slower than on a Linux machine.
+- Because glibc 2.39 and libstdc++ are included, ordinary arm64 Linux programs, statically linked or linked against glibc, start without rebuilding. That is the next step.
+
+## Where to get it
+
+ALink Apps is on the App Store (Developer Tools, iPhone and iPad, iOS 15 or later): [ALink Apps](https://apps.apple.com/us/app/alink-apps/id6838159719). Product page: [alinkgram.com/apps](https://alinkgram.com/apps/). The Linux platform is free; the Android app platform, on iPhone only, is an optional in-app purchase. Questions: support@alinkgram.com.
+
+Linux is a registered trademark of Linus Torvalds. Android is a trademark of Google LLC. ALink Apps is not affiliated with or endorsed by Linus Torvalds, the Linux Foundation or Google.
