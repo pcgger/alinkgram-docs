@@ -1,0 +1,20 @@
+---
+title: Splitting a network into subnets on paper first: how I would use the Subnet Calculator in ALink Tools to check my work
+description: A short public note on the Subnet Calculator in ALink Tools.
+---
+
+Subnetting is easier to get right when you do a rough plan on paper and then confirm the numbers with a calculator. ALink Tools has a Subnet Calculator page, and this note describes a way to use it as a checker. I do not describe the page's exact fields, so look at it for what it offers.
+
+Start with the plan. List the groups of devices you want to separate, for example laptops, a guest network, cameras and a lab. Next to each, write roughly how many addresses you need now and how many you might need later. Leave generous room, because renumbering is more annoying than wasting a few addresses.
+
+Pick a private range that does not collide with anything you use. Home routers often default to a common private range, and a VPN you connect to may use another, so overlapping ranges are a classic cause of confusing connection problems. Choose something different if you can.
+
+Now size each subnet. Each step of the prefix length halves or doubles the number of addresses, and in a typical IPv4 subnet two addresses are not usable for hosts, the network address and the broadcast address. Work out the prefix on paper, then enter the network and prefix into the calculator and compare the range, the mask and the host count with your own numbers. If they differ, your arithmetic or your assumption about the prefix is off, and it is better to find out now.
+
+Check the edges. Confirm the first and last usable addresses, and decide which address will be the gateway. Many people use the first usable address, but it is a convention, not a rule.
+
+Write the final plan in one table: name, network and prefix, gateway, and notes. Keep it with your router configuration.
+
+Two limits. A calculator confirms arithmetic, not design, so it will not tell you whether a plan suits your devices or firewall rules. And I have not verified every edge case such as very small prefixes, so check unusual cases against your equipment's documentation.
+
+The tool is at [tools.alinkgram.com/subnet-calculator](https://tools.alinkgram.com/subnet-calculator/), and the full list is at [tools.alinkgram.com](https://tools.alinkgram.com).
