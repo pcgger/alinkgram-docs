@@ -1,0 +1,20 @@
+---
+title: Reading a Unix timestamp without guessing: seconds, milliseconds and time zones with the Unix Timestamp tool in ALink Tools
+description: A short public note on the Unix Timestamp tool in ALink Tools.
+---
+
+A long number like 1700000000 in a log file or an API response is a Unix timestamp, the count of seconds since the start of January 1, 1970 in UTC. Reading it correctly takes a couple of checks, and ALink Tools has a Unix Timestamp page you can use to confirm your guess. I describe the general method here and leave the page's exact controls for you to look at.
+
+Check the length. A current timestamp in seconds has ten digits. If you see thirteen digits, it is almost certainly milliseconds, which many programming languages and web APIs use. If you paste a millisecond value into a tool expecting seconds, you get a date thousands of years in the future, which is a handy sign that something is off.
+
+Check the time zone. A timestamp itself has no zone. It points to a single moment. The zone only matters when you display it, so compare the result in UTC with the same moment in your local time. When a colleague in another city reads the same timestamp and sees a different clock time, that is normal.
+
+Convert both directions. Use the tool to turn a timestamp into a date, then enter a date and time to produce a timestamp, and check that the round trip returns the original. This catches mistakes with daylight saving time, which is where most scheduling bugs hide.
+
+Be careful around edges. Dates before 1970 can be negative, and some systems store timestamps in small integer types that run out in 2038, so if you maintain old software, find out which type it uses.
+
+A short routine for a bug report: write the raw timestamp, the unit, the UTC time and the local time with its zone. Anyone reading it can then check it without guessing.
+
+The ALink Tools site says that most tools process data locally in your browser, but I have not verified each page, so avoid pasting anything sensitive.
+
+The tool is at [tools.alinkgram.com/unix-timestamp](https://tools.alinkgram.com/unix-timestamp/), and the full list is at [tools.alinkgram.com](https://tools.alinkgram.com).

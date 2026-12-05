@@ -1,0 +1,18 @@
+---
+title: Looking inside a JWT without trusting it: what the JWT Decoder in ALink Tools can and cannot tell you
+description: A short public note on the JWT Decoder in ALink Tools.
+---
+
+A JSON Web Token looks like three chunks of text separated by dots. The first two are encoded JSON that anyone can read, and the third is a signature. ALink Tools has a JWT Decoder page that shows the readable parts, and this note explains how I would use that sort of tool carefully. I leave the page's exact controls for you to check.
+
+What decoding shows. The first part, the header, usually names the signing algorithm. The second part, the payload, holds claims such as who issued the token, who it is for, and when it expires. Expiry and issue times are often Unix timestamps, so you may want a timestamp converter next to it.
+
+What decoding does not show. Reading a token is not the same as verifying it. A decoder that only reads the contents cannot tell you whether the signature is valid unless you also supply the right key, and I would not assume this page does so. Never treat decoded claims as trustworthy because they look right, since anyone can create a token with any contents.
+
+A privacy rule. A real token can work like a password until it expires. Do not paste live production tokens from accounts you care about into any web page, even one that says it works locally. The ALink Tools site says most tools process data in your browser, but I have not inspected every page. Use a test token or an expired one for learning, and revoke any real token you did paste.
+
+A debugging routine. When an API call returns an authorization error, decode a token from a test environment and check three things: the expiry has not passed, the audience matches the service you are calling, and the algorithm is the one the server expects. Those cover many common problems.
+
+Finally, remember that tokens are encoded, not encrypted, so avoid putting personal data in claims.
+
+The tool is at [tools.alinkgram.com/jwt-decoder](https://tools.alinkgram.com/jwt-decoder/), and the full list is at [tools.alinkgram.com](https://tools.alinkgram.com).

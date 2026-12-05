@@ -79,6 +79,10 @@
           "href": "/"
         },
         {
+          "title": "Looking inside a JWT without trusting it: what the JWT Decoder in ALink Tools can and cannot tell you",
+          "href": "/looking-inside-a-jwt-without-trusting-it-what-the-jwt-decoder-in-alink-tools-can-and-cannot-tell-you"
+        },
+        {
           "title": "Making a Wi-Fi QR code for guests with ALink Tools: what to type, what to double-check, and where to print it",
           "href": "/making-a-wi-fi-qr-code-for-guests-with-alink-tools-what-to-type-what-to-double-check-and-where-to-print-it"
         },
@@ -93,6 +97,10 @@
         {
           "title": "Reading a broken JSON payload: what the JSON Formatter in ALink Tools tells you about line, column and strictness",
           "href": "/reading-a-broken-json-payload-what-the-json-formatter-in-alink-tools-tells-you-about-line-column-and-strictness"
+        },
+        {
+          "title": "Reading a Unix timestamp without guessing: seconds, milliseconds and time zones with the Unix Timestamp tool in ALink Tools",
+          "href": "/reading-a-unix-timestamp-without-guessing-seconds-milliseconds-and-time-zones-with-the-unix-timestamp-tool-in-alink-tools"
         },
         {
           "title": "Reading text out of a screenshot with Image to Text in ALink Tools: languages, accuracy tips and the PDF caveat",
