@@ -1,0 +1,37 @@
+---
+title: Trimming scanner borders off a PDF in the browser: how Crop PDF in ALink Tools sets the crop box and why cropping is not redaction
+description: A walkthrough of Crop PDF in ALink Tools: dragging or typing a crop box, choosing pages, how CropBox and MediaBox work, and the limits the page lists.
+---
+
+Scanned documents often come back with gray borders, printer marks or wide margins that make them awkward to read on a screen. The [Crop PDF](https://tools.alinkgram.com/crop-pdf/) page in [ALink Tools](https://tools.alinkgram.com/) trims those areas inside your browser, and the page states that files are never uploaded.
+
+## Setting the crop area
+
+The page offers an interactive crop box. After you drop a PDF, page 1 appears in the preview. You can drag on the preview, adjust the corner handles, or type exact Left, Top, Width and Height values in points. Typing numbers is handy when several documents need the same trim.
+
+## Steps
+
+1. Open the PDF you want to trim.
+2. Set the crop box by dragging or by entering coordinates.
+3. Apply it to all pages, the current page, odd or even pages, or a custom range such as 2-5, 8, then download.
+
+The odd and even options help with scanned books, where left and right pages often have different margins.
+
+## How cropping works
+
+The page explains that each PDF page stores a MediaBox and a CropBox that define the visible rectangle. Cropping updates those boxes and keeps vector text, links and fonts intact inside the kept area. The FAQ adds that text, vectors and images inside the rectangle are untouched, so quality inside the crop does not change. Page rotation (/Rotate) is taken into account, so the top, left, width and height values match what you see on screen.
+
+## Cropping is not redaction
+
+This is the most important limit on the page. Because cropping changes page boundaries rather than deleting objects, content outside the crop area can still exist in the file. If you are trimming away an account number, a signature or other sensitive content, cropping does not remove it. The page points to Redact PDF for permanently destroying that content.
+
+## Other limits
+
+1. Password-protected PDFs cannot be opened; the page suggests removing the password first with Unlock PDF.
+2. Everything runs in browser memory. Very large PDFs, over 100 MB or with hundreds of high-resolution pages, may slow down or run out of memory on phones.
+
+## Privacy
+
+According to the FAQ, the PDF is opened, edited and saved inside your browser, and nothing is uploaded or stored on any server.
+
+Try it at [tools.alinkgram.com/crop-pdf](https://tools.alinkgram.com/crop-pdf/), and find the other PDF tools on the [ALink Tools home page](https://tools.alinkgram.com/).
