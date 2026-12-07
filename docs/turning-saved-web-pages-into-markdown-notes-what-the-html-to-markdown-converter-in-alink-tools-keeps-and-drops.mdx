@@ -1,0 +1,36 @@
+---
+title: Turning saved web pages into Markdown notes: what the HTML to Markdown converter in ALink Tools keeps and drops
+description: The ALink Tools HTML to Markdown converter turns pasted HTML or a local .html file into Markdown in the browser, keeping headings, lists, links and simple tables and removing scripts, styles and images.
+---
+
+Copying an article or an old help page into a notes app often brings along a mess of markup. The [HTML to Markdown converter](https://tools.alinkgram.com/html-to-markdown/) in [ALink Tools](https://tools.alinkgram.com/) turns that HTML into plain Markdown in the browser, and its page lists exactly what survives the trip.
+
+## How it works
+
+You paste HTML into the box or open a local .html or .htm file, then press Convert to Markdown. The result can be copied or downloaded as a .md file. The page says the conversion runs locally with the same converter used on the site's Markdown Editor page, so no file is uploaded, and the HTML is not run as a web page.
+
+## What it keeps
+
+Headings, paragraphs, emphasis, lists, blockquotes, code, links and simple rectangular tables are turned into Markdown. Links are kept only when the destination is a safe http(s), mailto, hash or relative URL.
+
+## What it drops or simplifies
+
+Scripts, styles, SVG, iframes and similar active or graphic elements are removed. Images are not fetched; an image tag contributes only its alt text. Complex tables, for example ones with merged cells, are flattened to text. The page describes the output as a writing aid, not a bit-for-bit reconstruction of browser layout or CSS.
+
+## Limits
+
+Input is limited to 1,000,000 characters, with further limits on nesting depth and element count. Very complex or malformed markup may be rejected, and the page shows a specific message when that happens, such as HTML that is too deeply nested or larger than the input limit.
+
+## A practical routine for notes
+
+1. Save the page you want to keep, or copy the part of its HTML you need.
+2. Paste it in and convert.
+3. Read through the Markdown: check that headings are in order and that tables came out readable.
+4. Add back any images you need by hand, since only alt text remains.
+5. Keep the source link at the top of the note so you can return to the original.
+
+## Why the dropped parts are useful
+
+Because scripts and iframes are removed and remote URLs are not fetched, what you get is text you can read and edit. That makes it a reasonable step before putting content into a static site, a README or a knowledge base, where you want clean Markdown rather than copied layout.
+
+If you want to keep editing after conversion, the site's Markdown Editor uses the same converter, so the result opens there without surprises.
