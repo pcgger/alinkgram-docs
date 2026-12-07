@@ -1,0 +1,38 @@
+---
+title: Checking a crontab line before it runs at 3 a.m.: next run times, the day-of-month OR rule and UTC in the Cron Expression Generator from ALink Tools
+description: How the Cron Expression Generator in ALink Tools reads a 5- or 6-field Unix cron expression, explains it in plain English, and lists up to 20 next run times in UTC or local time.
+---
+
+A cron line is short, and a small mistake in it can mean a backup that never runs or a job that fires every minute. On an Ubuntu server it is worth checking an expression before it goes into crontab -e. The [Cron Expression Generator](https://tools.alinkgram.com/cron-generator/) in [ALink Tools](https://tools.alinkgram.com/) is a browser page for that check: you build or paste an expression, read a plain-English explanation, and see the next run times.
+
+## Steps
+
+1. Build an expression with the field helpers, or type one such as */15 9-17 * * MON-FRI. Add a leading seconds field if you need it.
+2. Read the explanation, which the page generates with cronstrue (MIT).
+3. Check the list of upcoming runs, shown in UTC or in your computer's timezone.
+
+## Unix cron, not Quartz
+
+The page follows standard Unix cron. A 5-field expression is minute, hour, day of month, month and day of week, and a 6-field form adds seconds at the front. Names such as JAN and MON are accepted. Quartz and Spring characters L, W and #, and a year field, are not supported. Shortcuts like @hourly and @daily are not accepted in this version either; the FAQ suggests writing the equivalent, such as 0 * * * * for hourly.
+
+## The day-of-month and day-of-week rule
+
+This is the detail that surprises people. When both the day-of-month and day-of-week fields are restricted, Unix cron matches if either one matches, so 0 9 1 * MON means the 1st of the month or any Monday, not the first Monday. The page does the same and says some schedulers combine the two fields with AND instead. The next-run list makes the difference visible right away.
+
+## Time zones and daylight saving
+
+Next-run times use your computer's clock. The page notes that daylight-saving transitions can shift a local-time run by an hour and that results may differ from a server in another zone. If a job needs a stable schedule, reading the runs in UTC and keeping the server on UTC avoids that confusion.
+
+## Limits listed on the page
+
+1. At most 20 next runs are listed, and only inside a 5-year window. Impossible dates, such as 31 February, produce no runs.
+2. The page does not install a crontab or talk to a scheduler; you copy the line yourself.
+3. cronstrue may read an unusual expression slightly differently from your scheduler, so the page advises confirming with the next-run list.
+
+The FAQ adds that the 5-field form is also used by many CI systems, but some products add a leading field, so check the documentation of the system that will run the job.
+
+## Privacy
+
+According to the FAQ, nothing you type is sent to a server, logged or stored by ALink Tools.
+
+Open it at [tools.alinkgram.com/cron-generator](https://tools.alinkgram.com/cron-generator/), and browse the other developer tools on the [ALink Tools home page](https://tools.alinkgram.com/).

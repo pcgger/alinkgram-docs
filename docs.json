@@ -27,6 +27,10 @@
           "href": "/before-you-change-phones-what-the-alink-rdp-listing-says-about-saved-connections-the-master-password-and-face-id"
         },
         {
+          "title": "Checking a crontab line before it runs at 3 a.m.: next run times, the day-of-month OR rule and UTC in the Cron Expression Generator from ALink Tools",
+          "href": "/checking-a-crontab-line-before-it-runs-at-3-a-m-next-run-times-the-day-of-month-or-rule-and-utc-in-the-cron-expression-generator-from-alink-tools"
+        },
+        {
           "title": "Checking one DNS record across public resolvers in ALink Tools, and what the page says runs on a server",
           "href": "/checking-one-dns-record-across-public-resolvers-in-alink-tools-and-what-the-page-says-runs-on-a-server"
         },
@@ -89,6 +93,10 @@
         {
           "title": "Looking inside a JWT without trusting it: what the JWT Decoder in ALink Tools can and cannot tell you",
           "href": "/looking-inside-a-jwt-without-trusting-it-what-the-jwt-decoder-in-alink-tools-can-and-cannot-tell-you"
+        },
+        {
+          "title": "Making a minified stylesheet readable again, or compact for shipping: what the CSS Formatter in ALink Tools does and why it is not a linter",
+          "href": "/making-a-minified-stylesheet-readable-again-or-compact-for-shipping-what-the-css-formatter-in-alink-tools-does-and-why-it-is-not-a-linter"
         },
         {
           "title": "Making a Wi-Fi QR code for guests with ALink Tools: what to type, what to double-check, and where to print it",

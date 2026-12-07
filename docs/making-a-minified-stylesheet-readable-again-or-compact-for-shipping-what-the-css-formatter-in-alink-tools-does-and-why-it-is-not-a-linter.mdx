@@ -1,0 +1,39 @@
+---
+title: Making a minified stylesheet readable again, or compact for shipping: what the CSS Formatter in ALink Tools does and why it is not a linter
+description: How the CSS Formatter in ALink Tools beautifies or minifies CSS with js-beautify in the browser, the extra validation and layout panels on the page, and its limits.
+---
+
+When you open a production stylesheet to debug a layout, it is often one long minified line. The reverse also happens: a hand-written file needs compacting before it ships. The [CSS Formatter](https://tools.alinkgram.com/css-formatter/) in [ALink Tools](https://tools.alinkgram.com/) handles both directions inside your browser tab.
+
+## Steps
+
+1. Type, paste or load a .css file.
+2. Choose an indent size, or choose minify to remove extra whitespace.
+3. Copy the result or download a .css file.
+
+## What it does
+
+The page says formatting is done by js-beautify in the tab. It reprints your stylesheet with consistent braces, spacing and indentation, or with compact output if you choose minify.
+
+## A formatter, not a linter
+
+The page is clear about scope. It does not check that selectors are valid, add vendor prefixes, or convert modern CSS to older syntax. It is not an autoprefixer and not a Sass or Less compiler, and source maps are not generated or updated. Syntax errors may survive formatting or produce odd wrapping, and SCSS, Less and other preprocessor syntax may be treated as plain CSS and wrap poorly. If you paste a preprocessor file, compile it first and format the output.
+
+## Other panels on the page
+
+Below the formatter, the page includes several related panels:
+
+1. Markup validation, which checks pasted code on the device and can export diagnostics with rule names and line numbers when available. For CSS it checks syntax and the value grammar of recognized properties; vendor extensions and custom properties may need manual review. The page suggests the Nu HTML Checker for a broader HTML conformance review.
+2. A CSS Grid and Flexbox generator that previews a layout locally and generates CSS to copy or download. You apply the .layout class to a container, and its direct children become the layout items.
+3. A font metadata inspector for one standalone TTF or OTF file up to 32 MiB.
+4. A font converter for WOFF, WOFF2, TTF and OTF, which can also split or build TTC and OTC collections, with input and output limited to 16 MiB each.
+
+## Limits
+
+Input is limited to 2 MB of UTF-8 text, or 8 MB if you load a file. Larger files can run out of memory in a phone browser tab, and very large stylesheets may be slow in a small tab.
+
+## Privacy
+
+The FAQ says nothing you type, paste or drop is sent to a server, logged or stored by ALink Tools.
+
+Open it at [tools.alinkgram.com/css-formatter](https://tools.alinkgram.com/css-formatter/), and see the related pages on the [ALink Tools home page](https://tools.alinkgram.com/).
