@@ -1,0 +1,36 @@
+---
+title: Checking what your Nginx or Apache server really sends from outside your network: status, caching and security headers in the HTTP Headers Checker from ALink Tools
+description: How the HTTP Headers Checker in ALink Tools requests a public URL, shows each hop's status and headers, reviews security headers, and what its limits are.
+---
+
+After changing an Nginx or Apache config on an Ubuntu server, it is worth confirming what visitors actually receive. A request from inside your own network can take a different path than one from the internet, and browsers hide most response headers. The [HTTP Headers Checker](https://tools.alinkgram.com/http-headers-checker/) in [ALink Tools](https://tools.alinkgram.com/) requests a URL from an outside server and lists the status and every response header.
+
+## Steps
+
+1. Type or paste a public http:// or https:// URL. Without a scheme, https:// is assumed.
+2. Choose whether to follow redirects to the final page, or turn that off to see only the first response. GET is the default; HEAD is optional.
+3. Read the status line and headers for each hop, plus a review of HSTS, CSP, X-Content-Type-Options and other security headers.
+
+## GET or HEAD
+
+The FAQ notes that GET is closest to a real visit, and some servers handle HEAD differently or not at all, so HEAD is best used only when you know the server supports it. The response body is never downloaded either way; the connection closes once headers arrive.
+
+## Security headers to look for
+
+The page lists common recommendations: Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options: nosniff, a Referrer-Policy, and frame protection through CSP frame-ancestors or X-Frame-Options. Seeing them in an outside request is a quick way to confirm an add_header line took effect.
+
+## Extra local helpers
+
+The same page has a few parts that run on your device instead: a User-Agent parser, a Cache-Control response builder that generates a header for your own config, an inspector for a pasted Cache-Control value, and a parser for a raw HTTP header block. The builder notes that the deployed response still needs to be checked separately.
+
+## Limits listed on the page
+
+1. Only public http and https URLs on ports 80, 443, 8080 and 8443. Private, loopback, link-local and cloud-metadata addresses are blocked, and every redirect target is checked again, so a LAN-only server cannot be tested.
+2. Up to 10 redirects are followed, with an 8-second timeout per request.
+3. Requests come from Cloudflare's network with a clear bot user agent, so sites behind bot protection may return a challenge or a 403. The tool does not try to bypass that.
+4. Cloudflare may add or normalize a few headers, such as cf-ray.
+5. Lookups are limited to roughly 20 per minute and 200 per hour per IP address.
+
+## Privacy
+
+The URL is sent to the site's Cloudflare function. The page says it is not stored in a database or logged on purpose, apart from Cloudflare's standard short-lived request logs. More web checks are on the [ALink Tools home page](https://tools.alinkgram.com/).
