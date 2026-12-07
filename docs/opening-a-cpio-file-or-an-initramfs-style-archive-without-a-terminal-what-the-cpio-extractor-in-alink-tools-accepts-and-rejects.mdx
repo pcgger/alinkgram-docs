@@ -1,0 +1,36 @@
+---
+title: Opening a .cpio file or an initramfs-style archive without a terminal: what the CPIO Extractor in ALink Tools accepts and rejects
+description: How the CPIO Extractor in ALink Tools reads newc, CRC and odc CPIO archives in the browser and returns the files as a ZIP, with its size and entry limits.
+---
+
+CPIO is an old archive format that Linux users still meet, most often inside initramfs images and some package formats. On Ubuntu the usual way to open one is cpio -idv in a terminal, which works well but writes straight into the current directory and needs care with paths. When you only want to look inside an archive, or you are on a machine where you would rather not run extraction commands, the [CPIO Extractor](https://tools.alinkgram.com/cpio-extractor/) in [ALink Tools](https://tools.alinkgram.com/) does it in a browser tab and hands the result back as a ZIP.
+
+## Steps
+
+1. Load the .cpio file from your computer.
+2. Extract the archive in the page.
+3. Download the extracted files and folders as a ZIP.
+
+## Supported formats
+
+The page states that it handles regular files and directories in newc, CRC and odc archives. newc is the format the Linux kernel expects for initramfs, so an uncompressed initramfs-style cpio is the kind of input it is built for. If the archive is compressed, for example with gzip, it needs to be decompressed first, since the page describes CPIO formats only.
+
+## What it rejects
+
+Links and special files are rejected. That covers symbolic links, hard links and device nodes, which are common in full root filesystems. For a quick inspection of configuration files or scripts inside an archive this is usually fine, but if you need an exact copy of a filesystem tree with its links and permissions, a terminal cpio run as the right user is still the tool for that.
+
+## Size limits
+
+1. Up to 2,000 entries.
+2. Up to 32 MiB per file.
+3. Up to 64 MiB of extracted file data in total.
+
+These limits keep the tab responsive. Large archives are better handled on the command line.
+
+## Privacy
+
+The page says it runs in your browser, files are never uploaded, and no account is needed. That matters when an archive contains internal scripts or configuration you would not want to send to a third-party server.
+
+## When to use which
+
+A terminal is the right choice for big archives, compressed images and anything that must keep links and device nodes. The browser page suits a small archive you just want to peek into and save as a ZIP. Other archive and file tools, including a ZIP tool, are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
