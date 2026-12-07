@@ -1,0 +1,36 @@
+---
+title: Turning a docker-compose or Kubernetes YAML file into JSON: multi-document streams, duplicate keys and the yes/no rule in YAML to JSON from ALink Tools
+description: What the YAML to JSON page in ALink Tools does with --- separated documents, duplicate keys and yes/no values, and the limits it lists.
+---
+
+YAML is everywhere on a Linux server: docker-compose files, Kubernetes manifests, Netplan on Ubuntu, CI pipelines. Sometimes you need the same data as JSON, for an API call, a jq query or a quick check of how a parser actually reads an indented block. The [YAML to JSON](https://tools.alinkgram.com/yaml-to-json/) page in [ALink Tools](https://tools.alinkgram.com/) converts in the browser with js-yaml (MIT).
+
+## Steps
+
+1. Type or paste YAML, or load a .yaml or .yml file.
+2. Set the JSON indent, and turn on the option for all documents if the file uses --- separators.
+3. Copy the JSON or download it as a .json file.
+
+## Multiple documents in one file
+
+Kubernetes files often hold several resources separated by ---. With the option to convert all documents turned on, the page turns that stream into a JSON array, one element per document. With it off, you work with a single document.
+
+## Duplicate keys
+
+A repeated key in a YAML mapping is easy to miss in a long file, and some tools quietly keep the last value. The page says it reports an error for duplicate keys instead, which makes this a handy way to catch a copy-paste mistake in a config before it reaches a server.
+
+## yes, no, on and off
+
+YAML 1.1 treated words like yes and off as booleans, which has caught out many configuration authors. The page explains that the js-yaml default schema keeps on, off, yes and no as text, while unquoted true and false become JSON booleans. If your target program uses a YAML 1.1 parser, the same file may be read differently there, so quoting such values is the safer habit.
+
+## Limits listed on the page
+
+1. Input is limited to 2 MB of UTF-8 text, or 8 MB when loading a file, since larger files can run out of memory in a phone browser tab.
+2. Custom tags, explicit type tags beyond the default schema, and some merge-key cases are not supported.
+3. JSON cannot represent repeated anchors as shared references. Anchored values are written out in full in the JSON.
+
+## Privacy
+
+The FAQ says everything runs in the browser tab with JavaScript, and nothing typed, pasted or dropped is sent to a server, logged or stored by ALink Tools. That matters for files that may contain hostnames or internal settings. Even so, remove secrets such as tokens from a file before pasting it anywhere.
+
+Related converters, including JSON to YAML and a YAML formatter, are on the [ALink Tools home page](https://tools.alinkgram.com/).

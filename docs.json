@@ -163,6 +163,10 @@
           "href": "/trimming-scanner-borders-off-a-pdf-in-the-browser-how-crop-pdf-in-alink-tools-sets-the-crop-box-and-why-cropping-is-not-redaction"
         },
         {
+          "title": "Turning a docker-compose or Kubernetes YAML file into JSON: multi-document streams, duplicate keys and the yes/no rule in YAML to JSON from ALink Tools",
+          "href": "/turning-a-docker-compose-or-kubernetes-yaml-file-into-json-multi-document-streams-duplicate-keys-and-the-yes-no-rule-in-yaml-to-json-from-alink-tools"
+        },
+        {
           "title": "Turning PDF pages into JPG images in the browser: resolution, page ranges and the limits listed on the ALink Tools page",
           "href": "/turning-pdf-pages-into-jpg-images-in-the-browser-resolution-page-ranges-and-the-limits-listed-on-the-alink-tools-page"
         },
