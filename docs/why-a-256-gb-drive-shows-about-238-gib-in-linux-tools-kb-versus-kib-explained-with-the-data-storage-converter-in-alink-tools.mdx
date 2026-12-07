@@ -1,0 +1,39 @@
+---
+title: Why a 256 GB drive shows about 238 GiB in Linux tools: KB versus KiB explained with the Data Storage Converter in ALink Tools
+description: How the Data Storage Converter in ALink Tools converts bits and bytes between decimal units (KB, MB, GB) and binary units (KiB, MiB, GiB), and what it does not measure.
+---
+
+Anyone who has formatted a new drive on Ubuntu has seen it: the box says one size, and the system reports a smaller number. Much of that gap comes from two unit systems. The [Data Storage Converter](https://tools.alinkgram.com/data-storage-converter/) in [ALink Tools](https://tools.alinkgram.com/) converts between them and lists both side by side.
+
+## Two systems, one page
+
+The page states the rule plainly. KB, MB, GB, TB and PB are powers of 1,000. KiB, MiB, GiB and TiB are powers of 1,024. One byte is 8 bits.
+
+The FAQ gives the example most people are looking for: 1 GB is 1,000,000,000 bytes, while 1 GiB is 1,073,741,824 bytes. A 256 GB drive measured in decimal units is about 238.4 GiB in binary units. The page also notes that 1 GiB is 1.073741824 GB.
+
+## Steps
+
+1. Enter a size and pick a decimal unit (KB, MB, GB) or a binary unit (KiB, MiB, GiB).
+2. Read the converted result and the table of all units, which always shows both systems.
+
+## Why the labels get mixed up
+
+The page explains that drive makers and many macOS and Linux tools report GB as 10^9 bytes, while Windows and RAM are often measured in powers of 1,024, now written GiB. It also mentions that Windows historically labeled 1,024-byte blocks as KB. This page follows IEC prefixes: KB means 1,000 bytes and KiB means 1,024 bytes.
+
+On Linux this distinction shows up in everyday commands. Some tools print sizes with binary suffixes, and some offer flags for decimal output, so two commands can describe the same partition with different numbers. Converting the value both ways makes it easier to tell whether a difference is just units or something else, such as reserved space.
+
+## What it does not do
+
+The page lists its limits:
+
+1. It converts a raw count of bits or bytes only. There are no nybbles, no blocks and no file-system overhead in the calculation.
+2. It does not read a disk or measure live usage.
+3. It does not convert a bit rate times a duration, such as estimating a video file size, because that needs a duration.
+
+So if a new drive shows even less space than the GiB figure, the rest is likely partitioning or file-system overhead, which this page does not calculate.
+
+## Privacy
+
+The FAQ answers whether values are uploaded with a simple no.
+
+Open it at [tools.alinkgram.com/data-storage-converter](https://tools.alinkgram.com/data-storage-converter/), and browse the other utilities on the [ALink Tools home page](https://tools.alinkgram.com/).
