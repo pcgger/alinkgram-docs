@@ -1,0 +1,36 @@
+---
+title: Reading a one-line bundle from a self-hosted web app: what the JavaScript Formatter in ALink Tools reprints and what it leaves alone
+description: How the JavaScript Formatter in ALink Tools uses js-beautify in the browser tab to indent or compact JavaScript, its size limits, and why it is not a minifier, TypeScript compiler or linter.
+---
+
+Self-hosted web apps on a Linux server often ship their front end as a single long line of JavaScript. When something breaks in the browser and the console points to column 48,213 of one line, reading the code is hard until it is reprinted with line breaks. The [JavaScript Formatter](https://tools.alinkgram.com/js-formatter/) in [ALink Tools](https://tools.alinkgram.com/) does that in the browser tab with js-beautify.
+
+## Steps
+
+1. Type, paste, or load a .js file.
+2. Set the indent size, or choose compact output to reduce extra whitespace.
+3. Copy the result or download it as a .js file.
+
+## What stays on your machine
+
+The FAQ says everything runs in your browser tab with JavaScript, and nothing you type, paste or drop is sent to a server, logged or stored by ALink Tools. That matters when the bundle comes from an internal app. The page also states that the code is not run; it is only reprinted as text.
+
+## Beautify, not compile
+
+The page draws a clear line around what the tool is. It reprints JavaScript with consistent indentation and wrapping. Compact mode removes extra whitespace but does not rename identifiers, unlike minifiers such as Terser or esbuild; quotes and dead code are left alone as well. It does not resolve modules or apply ESLint rules.
+
+TypeScript, JSX and Flow are not officially supported. The FAQ warns that some of it may appear to work and then break, and suggests a TypeScript-aware formatter for those files. For a compiled bundle that is already plain JavaScript, this is not an issue.
+
+## Things to watch for
+
+The limits list notes that syntax errors may lead to messy output or a failure. If you copied only part of a file, the formatter may stop at the cut.
+
+Formatting can, in rare cases, change line breaks that matter for automatic semicolon insertion. If the code relies on ASI and you plan to run the formatted version rather than just read it, check the result.
+
+Input is limited to 2 MB of UTF-8 text when pasted, or 8 MB when loaded from a file. The page notes that larger files can run out of memory in a phone browser tab, so a desktop browser is the better place for big bundles.
+
+## A practical use
+
+Formatting a bundle does not restore the original variable names, since those were already shortened by the build. It does make the structure readable: you can find the function around the reported column, search for an API path or error message, and see which branch runs. If the project publishes source maps, those remain the more complete route.
+
+The CSS Formatter, HTML Formatter and other code tools are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
