@@ -1,0 +1,36 @@
+---
+title: Turning an API response into a Docker Compose or Kubernetes snippet: what JSON to YAML in ALink Tools does with indentation, key order and big numbers
+description: A practical look at JSON to YAML in ALink Tools: strict JSON input, indent and sorted keys, size limits, and why large integer ids should be strings.
+---
+
+A lot of homelab configuration lives in YAML: Docker Compose files, Kubernetes manifests, Ansible variables, Home Assistant settings. Meanwhile, many APIs and command-line tools print JSON. Moving data from one to the other by hand is tedious and easy to mis-indent. [JSON to YAML](https://tools.alinkgram.com/json-to-yaml/) in [ALink Tools](https://tools.alinkgram.com/) converts it in a browser tab using the js-yaml library (MIT).
+
+## The steps
+
+1. Type, paste or load a .json file.
+2. Set the indent width and, if you want, sort keys alphabetically.
+3. Copy the YAML or download a .yaml file.
+
+Sorting keys is useful when you keep configuration in git, since a consistent order makes diffs easier to read.
+
+## Input must be strict JSON
+
+The page is clear that the input has to be valid JSON. JSON5, comments and trailing commas are rejected, and an empty document is rejected too. If you copied a snippet from a config file that allows comments, remove them first. Because standard JSON has no comments, none appear in the output either.
+
+## The large number trap
+
+One limit deserves attention if you work with APIs. The page notes that JSON is parsed into JavaScript numbers, so integers larger than 2^53−1 may already have been rounded by the time they are converted. Long numeric identifiers, such as some database or message ids, should be written as strings in the JSON if you need them exact. It is worth checking any long ids in the output before pasting it into a config file.
+
+## Size limits
+
+Input is limited to 2 MB of UTF-8 text, or 8 MB if you load a file. The page notes that larger files can run out of memory in a phone browser tab. For typical config snippets and API responses, that is plenty.
+
+## A typical workflow
+
+Say you query a service's API with curl on your Ubuntu server and want part of the response as YAML for a Compose override or a Kubernetes ConfigMap. Pipe the output through jq to pick the part you need, paste it into the page, choose a two-space indent, and copy the result. Then review it against the schema of the tool that will read it, since a converter only changes the format, not the meaning.
+
+## Privacy
+
+According to the page, everything runs in the browser tab, and nothing you type, paste or drop is sent to a server, logged or stored. That matters when the JSON contains internal hostnames or tokens.
+
+The reverse direction and other text and data converters are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
