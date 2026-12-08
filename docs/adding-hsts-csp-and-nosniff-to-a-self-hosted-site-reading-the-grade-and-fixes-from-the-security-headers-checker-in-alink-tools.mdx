@@ -1,0 +1,34 @@
+---
+title: Adding HSTS, CSP and nosniff to a self-hosted site: reading the grade and fixes from the Security Headers Checker in ALink Tools
+description: How the Security Headers Checker in ALink Tools follows redirects, grades six browser security headers from A+ to F, flags Server and X-Powered-By disclosure, and what the grade does not cover.
+---
+
+A web app behind nginx or Apache on a Linux server usually starts with almost no browser security headers. Adding them is a few lines of configuration, but it is easy to forget one, or to add a Content-Security-Policy that quietly allows unsafe-inline. The [Security Headers Checker](https://tools.alinkgram.com/security-headers-checker/) in [ALink Tools](https://tools.alinkgram.com/) fetches one URL and grades what comes back.
+
+## Steps
+
+1. Paste a public http or https page URL.
+2. The page's server follows redirects and scores the final response against six core browser security headers.
+3. Review the breakdown: missing headers, missing directives, unsafe CSP keywords, and server-disclosure headers.
+
+## What it checks
+
+The page lists Strict-Transport-Security, Content-Security-Policy, X-Frame-Options (or CSP frame-ancestors), X-Content-Type-Options, Referrer-Policy and Permissions-Policy. It also flags Server and X-Powered-By headers that reveal software. The result is a grade from A+ to F with a rubric breakdown.
+
+## A practical order of fixes
+
+The FAQ names HSTS, CSP and X-Content-Type-Options: nosniff as the headers with the highest impact. nosniff and Referrer-Policy are low-risk to add. HSTS deserves care, because once browsers have seen it they will refuse plain HTTP for that host for the max-age you set, so it is worth confirming that every subdomain covered really serves HTTPS first.
+
+CSP takes the most work. The FAQ explains that a missing CSP, or one with unsafe-inline or unsafe-eval in script-src or default-src, reduces protection against cross-site scripting. A common path is to deploy it first with Content-Security-Policy-Report-Only, watch the browser console, and then switch to enforcing.
+
+On framing, the FAQ says CSP frame-ancestors supersedes X-Frame-Options in modern browsers and the grader accepts it for full points, while sending X-Frame-Options: DENY or SAMEORIGIN still helps older clients.
+
+In nginx, server_tokens off removes the version from the Server header; an X-Powered-By header usually comes from the application, such as PHP's expose_php setting.
+
+## What the grade does not mean
+
+The page is direct about this: an A+ checks header presence and basic directives, not whether the application itself is free of vulnerabilities. It grades only the response headers of the single URL you enter; it does not crawl subresources, check script nonces at runtime, or test cookies across login flows. Only public URLs on ports 80, 443, 8080 and 8443 are fetched, with up to 10 redirects and an 8-second timeout per hop.
+
+URLs you enter go to the site's Cloudflare function; the page says they are not stored in a database or logged on purpose, apart from Cloudflare's short-lived request logs. Lookups are limited to about 20 per minute and 200 per hour per IP address.
+
+The HTTP Headers checker and other web tools are on the [ALink Tools home page](https://tools.alinkgram.com/).

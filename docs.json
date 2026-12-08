@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "Adding HSTS, CSP and nosniff to a self-hosted site: reading the grade and fixes from the Security Headers Checker in ALink Tools",
+          "href": "/adding-hsts-csp-and-nosniff-to-a-self-hosted-site-reading-the-grade-and-fixes-from-the-security-headers-checker-in-alink-tools"
+        },
+        {
           "title": "ALinkgram does not provide the NAS: you bring your own storage",
           "href": "/alinkgram-does-not-provide-the-nas-you-bring-your-own-storage"
         },
