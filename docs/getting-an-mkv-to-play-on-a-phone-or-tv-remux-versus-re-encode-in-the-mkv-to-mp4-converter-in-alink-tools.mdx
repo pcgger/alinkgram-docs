@@ -1,0 +1,31 @@
+---
+title: Getting an MKV to play on a phone or TV: remux versus re-encode in the MKV to MP4 converter in ALink Tools
+description: What the MKV to MP4 converter in ALink Tools does in fast mode and re-encode mode, which tracks it keeps or drops, and the browser requirements it lists.
+---
+
+MKV is a common container on Linux: OBS can record into it, many downloads arrive in it, and desktop players such as mpv open it without complaint. Phones, smart TVs and some video editors are less forgiving and would rather have MP4. The [MKV to MP4 converter](https://tools.alinkgram.com/mkv-to-mp4/) in [ALink Tools](https://tools.alinkgram.com/) does that conversion inside a browser tab, without uploading the video.
+
+## Containers, not codecs
+
+The page makes a useful point: MKV and MP4 are both containers. If the MKV already holds H.264, HEVC, AV1 or VP9 video with AAC, Opus, MP3 or FLAC audio, the streams can be moved into MP4 unchanged. That fast mode is a remux, so it takes seconds and keeps the original quality. Tracks that MP4 cannot hold are re-encoded with the browser's WebCodecs encoder. The page credits Mediabunny (MPL-2.0) for the conversion.
+
+## Two modes
+
+1. Fast mode: drop one or more .mkv (or .webm) files and convert. Compatible tracks are copied into MP4.
+2. Re-encode: tick the option to get H.264 video with AAC audio. It is slower and lossy, but the page describes it as the most compatible choice, for example for older Windows PCs without the HEVC extension.
+
+Results show up in a list where you can preview and download each MP4.
+
+## What gets dropped
+
+The limits section is worth reading before you convert a film with several tracks:
+
+1. Subtitle tracks and attachments such as fonts and cover art are not carried over.
+2. Only the first video track is kept, plus the audio tracks the browser can handle.
+3. Audio in DTS, AC-3 or TrueHD cannot be decoded in most browsers and is dropped. If your output has no sound, that is the likely reason, and the page suggests a desktop app such as HandBrake for those files.
+
+## Browser requirements
+
+The converter needs WebCodecs: Chrome or Edge 94+, Safari 26+, or Firefox 130+ on desktop. Some mobile browsers cannot encode video. On an Ubuntu laptop with a current Firefox or Chromium build, that is usually covered. There is also a legacy-codec option on the page with a local software encoder for files such as ProRes MOV or Xvid AVI, limited to one file up to 96 MiB, 2 minutes and 1080p.
+
+Because everything runs in the tab, a private screen recording stays on your machine. Keep the tab open until the job finishes. More media tools are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
