@@ -1,0 +1,32 @@
+---
+title: Adding JSON-LD to a hand-built project page: what the Schema Markup Generator in ALink Tools emits, and what it does not promise
+description: How the Schema Markup Generator in ALink Tools writes a JSON-LD script for Article, FAQPage, Organization, WebSite and other types, and the limits it states plainly.
+---
+
+Structured data helps search engines read what a page is about: an article with a date and author, an organization with a logo, a list of FAQ answers. On a hand-built site or a self-hosted project page, writing JSON-LD by hand is fiddly and easy to break with a stray comma. The [Schema Markup Generator](https://tools.alinkgram.com/schema-generator/) in [ALink Tools](https://tools.alinkgram.com/) builds a JSON-LD script tag from a form.
+
+## Supported types
+
+You pick one of Article, FAQPage, Product, Organization, LocalBusiness, BreadcrumbList, WebSite, Person or Event, then fill in the fields shown for that type. The page says only the listed types and fields are emitted; other Schema.org types are out of scope.
+
+## The steps
+
+1. Choose a type.
+2. Fill in only the facts you can stand behind. Empty fields are left out of the JSON-LD.
+3. Copy the script tag into the HTML of the page it describes, usually in the head or at the end of the body.
+
+## It is not a certification
+
+This is the part worth reading slowly. The page describes itself as not a rich-result test. It does not check Google rich-result eligibility, does not crawl your site, does not run Google's Rich Results Test, and does not download Schema.org context files. In the FAQ it answers the obvious question directly: the markup will not get you a rich result by itself. Google may show one only when the markup is valid, matches the page and passes Google's own tests, so the page suggests using the output as a starting point and testing it in Google's tools.
+
+## Keep it consistent with the page
+
+The page also warns that markup should match what visitors see. Invented reviews, prices or FAQ answers can violate search guidelines, and search engines may rewrite or ignore markup that does not match the visible page. In practice that means filling in an Article's headline, dates and author exactly as they appear on the page, and only marking up FAQ answers that are really on it.
+
+## One node at a time
+
+The generator builds a single node per run. If you need several entities, for example an Organization and a WebSite on the same home page, the FAQ suggests generating each one and combining them carefully, or adding a @graph array yourself.
+
+## Privacy
+
+Everything is built in the browser and nothing you type is sent to a server, according to the page. Related tools such as the Meta Tag Generator and XML Sitemap Generator are on the [ALink Tools home page](https://tools.alinkgram.com/).

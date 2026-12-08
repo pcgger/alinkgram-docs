@@ -11,6 +11,10 @@
           "href": "/adding-hsts-csp-and-nosniff-to-a-self-hosted-site-reading-the-grade-and-fixes-from-the-security-headers-checker-in-alink-tools"
         },
         {
+          "title": "Adding JSON-LD to a hand-built project page: what the Schema Markup Generator in ALink Tools emits, and what it does not promise",
+          "href": "/adding-json-ld-to-a-hand-built-project-page-what-the-schema-markup-generator-in-alink-tools-emits-and-what-it-does-not-promise"
+        },
+        {
           "title": "ALinkgram does not provide the NAS: you bring your own storage",
           "href": "/alinkgram-does-not-provide-the-nas-you-bring-your-own-storage"
         },
