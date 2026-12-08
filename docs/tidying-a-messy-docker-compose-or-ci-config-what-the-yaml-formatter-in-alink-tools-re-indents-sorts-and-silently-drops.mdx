@@ -1,0 +1,35 @@
+---
+title: Tidying a messy docker-compose or CI config: what the YAML Formatter in ALink Tools re-indents, sorts and silently drops
+description: How the YAML Formatter in ALink Tools re-indents YAML with js-yaml, offers 2 or 4 spaces, flow style and key sorting, and why comments and anchor names are not kept.
+---
+
+YAML files grow untidy fast: mixed indentation in a docker-compose file, a CI workflow pasted from three examples, or a Kubernetes manifest edited by several people. The [YAML Formatter](https://tools.alinkgram.com/yaml-formatter/) in [ALink Tools](https://tools.alinkgram.com/) re-indents a document in the browser so you can read it again. Before using it on a real config, it is worth knowing exactly what it changes.
+
+## Options
+
+You paste YAML or open a .yaml or .yml file. You can choose an indent of 2 or 4 spaces, a compact flow style with braces and brackets, key sorting, and an "all documents" switch for files that use --- separators. The result can be copied or downloaded as formatted.yaml. If the YAML is invalid, the error message from js-yaml is shown and the file is not repaired automatically.
+
+## How it works
+
+Formatting uses js-yaml (MIT) with the same default schema the site's YAML to JSON page uses. The text is parsed into values and written back out. That design has visible consequences:
+
+1. Comments are dropped. If your compose file documents each service with comments, the formatted copy will not have them.
+2. Anchors are resolved when the file is read, and the output expands aliases instead of keeping the original anchor names.
+3. Custom tags and some merge-key cases are not supported.
+4. Unquoted true and false become booleans. Unquoted yes, no, on and off stay text and are written in quotes, so YAML 1.1 parsers do not read them as booleans.
+
+Point 4 is a useful side effect: it makes the classic "Norway problem" values explicit. Points 1 and 2 mean you should not replace a carefully commented config with the formatted output wholesale. A safer approach is to format a copy, compare it with the original, and carry over only the indentation fixes you want.
+
+## Limits
+
+Input is limited to 2 MB of text, or 8 MB when you load a file. The page notes that larger files can run out of memory in a phone browser tab.
+
+## What it is not
+
+This page formats YAML only. It does not convert to JSON; the separate YAML to JSON and JSON to YAML pages do that.
+
+## Privacy
+
+According to the tool page, everything runs in the browser tab and nothing you type, paste or drop is sent to a server, logged or stored by ALink Tools. That matters when a config contains internal host names or environment variables you would rather not paste into an unknown website.
+
+More text and code utilities, including a JSON formatter and a text diff, are on the [ALink Tools home page](https://tools.alinkgram.com/).
