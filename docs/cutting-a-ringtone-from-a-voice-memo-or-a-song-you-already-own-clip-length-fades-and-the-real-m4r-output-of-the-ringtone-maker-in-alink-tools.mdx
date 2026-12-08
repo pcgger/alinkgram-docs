@@ -1,0 +1,36 @@
+---
+title: Cutting a ringtone from a voice memo or a song you already own: clip length, fades and the real .m4r output of the Ringtone Maker in ALink Tools
+description: How the Ringtone Maker in ALink Tools cuts a short clip from a local audio file, adds fades and exports MP3, M4A or a genuine .m4r iPhone ringtone on your device.
+---
+
+A custom ringtone is a small thing, but making one usually means opening an audio editor, finding the right seconds, exporting, and then working out which format your phone wants. The [Ringtone Maker](https://tools.alinkgram.com/ringtone-maker/) in [ALink Tools](https://tools.alinkgram.com/) puts those steps on one page that runs in the browser, which is convenient on a Linux desktop where you may not have a phone-specific tool installed.
+
+## Opening a file
+
+You drop an MP3, WAV, M4A, AAC, Ogg or FLAC file that is already on your device, up to 200 MB and 30 minutes. The page is explicit that it cannot fetch a song from YouTube or any other website, so the source has to be a recording or track you have.
+
+## Choosing the clip
+
+You set a start and end time, or set them from the playhead while listening. Presets select the next 5, 15, 30 or 40 seconds from the playhead, and you can play the selection before saving. A clip must be at least 0.2 seconds. The page notes that iPhone custom ringtones are usually 30 seconds or shorter.
+
+## Fades and formats
+
+Fade in and fade out each offer none, 0.5, 1 or 2 seconds, applied as linear ramps. For output you choose:
+
+1. MP3, for Android and most phones.
+2. M4A, plain AAC audio.
+3. M4R, a genuine .m4r file (AAC in an MPEG-4 container) for iPhone.
+
+Bitrate options are 128, 160, 192 and 256 kbps. After downloading, you add the file through the phone's sound settings, Finder or the Files app, as the page describes.
+
+## How it works
+
+The file is decoded with the browser's Web Audio API, the selected range is copied at the sample level, and the clip is encoded on the device. MP3 uses a bundled LAME encoder (LGPL). M4A and M4R use the browser's AAC encoder or a bundled LGPL build of the FFmpeg AAC encoder, driven through the mediabunny library. Files are never uploaded and no account is needed.
+
+## Limits
+
+Because the whole file is decoded in memory, very long recordings may fail on a phone. If you need WAV output or longer clips, the page points to the separate Trim Audio tool, which is the general-purpose cutter.
+
+## A sensible use
+
+Short sounds you recorded yourself, such as a voice memo or an instrument riff, make good ringtones and avoid any question about rights to the audio. Trim a few seconds, add a half-second fade at each end so it does not click, and export in the format your phone uses. Other audio tools are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
