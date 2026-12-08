@@ -1,0 +1,34 @@
+---
+title: Grabbing stills from a security camera clip or screen recording: sampling modes and limits of Extract Frames from Video in ALink Tools
+description: What Extract Frames from Video in ALink Tools does: frame sampling by interval, frame rate or count, JPEG or PNG output in a ZIP, supported codecs and limits.
+---
+
+Sometimes you need still images rather than a video: the moment a package arrived on a doorbell clip, a few screenshots from a screen recording for documentation, or evenly spaced frames to compare a timelapse. On Linux, ffmpeg can do this from a terminal. If you prefer a browser page, [Extract Frames from Video](https://tools.alinkgram.com/extract-frames-from-video/) in [ALink Tools](https://tools.alinkgram.com/) exports frames as a ZIP of JPEG or PNG files.
+
+## The steps
+
+1. Open an MP4, MOV, WebM or MKV file of up to 512 MB.
+2. Set a start and end, then pick a sampling mode: one frame every few seconds, frames at a chosen frame rate, or a fixed number of evenly spaced stills.
+3. Download the ZIP. You can also save just the single frame under the playhead.
+
+The page describes how the interval mode works: a frame is taken at the start of the range and then at each interval, including the end when the interval lands exactly there.
+
+## How it works
+
+According to the page, the video is demuxed with the open-source mediabunny library (MPL-2.0) and decoded by the browser's own WebCodecs decoder. Chosen timestamps are drawn onto a canvas, encoded as JPEG or PNG, and packed into a ZIP with JSZip. There is no ffmpeg build on the page, no upload and no account.
+
+## Codecs and browsers
+
+Supported video codecs are H.264, VP8, VP9 and AV1 in current Chrome, Edge, Safari and Firefox. HEVC (H.265), which many phones and some cameras record, works only where the browser can decode it, such as Safari, or Chrome and Edge on hardware that supports it. A codec the browser cannot decode cannot be extracted on this page. If a camera clip fails to open in Firefox on Ubuntu, HEVC is a likely reason.
+
+## Limits
+
+1. At most 500 frames per extraction.
+2. Files up to 512 MB, in the four containers listed.
+3. Large PNGs from a long range can use a lot of memory, so the page suggests JPEG for long clips.
+
+## Not a GIF maker
+
+The page makes a distinction that saves confusion: this exports individual stills, not an animated GIF. For a looping animation it points to Video to GIF on the same site, and for the soundtrack it points to Extract Audio from Video.
+
+Because the video is read on your device, private footage stays on your machine. Other media tools are listed on the [ALink Tools home page](https://tools.alinkgram.com/).
