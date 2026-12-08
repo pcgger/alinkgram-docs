@@ -131,6 +131,10 @@
           "href": "/reading-a-broken-json-payload-what-the-json-formatter-in-alink-tools-tells-you-about-line-column-and-strictness"
         },
         {
+          "title": "Reading a one-line XML config, sitemap or RSS feed: what the XML Formatter in ALink Tools rewrites, keeps and validates",
+          "href": "/reading-a-one-line-xml-config-sitemap-or-rss-feed-what-the-xml-formatter-in-alink-tools-rewrites-keeps-and-validates"
+        },
+        {
           "title": "Reading a Unix timestamp without guessing: seconds, milliseconds and time zones with the Unix Timestamp tool in ALink Tools",
           "href": "/reading-a-unix-timestamp-without-guessing-seconds-milliseconds-and-time-zones-with-the-unix-timestamp-tool-in-alink-tools"
         },

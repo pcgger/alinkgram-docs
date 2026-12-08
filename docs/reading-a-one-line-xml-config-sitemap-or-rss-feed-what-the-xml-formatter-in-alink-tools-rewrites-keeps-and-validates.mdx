@@ -1,0 +1,39 @@
+---
+title: Reading a one-line XML config, sitemap or RSS feed: what the XML Formatter in ALink Tools rewrites, keeps and validates
+description: How the XML Formatter in ALink Tools pretty-prints or minifies XML while keeping comments, CDATA and the declaration, plus its XSD and feed checks and limits.
+---
+
+XML still turns up often on Linux: sitemaps, RSS and Atom feeds, libvirt domain definitions, Maven files and many application configs. A file that arrives minified on one line is hard to read, and a hand edit can break it without an obvious error. The [XML Formatter](https://tools.alinkgram.com/xml-formatter/) in [ALink Tools](https://tools.alinkgram.com/) pretty-prints or minifies XML in the browser and has a validation panel.
+
+## Steps
+
+1. Drop a .xml file or paste the document.
+2. Set the indent size, or switch to minify to remove ignorable whitespace.
+3. Copy the result or download a .xml file.
+
+## What is rewritten
+
+The page explains its approach: it tokenizes tags, comments, CDATA, processing instructions and text, then reprints them with a consistent indent, or with ignorable whitespace removed. A start tag and its text-only content stay on one line. Self-closing tags are normalized to have a space before the slash. Comments, CDATA sections and the XML declaration are kept in both modes, which matters for configs where comments document settings.
+
+## What is kept as it was
+
+Attribute order is preserved. The page does note that pretty-printing can still change insignificant whitespace in mixed content, so for documents where text and tags are interleaved, compare the result before replacing the original.
+
+## Validation
+
+The validation panel runs on your device. It checks XML syntax, can apply an optional standalone XSD 1.0 schema, and can check core RSS 2.0 and Atom 1.0 requirements. Diagnostics can be exported with rule names and line numbers when available. For a feed or sitemap you generate yourself, this is a quick way to catch a missing element before a reader or crawler does.
+
+## HTML is not XML
+
+HTML quirks such as unclosed or implicit tags and void tags without a slash are treated as errors unless the document is well-formed XML, as XHTML is. The FAQ points to the separate HTML Formatter for typical HTML5.
+
+## Limits listed on the page
+
+1. Input is limited to 2 MB of UTF-8 text, or 8 MB when loading a file.
+2. Much larger documents, or extremely deep nesting, may fail in a small tab.
+
+## Privacy
+
+The FAQ says everything runs in the browser tab with JavaScript, and nothing typed, pasted or dropped is sent to a server, logged or stored by ALink Tools. On the command line, xmllint --format does a similar job.
+
+Related converters, including XML to JSON, are on the [ALink Tools home page](https://tools.alinkgram.com/).
