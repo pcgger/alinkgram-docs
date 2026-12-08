@@ -127,6 +127,10 @@
           "href": "/looking-inside-a-jwt-without-trusting-it-what-the-jwt-decoder-in-alink-tools-can-and-cannot-tell-you"
         },
         {
+          "title": "Looking up an element's group, block and atomic weight without a textbook: what the Periodic Table in ALink Tools shows and why some weights are in brackets",
+          "href": "/looking-up-an-elements-group-block-and-atomic-weight-without-a-textbook-what-the-periodic-table-in-alink-tools-shows-and-why-some-weights-are-in-brackets"
+        },
+        {
           "title": "Making a minified stylesheet readable again, or compact for shipping: what the CSS Formatter in ALink Tools does and why it is not a linter",
           "href": "/making-a-minified-stylesheet-readable-again-or-compact-for-shipping-what-the-css-formatter-in-alink-tools-does-and-why-it-is-not-a-linter"
         },
