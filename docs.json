@@ -179,6 +179,10 @@
           "href": "/reading-text-out-of-a-screenshot-with-image-to-text-in-alink-tools-languages-accuracy-tips-and-the-pdf-caveat"
         },
         {
+          "title": "Running separate Telegram accounts for each client as a freelancer: one labelled timeline with ALinkgram multi-account mode",
+          "href": "/running-separate-telegram-accounts-for-each-client-as-a-freelancer-one-labelled-timeline-with-alinkgram-multi-account-mode"
+        },
+        {
           "title": "Setting up ALink TV Remote for the first time: same Wi-Fi, discovering your TV, adding it by hand, and the PIN step for Android TV and Google TV",
           "href": "/setting-up-alink-tv-remote-for-the-first-time-same-wi-fi-discovering-your-tv-adding-it-by-hand-and-the-pin-step-for-android-tv-and-google-tv"
         },
@@ -225,6 +229,10 @@
         {
           "title": "Turning saved web pages into Markdown notes: what the HTML to Markdown converter in ALink Tools keeps and drops",
           "href": "/turning-saved-web-pages-into-markdown-notes-what-the-html-to-markdown-converter-in-alink-tools-keeps-and-drops"
+        },
+        {
+          "title": "Turning Telegram settings into sentences: building your own AI bots that file, filter and save in ALinkgram",
+          "href": "/turning-telegram-settings-into-sentences-building-your-own-ai-bots-that-file-filter-and-save-in-alinkgram"
         },
         {
           "title": "Two SPF records, a split DKIM key, a forgotten verification string: auditing a domain's TXT records with the TXT Record Lookup in ALink Tools",
