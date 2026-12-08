@@ -183,6 +183,10 @@
           "href": "/turning-saved-web-pages-into-markdown-notes-what-the-html-to-markdown-converter-in-alink-tools-keeps-and-drops"
         },
         {
+          "title": "Two SPF records, a split DKIM key, a forgotten verification string: auditing a domain's TXT records with the TXT Record Lookup in ALink Tools",
+          "href": "/two-spf-records-a-split-dkim-key-a-forgotten-verification-string-auditing-a-domains-txt-records-with-the-txt-record-lookup-in-alink-tools"
+        },
+        {
           "title": "What a second ALinkgram install can show, and what the official app will not",
           "href": "/what-a-second-alinkgram-install-can-show-and-what-the-official-app-will-not"
         },

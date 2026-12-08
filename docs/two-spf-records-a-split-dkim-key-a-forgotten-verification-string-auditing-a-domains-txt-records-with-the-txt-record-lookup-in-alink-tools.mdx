@@ -1,0 +1,30 @@
+---
+title: Two SPF records, a split DKIM key, a forgotten verification string: auditing a domain's TXT records with the TXT Record Lookup in ALink Tools
+description: How the TXT Record Lookup in ALink Tools shows every TXT record for a name with labels for SPF, DMARC, DKIM, BIMI, MTA-STS and verification records, plus length, TTL and string count.
+---
+
+TXT records pile up. Over a few years a domain collects SPF entries for each mail service, verification strings from search consoles and app stores, a DMARC policy, and DKIM keys. When you move DNS to a new provider or add a new sender to a self-hosted mail setup, it helps to see all of them at once. The [TXT Record Lookup](https://tools.alinkgram.com/txt-lookup/) in [ALink Tools](https://tools.alinkgram.com/) lists them with labels.
+
+## Steps
+
+1. Enter a name. It can be the bare domain, or a sub-name such as _dmarc.example.com or selector._domainkey.example.com.
+2. Use the quick buttons to jump to the DMARC name, or to common DKIM names, for the same domain.
+3. Read each record. It is shown in full with a type label, its length and its TTL. SPF, DMARC, DKIM, BIMI, MTA-STS and domain verification records are recognized and labeled.
+
+## Things this view helps catch
+
+Two SPF records. RFC 7208 allows only one record starting with v=spf1. The page flags multiple SPF records, and its FAQ explains that with two, receivers return a permanent error and SPF fails. The fix is to merge the mechanisms into one record.
+
+Split long values. DNS stores TXT values in strings of up to 255 bytes. The tool joins them back together and shows how many strings the record used, so you can copy the value the way receivers read it. That is useful when checking a 2048-bit DKIM key that a DNS panel split into parts.
+
+Old verification records. Ownership checks from Google, Microsoft, Apple, Facebook and others are all TXT records. Seeing them labeled in one list makes it easier to decide which are still needed.
+
+## Timing and caching
+
+Answers come from a public resolver and may be cached until the TTL expires. The FAQ says new names usually appear within minutes, while changes to existing records can take up to the old TTL. If you just edited a record and still see the old value, compare the TTL shown with how long ago you made the change.
+
+## Limits
+
+The page states that it shows the records but does not fully validate SPF include chains or DMARC syntax; for DMARC tags, the separate DMARC Checker on the same site decodes them. Names you type are sent to the site's Cloudflare function and public services. The page says they are not stored in a database or logged on purpose, apart from Cloudflare's short-lived request logs, and lookups are limited to about 20 per minute and 200 per hour per IP address.
+
+More DNS, mail and web checks are on the [ALink Tools home page](https://tools.alinkgram.com/).
