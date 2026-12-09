@@ -1,0 +1,34 @@
+---
+title: For homelab users: self-signed WebDAV, chat-and-month folders, built-in Tailscale and an AI bot that manages your NAS in ALinkgram
+description: For self-hosters with a NAS at home: how ALinkgram connects over SMB or WebDAV with self-signed certificates, files Telegram media by chat and month, reaches home over built-in Tailscale, and lets an AI bot manage the NAS.
+---
+
+If you run a homelab, you probably already have a NAS serving SMB to the house, a WebDAV share behind a self-signed certificate, and a tailnet that ties it together. Telegram is often where files arrive: build logs from a friend, firmware images, scanned documents, photos from family groups. This page describes how ALinkgram on iPhone fits into a setup like that, using what the official website states.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## Connecting to the shares you already have
+
+The website lists "WebDAV and SMB, self-signed certificates welcome." That matters if your WebDAV share uses a certificate you generated yourself rather than one from a public authority. Once a share is added, you can "save a message — or a whole chat — in one tap, or make the NAS your default storage, filed by chat and month." For a homelab user, filing by chat and month gives a predictable folder layout that scripts, backups and media servers on the NAS can rely on.
+
+You can also have "new photos, videos and files from chosen chats saved automatically", and saved videos "stream straight from the NAS", so a clip saved last week plays from your own storage.
+
+## Reaching home from outside
+
+"Built-in Tailscale reaches home from anywhere, no extra app." If your NAS is already on a tailnet, this is the piece that lets ALinkgram reach it from mobile data. Built-in Tailscale is a Pro feature, and so is connecting multiple NAS, which suits a homelab with a main box and a second one for backups.
+
+## Letting an AI bot handle the chores
+
+The AI section describes being able to "build your own AI bots that file favourites, set filters and manage your NAS." A homelab user might write a bot whose job is to move saved documents into the right share, instead of doing it by hand. You can "bring your own AI provider; keys stay on your phone." Unlimited AI is part of Pro.
+
+## When it will not connect
+
+The support section on [alinkgram.com/#support](https://alinkgram.com/#support) gives the checks to make: "Make sure your phone and NAS are on the same network and that ALinkgram is allowed Local Network access", and use Tailscale when you are away from home. In practice:
+
+1. Check the iOS Local Network permission for ALinkgram.
+2. Confirm the address and port of the share from another device on the same network.
+3. Away from home, confirm the NAS is reachable on your tailnet.
+
+On Pro: the website says some advanced features are part of ALinkgram Pro, and lists Pro as unlocking unlimited AI, automatic ad detection, keyword alerts, multiple NAS and built-in Tailscale, and more.
+
+The NAS and AI sections are at [alinkgram.com/#features](https://alinkgram.com/#features), and ALinkgram is on the [App Store](https://apps.apple.com/us/app/alinkgram/id6834787235). Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
