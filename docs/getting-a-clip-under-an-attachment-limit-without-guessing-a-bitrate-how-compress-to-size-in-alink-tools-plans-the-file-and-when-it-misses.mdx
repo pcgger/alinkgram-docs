@@ -1,0 +1,30 @@
+---
+title: Getting a clip under an attachment limit without guessing a bitrate: how Compress to Size in ALink Tools plans the file and when it misses
+description: How the Compress to Size page in ALink Tools turns a target such as 8 MB or 25 MB into a bitrate, retries when it overshoots, and what runs in the browser tab.
+---
+
+Most people meet video compression at an awkward moment: a form, an email or a chat app says the file is too large, and the one number you know is the limit. Quality presets do not help much here, because "medium" says nothing about megabytes.
+
+The [Compress to Size](https://tools.alinkgram.com/compress-video-to-size/) page in ALink Tools starts from that number instead. Disclosure: ALink Tools is made by the same small developer team that writes these notes.
+
+## How you use it
+
+Choose one video of at most 512 MB and at most 30 minutes. Typical inputs are MP4, MOV and WebM; other formats work if your browser can decode them. Pick 8, 10, 15, 25 or 50 MB, or type a custom target between 0.25 MB and 512 MB. A checkbox keeps the audio at 96 kbps AAC. Unticking it leaves the whole budget for the picture, which suits screen recordings where sound does not matter.
+
+## How the bitrate is planned
+
+The page publishes its formula: video bitrate ≈ (target bytes × 8 × (1 − 0.04) × 0.92 ÷ duration) − audio bitrate. The 4 percent term is an allowance for MP4 container overhead, and 0.92 is a safety margin.
+
+Some rough arithmetic with that formula, taking 1 MB as one million bytes: a 25 MB target for a 60-second clip with audio works out to roughly 2.8 Mbps for the video. The same formula shows why some requests cannot work. An 8 MB target for a 20-minute clip leaves under 50 kbps even with the audio removed, and with audio kept the budget goes below zero. In that case the page says the target is too small for the clip length.
+
+## When the result misses
+
+Browser encoders do not hit a bitrate exactly. If the initial file is over the target, the bitrate is scaled by (target ÷ result) × 0.95 and the clip is encoded again, up to three attempts. Resolution may also be reduced when the budget is too small for the original frame size. If the file is still over after the retries, the smallest result is offered and the page says so. If your video is already at or under the target, it is left alone and not re-encoded, since that would cost quality for nothing.
+
+## What runs where
+
+Probing, planning and encoding all happen in the browser tab; the page states nothing is uploaded. It uses an unmodified copy of mediabunny 1.66.4 together with the browser's WebCodecs encoder. AVC (H.264) is preferred, and if the browser cannot encode it the file is written as VP9 inside an MP4. A browser without WebCodecs video encoding cannot use the page, and very large files can run out of memory, especially on phones.
+
+## Size target or quality preset
+
+If you care about how the clip looks rather than an exact size, the separate Compress Video page offers low, medium and high presets. If the clip is long, trimming it beforehand often matters more than any setting, because the formula divides the budget by duration. Both tools, along with Trim Video, are on the [ALink Tools home page](https://tools.alinkgram.com/).
