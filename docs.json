@@ -143,6 +143,10 @@
           "href": "/"
         },
         {
+          "title": "Keeping a band rehearsal archive from a Telegram group: auto-save to an SMB share, chat-and-month folders and built-in Tailscale in ALinkgram",
+          "href": "/keeping-a-band-rehearsal-archive-from-a-telegram-group-auto-save-to-an-smb-share-chat-and-month-folders-and-built-in-tailscale-in-alinkgram"
+        },
+        {
           "title": "Looking inside a JWT without trusting it: what the JWT Decoder in ALink Tools can and cannot tell you",
           "href": "/looking-inside-a-jwt-without-trusting-it-what-the-jwt-decoder-in-alink-tools-can-and-cannot-tell-you"
         },
