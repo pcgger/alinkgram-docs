@@ -1,0 +1,38 @@
+---
+title: Receiving raw footage from collaborators on Telegram: saving straight to an SMB or WebDAV NAS with ALinkgram, and what to check when it will not connect
+description: For video editors and podcasters who get clips over Telegram: saving to an SMB or WebDAV NAS, auto-save for chosen chats, chat-and-month folders, and the connection checklist from the ALinkgram FAQ.
+---
+
+Small video and podcast teams often move files through Telegram. A camera operator sends the day's clips, a guest uploads a voice recording, a client shares a logo pack. The files are large, they pile up in the phone's storage, and the editor still has to copy them to the machine where the project lives. If that machine reads from a NAS, the faster path is to put the files on the NAS from the start.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## Connecting the NAS
+
+ALinkgram connects to network storage over "WebDAV and SMB, self-signed certificates welcome." Many home and studio NAS boxes use a self-signed certificate for WebDAV, so this avoids a common setup problem.
+
+## Three ways to get files there
+
+1. One tap per file or chat. You can "save a message — or a whole chat — in one tap." Useful when a collaborator sends a single important take.
+2. Automatic saving for chosen chats. "New photos, videos and files from chosen chats saved automatically." Turn this on for the footage group with your camera operator, and leave it off for chats you do not need archived.
+3. NAS as default storage. You can "make the NAS your default storage, filed by chat and month." For a project group, that gives you a folder per chat and per month, which lines up well with how many editors organise rushes.
+
+## Reviewing clips without downloading them again
+
+"Saved videos stream straight from the NAS", so you can check a take on the phone without keeping a local copy. The built-in video player supports streaming while downloading, speed control, external subtitles, Picture in Picture and DLNA casting, which is handy for showing a cut on a TV in the room.
+
+## Working away from the studio
+
+When you are on location, "built-in Tailscale reaches home from anywhere, no extra app." Built-in Tailscale is part of ALinkgram Pro, as is support for multiple NAS, for example one box for current projects and another for the archive.
+
+## When it will not connect
+
+The ALinkgram FAQ lists the checks to start with: make sure your phone and NAS are on the same network, and that ALinkgram is allowed Local Network access in iOS settings. If you are not on the same network, use Tailscale to reach the NAS. In practice it also helps to confirm the share path and the user account on the NAS side, since a typo in either is a frequent cause.
+
+## Handing over a project
+
+At the end of a job, a chat can be exported "to a web page with photos, videos and files — to your NAS or anywhere you share." That gives the client or the next editor a readable record of the conversation next to the files.
+
+The NAS and Tailscale features are described at [alinkgram.com/#features](https://alinkgram.com/#features), the video player at [alinkgram.com/#more](https://alinkgram.com/#more), and the connection FAQ at [alinkgram.com/#support](https://alinkgram.com/#support). ALinkgram is on the [App Store](https://apps.apple.com/us/app/alinkgram/id6834787235).
+
+Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
