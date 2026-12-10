@@ -1,0 +1,40 @@
+---
+title: A field ecology team whose trail-camera clips arrive in a Telegram group: auto-saving the videos to the lab WebDAV share, filing by chat and month, and streaming them back from the field station over built-in Tailscale in ALinkgram
+description: For field researchers and volunteers who share trail-camera and survey media in Telegram groups: ALinkgram saves new photos, videos and files from chosen chats to a WebDAV or SMB NAS, files them by chat and month, streams saved videos and reaches home through built-in Tailscale.
+---
+
+A small ecology project often runs on volunteers. Someone walks the transect at dawn, swaps the memory cards in the trail cameras and posts the night's clips to a Telegram group from a phone. Over a season that group fills with hundreds of videos of foxes, deer and the occasional empty frame of grass in the wind. The project lead needs those clips on the lab storage, not spread across volunteers' phones. This note describes how ALinkgram on iPhone can connect that group to a NAS.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## Connecting the lab storage
+
+The website says ALinkgram supports "WebDAV and SMB, self-signed certificates welcome". University labs and small projects often run a NAS with a self-signed certificate on an internal address, and that is the case this line is about.
+
+## Saving the clips as they arrive
+
+Instead of saving each video by hand, ALinkgram can save "new photos, videos and files from chosen chats" automatically. Choose the camera group and leave the volunteers' general chat out. You can also "save a message — or a whole chat — in one tap, or make the NAS your default storage, filed by chat and month". Filing by month matches how many surveys are counted: a folder per camera group, with a sub-folder for each month of the season.
+
+## Watching the clips from the field station
+
+The lab NAS is usually not reachable from a cabin with a mobile connection. ALinkgram describes "built-in Tailscale reaches home from anywhere, no extra app". If the NAS is on your Tailscale network, you can reach it from the field station without installing another VPN app. The site says "saved videos stream straight from the NAS" and that they "stream while they load", so checking last week's clip of a badger does not mean downloading it again to the phone.
+
+## When it will not connect
+
+The support section has advice for that case: "Make sure your phone and NAS are on the same network and that ALinkgram is allowed Local Network access", and, away from that network, use Tailscale. Checking the Local Network permission in iPhone Settings solves many cases where the share works on a laptop but not on the phone.
+
+## Handing over at the end of a season
+
+When the project changes hands, a chat can be exported "to a web page with photos, videos and files — to your NAS or anywhere you share", so the next coordinator can read the season's discussion next to the clips.
+
+## Pro
+
+On Pro: the website says some advanced features are part of ALinkgram Pro, and lists Pro as unlocking unlimited AI, automatic ad detection, keyword alerts, multiple NAS and built-in Tailscale, and more. Built-in Tailscale is on that list, and so are multiple NAS, which matters if the project keeps a separate box for raw footage.
+
+## Links
+
+1. ALinkgram on the App Store: [apps.apple.com/us/app/alinkgram/id6834787235](https://apps.apple.com/us/app/alinkgram/id6834787235)
+2. NAS, auto-save and Tailscale: [alinkgram.com/#features](https://alinkgram.com/#features)
+3. NAS connection FAQ: [alinkgram.com/#support](https://alinkgram.com/#support)
+
+Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
