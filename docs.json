@@ -27,6 +27,10 @@
           "href": "/a-handmade-jewellery-maker-taking-custom-orders-over-telegram-asking-in-plain-language-what-a-customer-wanted-an-ai-bot-that-files-reference-photos-into-saved-folders-saved-replies-and-colour-tags-per-order-stage-in-alinkgram"
         },
         {
+          "title": "A home automation hobbyist sending Telegram keyword matches to a self-hosted webhook: regular expressions across groups and private chats, optional channels and what to build on the receiving side in ALinkgram",
+          "href": "/a-home-automation-hobbyist-sending-telegram-keyword-matches-to-a-self-hosted-webhook-regular-expressions-across-groups-and-private-chats-optional-channels-and-what-to-build-on-the-receiving-side-in-alinkgram"
+        },
+        {
           "title": "A homelab owner sending Telegram photos and files from chosen chats to a home NAS: WebDAV or SMB, filing by chat and month, built-in Tailscale on the road and streaming saved videos in ALinkgram",
           "href": "/a-homelab-owner-sending-telegram-photos-and-files-from-chosen-chats-to-a-home-nas-webdav-or-smb-filing-by-chat-and-month-built-in-tailscale-on-the-road-and-streaming-saved-videos-in-alinkgram"
         },

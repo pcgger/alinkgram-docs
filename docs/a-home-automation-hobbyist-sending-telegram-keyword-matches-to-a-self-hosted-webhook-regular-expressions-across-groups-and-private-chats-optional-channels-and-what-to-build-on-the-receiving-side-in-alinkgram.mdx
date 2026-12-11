@@ -1,0 +1,46 @@
+---
+title: A home automation hobbyist sending Telegram keyword matches to a self-hosted webhook: regular expressions across groups and private chats, optional channels and what to build on the receiving side in ALinkgram
+description: For self-hosters who run their own automation server: ALinkgram keyword alerts across every group and private chat, optional channels, regular expressions and forwarding matches to any webhook, with notes on the receiving side.
+---
+
+A person who runs a small automation server at home likes to turn events into actions: a light that changes colour, a message on a dashboard, a note in a log. Telegram is where several of those events start. A neighbourhood group announces a planned power cut, a club group posts a schedule change, and a friend writes about a parcel left at the door. This note looks at the keyword alert features described on the ALinkgram website from that hobbyist's point of view.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## What the alerts cover
+
+The website says keyword alerts cover "every group and private chat; channels optional". The hobbyist does not have to pick groups one by one: a keyword set once applies across all of them. Channels can be added for a utility company or local council that posts outages there.
+
+## Regular expressions
+
+The website says "Regular expressions supported". That matters because people write the same thing in many ways. A pattern can match "power cut", "power outage" and "electricity off" in one rule, or catch a postcode written with or without a space. Testing a pattern on a few sample sentences before relying on it saves surprises.
+
+## Forwarding to a webhook
+
+The key part for this hobbyist is "Forward to any webhook". A match in a group can be sent to an HTTP endpoint the hobbyist controls, where the automation server can log it, flash a light or post a summary on a wall tablet.
+
+## The receiving side
+
+A few habits help when building the endpoint:
+
+1. Put the webhook behind HTTPS and a hard-to-guess path, since it will receive message text.
+2. Log what arrives for a few days before wiring it to anything that acts on its own.
+3. Keep a simple rule that ignores repeated matches within a few minutes, in case several people post the same news.
+
+These are general practices for any webhook, not features of ALinkgram.
+
+## Pairing alerts with filters
+
+The website also describes custom filters with "Keywords with regular expressions; hide, collapse or dim". The same patterns that trigger an alert can be used to dim chatter in a busy group, so the hobbyist reads less noise while the alerts keep working in the background.
+
+## Pro
+
+Keyword alerts are in the Pro list on the website. On Pro: the website says some advanced features are part of ALinkgram Pro, and lists Pro as unlocking unlimited AI, automatic ad detection, keyword alerts, multiple NAS and built-in Tailscale, and more.
+
+## Links
+
+1. ALinkgram on the App Store: [apps.apple.com/us/app/alinkgram/id6834787235](https://apps.apple.com/us/app/alinkgram/id6834787235)
+2. Keyword alerts and webhook: [alinkgram.com/#features](https://alinkgram.com/#features)
+3. Support: [alinkgram.com/#support](https://alinkgram.com/#support)
+
+Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
