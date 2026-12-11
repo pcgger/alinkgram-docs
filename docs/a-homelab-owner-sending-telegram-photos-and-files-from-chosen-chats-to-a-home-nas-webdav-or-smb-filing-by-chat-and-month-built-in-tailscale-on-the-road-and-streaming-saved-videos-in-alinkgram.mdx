@@ -1,0 +1,48 @@
+---
+title: A homelab owner sending Telegram photos and files from chosen chats to a home NAS: WebDAV or SMB, filing by chat and month, built-in Tailscale on the road and streaming saved videos in ALinkgram
+description: For homelab owners with a WebDAV or SMB share: saving Telegram messages or whole chats to the NAS, default storage filed by chat and month, auto-save for chosen chats, built-in Tailscale and streaming from the NAS in ALinkgram.
+---
+
+Someone who runs a small server at home usually wants their files there, not scattered across a phone's storage. Telegram is where many of those files arrive: photos from a family group, PDFs from a hobby club, screen recordings from a friend who needs help with a router. This note looks at the NAS features described on the ALinkgram website from the point of view of a homelab owner who already has a WebDAV or SMB share running.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## Connecting to the share
+
+The website says ALinkgram supports "WebDAV and SMB, self-signed certificates welcome". Many home servers use a self-signed certificate on their WebDAV endpoint, so being able to connect without a public certificate matters here.
+
+## One tap, or by default
+
+The website describes several ways to send things to the NAS: you can "save a message — or a whole chat — in one tap, or make the NAS your default storage, filed by chat and month". For the homelab owner, default storage means files land in folders organised by chat and month, which matches how backups are often laid out on a server.
+
+## Automatic saving for chosen chats
+
+Not every chat deserves disk space. The website says "New photos, videos and files from chosen chats saved automatically". The owner picks the family group and the hobby club and leaves busy public groups out.
+
+## Away from home with built-in Tailscale
+
+Many homelab users already reach their network through Tailscale. The website says "Built-in Tailscale reaches home from anywhere, no extra app". On mobile data during a trip, ALinkgram can still reach the share at home, and files from chosen chats keep going to the same folders.
+
+## Watching from the NAS
+
+The website states "Saved videos stream straight from the NAS", and elsewhere that videos stream while they load. A long clip saved last month can be played back from the server rather than kept on the phone.
+
+## When it will not connect
+
+The support section gives a short checklist: "Make sure your phone and NAS are on the same network and that ALinkgram is allowed Local Network access", and it mentions Tailscale for connecting from outside. iOS asks for Local Network permission when an app wants to reach devices on the network; if that was declined at setup, it can be switched back on in the iPhone's Settings.
+
+## Exporting a chat next to the files
+
+The website also mentions exporting a chat "to a web page with photos, videos and files — to your NAS or anywhere you share". That gives a readable archive of the conversation beside the saved media.
+
+## Pro
+
+On Pro: the website says some advanced features are part of ALinkgram Pro, and lists Pro as unlocking unlimited AI, automatic ad detection, keyword alerts, multiple NAS and built-in Tailscale, and more. Built-in Tailscale and multiple NAS are among the items in that Pro list.
+
+## Links
+
+1. ALinkgram on the App Store: [apps.apple.com/us/app/alinkgram/id6834787235](https://apps.apple.com/us/app/alinkgram/id6834787235)
+2. NAS and Tailscale features: [alinkgram.com/#features](https://alinkgram.com/#features)
+3. NAS connection help: [alinkgram.com/#support](https://alinkgram.com/#support)
+
+Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
