@@ -1,0 +1,36 @@
+---
+title: A school yearbook teacher collecting class photos over Telegram: auto-saving chosen chats to the school WebDAV share, filing by chat and month, and checking the folders from home with built-in Tailscale in ALinkgram
+description: For teachers and volunteers who collect event photos through Telegram groups: ALinkgram saves new photos, videos and files from chosen chats to a WebDAV or SMB NAS, files them by chat and month, and can reach the NAS from outside with built-in Tailscale (a Pro feature).
+---
+
+A yearbook is mostly a collection problem. Over a school year, the teacher in charge receives photos from sports days, the science fair, the winter concert and dozens of class trips, and today a lot of them arrive through Telegram: one group for the yearbook committee, one for parent volunteers, a few class groups where somebody usually posts a good shot. By spring the photos are spread across chats and the phone is full. This note describes how ALinkgram on iPhone can move that collection onto a NAS as it happens.
+
+Disclosure: we are the developers of ALinkgram, so this is us describing our own app. ALinkgram is an unofficial third-party Telegram client for iPhone and is not affiliated with Telegram. It signs in with your own Telegram account, so your chats stay in sync with the official Telegram apps.
+
+## Connecting the school share
+
+ALinkgram connects to network storage over "WebDAV and SMB, self-signed certificates welcome". Many schools and small offices run a NAS with a self-signed certificate, so that line matters: the app can connect to it without a certificate setup project. If the connection fails, the support FAQ suggests checking that the phone and NAS are on the same network and that ALinkgram is allowed Local Network access.
+
+## Saving as the photos arrive
+
+The website describes "new photos, videos and files from chosen chats saved automatically". For a yearbook, the chosen chats are the committee group and the parent volunteer group; the class groups with lots of chatter can stay manual. For the odd great photo in another chat, you can "save a message — or a whole chat — in one tap". The NAS can also be your default storage, "filed by chat and month", so December's concert photos end up in a December folder under the group they came from, which is close to how a yearbook is laid out anyway.
+
+## Looking at the folders from home
+
+Yearbook layout tends to happen in the evening. ALinkgram includes Tailscale, and the site says "built-in Tailscale reaches home from anywhere, no extra app". If the school NAS is on a Tailscale network that the school allows, you can open the saved folders from home. Saved videos "stream straight from the NAS", so you can check a clip of the concert before choosing a still from it.
+
+## Sharing the result with the committee
+
+When a chat is finished, for example the sports day group, ALinkgram can "export to a web page with photos, videos and files — to your NAS or anywhere you share", which gives the committee one page to browse.
+
+## Pro
+
+Built-in Tailscale and multiple NAS are Pro features. On Pro: the website says some advanced features are part of ALinkgram Pro, and lists Pro as unlocking unlimited AI, automatic ad detection, keyword alerts, multiple NAS and built-in Tailscale, and more. Connecting one NAS, auto-saving chosen chats and filing by chat and month are not on that list.
+
+## Links
+
+1. ALinkgram on the App Store: [apps.apple.com/us/app/alinkgram/id6834787235](https://apps.apple.com/us/app/alinkgram/id6834787235)
+2. NAS saving, auto-save and built-in Tailscale: [alinkgram.com/#features](https://alinkgram.com/#features)
+3. NAS connection FAQ: [alinkgram.com/#support](https://alinkgram.com/#support)
+
+Questions and feedback are welcome in the ALinkgram community at [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.
