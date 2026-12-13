@@ -1,0 +1,43 @@
+---
+title: "Una arquitecta en Guadalajara y las fotos de obra que llegan por Telegram: NAS, Tailscale integrado, exportar chats y descarga por lotes en ALinkgram"
+description: "Para quien coordina remodelaciones y recibe por Telegram cientos de fotos y videos de avance: guardar en un NAS por WebDAV o SMB, archivar por chat y mes, guardado automático de chats elegidos, reproducir videos desde el NAS, Tailscale integrado, exportar el chat a una página web y descargar archivos por tipo y fecha."
+---
+
+Mariana es arquitecta en Guadalajara y coordina remodelaciones de casas en Chapalita y Providencia. Por cada obra tiene un grupo de Telegram con el maestro de obras, el electricista, el plomero y, a veces, los dueños. Todos los días le llegan fotos del avance, videos cortos de una fuga o de cómo quedó el colado, y PDF de cotizaciones. En su oficina tiene un NAS donde guarda los expedientes de cada cliente, pero pasar los archivos del teléfono al NAS a mano le quitaba tiempo cada semana. Este texto describe, con base en lo que dice el sitio web, cómo encajan las funciones de ALinkgram en ese flujo.
+
+Aviso de transparencia: somos los desarrolladores de ALinkgram, así que aquí hablamos de nuestra propia app. ALinkgram es un cliente de Telegram no oficial, de terceros, para iPhone y iPad, y no está afiliado con Telegram. Inicias sesión con tu propia cuenta de Telegram y tus chats se mantienen sincronizados con las apps oficiales de Telegram.
+
+## El NAS como destino de los archivos
+
+ALinkgram se conecta a un [NAS por WebDAV o SMB](https://alinkgram.com/#features) y acepta certificados autofirmados, algo común en equipos de oficina. Mariana puede guardar un mensaje, o un chat completo, con un toque. También puede poner el NAS como almacenamiento predeterminado, y los archivos quedan ordenados por chat y por mes: la carpeta de la obra de la calle Mar Báltico con subcarpetas de octubre, noviembre y diciembre.
+
+Para los grupos de obra activó el guardado automático: las fotos, los videos y los archivos nuevos de los chats que ella elige se guardan solos en el NAS. Los grupos familiares no los incluye.
+
+## Ver los videos sin descargarlos otra vez
+
+Los videos guardados se reproducen directamente desde el NAS y se pueden ver mientras cargan. Cuando el dueño pregunta cómo se veía la losa antes de impermeabilizar, Mariana abre el video desde el NAS en la junta y lo enseña ahí mismo.
+
+## Fuera de la oficina, con Tailscale integrado
+
+En la obra no está en la red de la oficina. ALinkgram trae Tailscale integrado, así que puede llegar a su NAS desde cualquier lugar sin instalar otra app. Además tiene un segundo NAS en casa para respaldos. Según el sitio, Tailscale integrado y el uso de varios NAS forman parte de ALinkgram Pro.
+
+Si un día no conecta, la sección de preguntas frecuentes en [alinkgram.com/#support](https://alinkgram.com/#support) recomienda revisar que el teléfono y el NAS estén en la misma red y que ALinkgram tenga permiso de acceso a la red local, o usar Tailscale.
+
+## Al cerrar una obra: exportar y descargar
+
+Cuando entrega la obra, Mariana exporta el chat del grupo a una página web con fotos, videos y archivos, y la guarda en el NAS junto con el expediente; así queda un registro legible de todo lo que se habló. Para obras de años anteriores usa la descarga por lotes, que baja archivos por tipo y por fecha de una sola vez, por ejemplo solo los PDF de 2024.
+
+## Buscar texto dentro de las fotos
+
+La búsqueda de texto en imágenes se procesa en el teléfono y encuentra palabras dentro de capturas de pantalla, carteles y tablas fotografiadas. Mariana la usa para encontrar la foto de una cotización en papel buscando el nombre del proveedor.
+
+## Otros detalles
+
+- Los favoritos tienen carpetas de dos niveles, como «Obras › Chapalita», y se sincronizan entre dispositivos a través de su propia nube de Telegram, sin otro servidor.
+- En el iPad usa la vista dividida: la lista de chats a un lado y el grupo de obra al otro. Más funciones en [alinkgram.com/#more](https://alinkgram.com/#more).
+
+Según el sitio web, algunas funciones avanzadas forman parte de ALinkgram Pro; Pro desbloquea IA ilimitada, detección automática de anuncios, alertas por palabras clave, varios NAS, Tailscale integrado y más.
+
+Descarga: [ALinkgram en el App Store](https://apps.apple.com/us/app/alinkgram/id6834787235).
+
+Si tienes preguntas o comentarios, escríbenos en la comunidad de ALinkgram: [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). ALinkgram es un cliente de Telegram no oficial, de terceros, y no está afiliado con Telegram.
