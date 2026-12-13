@@ -1,0 +1,41 @@
+---
+title: "Um técnico de som em Recife e as gravações de shows que chegam pelo Telegram: download em lote, exportação de chat, NAS e player de vídeo no ALinkgram"
+description: "Para quem recebe vídeos de ensaio, áudios de passagem de som e mapas de palco em grupos do Telegram: download em lote por tipo e data, exportação de conversas para página web, NAS com arquivamento por chat e mês, e um player com legendas externas, Picture in Picture e DLNA."
+---
+
+Rafael é técnico de som freelancer em Recife. Trabalha com quatro bandas de frevo e manguebeat, e cada uma tem um grupo no Telegram onde o pessoal joga tudo: vídeo do ensaio gravado pelo celular, áudio da passagem de som, foto do mapa de palco, PDF do rider técnico. Depois de dois anos, os grupos viraram um arquivo enorme e bagunçado. Quando uma casa de shows pede "o rider que vocês usaram no festival do ano passado", ele perde meia hora rolando a conversa. Este texto mostra como ele organiza esse material com os recursos descritos no site do ALinkgram.
+
+Transparência: nós somos os desenvolvedores do ALinkgram, então aqui falamos do nosso próprio app. O ALinkgram é um cliente de Telegram não oficial, de terceiros, para iPhone e iPad, e não tem afiliação com o Telegram. Você entra com a sua própria conta do Telegram, e as conversas continuam sincronizadas com os apps oficiais do Telegram.
+
+## Baixar anos de arquivos de uma vez
+
+O ALinkgram tem [download em lote](https://alinkgram.com/#more) por tipo e por data. Rafael escolhe o grupo de uma banda, marca só vídeos e documentos e define o intervalo "janeiro a dezembro do ano passado". Em vez de tocar arquivo por arquivo, ele baixa a temporada inteira de uma vez e separa depois.
+
+## O NAS como destino padrão
+
+Em casa ele tem um NAS acessível por SMB. Segundo o site, o app aceita [WebDAV e SMB](https://alinkgram.com/#features), inclusive com certificado autoassinado. Ele pode salvar uma mensagem ou um chat inteiro com um toque, ou deixar o NAS como armazenamento padrão, com os arquivos organizados por chat e por mês. Para os grupos das bandas, ativou o salvamento automático de fotos, vídeos e arquivos novos dos chats escolhidos. Assim, o mapa de palco enviado na véspera já está na pasta certa quando ele chega na casa de shows.
+
+Quando está fora, no palco de outra cidade, ele usa o Tailscale integrado ao app para alcançar o NAS de casa sem instalar outro aplicativo. Ter mais de um NAS e o Tailscale integrado são recursos Pro, segundo o site.
+
+## Exportar a conversa como página web
+
+Ao fim de cada turnê, Rafael exporta o grupo da banda para uma página web com fotos, vídeos e arquivos, e guarda essa exportação no NAS. Se alguém da produção pede o histórico, ele compartilha a página em vez de reenviar dezenas de arquivos.
+
+## Rever o ensaio no player
+
+Os vídeos salvos tocam direto do NAS. O player de vídeo do app começa a reproduzir enquanto baixa, tem controle de velocidade, aceita legendas externas, funciona em Picture in Picture e transmite por DLNA. Rafael costuma deixar o ensaio em Picture in Picture enquanto ajusta a mesa no aplicativo do console, e em casa manda o vídeo para a TV por DLNA para mostrar ao baterista onde o retorno estourou.
+
+## Encontrar o rider certo
+
+Para os PDFs e fotos, ele usa as pastas de favoritos em dois níveis, como "Banda A › Riders" e "Banda A › Mapas de palco". Os favoritos sincronizam pela própria nuvem do Telegram, sem servidor extra, e a aba Saved mostra fotos e vídeos de uma pasta em tela cheia.
+
+## Detalhes úteis
+
+- Se o NAS não aparecer, o FAQ em [alinkgram.com/#support](https://alinkgram.com/#support) lembra de conferir a mesma rede, a permissão de Rede Local e o Tailscale.
+- Segundo o site, a interface tem 22 idiomas.
+
+Segundo o site, alguns recursos avançados fazem parte do ALinkgram Pro; o Pro libera IA ilimitada, detecção automática de anúncios, alertas de palavras-chave, vários NAS, Tailscale integrado e mais.
+
+Baixe: [ALinkgram na App Store](https://apps.apple.com/us/app/alinkgram/id6834787235). Mais detalhes em [alinkgram.com/#features](https://alinkgram.com/#features).
+
+Dúvidas e sugestões podem ser deixadas na comunidade do ALinkgram: [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat). O ALinkgram é um cliente de Telegram não oficial, de terceiros, e não tem afiliação com o Telegram.

@@ -431,6 +431,10 @@
           "href": "/two-spf-records-a-split-dkim-key-a-forgotten-verification-string-auditing-a-domains-txt-records-with-the-txt-record-lookup-in-alink-tools"
         },
         {
+          "title": "Um técnico de som em Recife e as gravações de shows que chegam pelo Telegram: download em lote, exportação de chat, NAS e player de vídeo no ALinkgram",
+          "href": "/pt-br-tecnico-de-som-em-recife-arquiva-gravacoes-de-shows-download-em-lote-exportacao-de-chat-nas-e-player-de-video-alinkgram"
+        },
+        {
           "title": "Un fotografo di matrimoni a Lecce che riceve foto e video dagli sposi su Telegram: NAS, salvataggio automatico, Tailscale, download in blocco ed esportazione delle chat in ALinkgram",
           "href": "/it-fotografo-di-matrimoni-a-lecce-nas-salvataggio-automatico-tailscale-download-in-blocco-ed-esportazione-delle-chat-alinkgram"
         },
@@ -441,6 +445,10 @@
         {
           "title": "Una coordinadora de voluntarios de un banco de alimentos en Monterrey: alertas por palabras clave con webhook, resúmenes de no leídos, búsqueda en lenguaje natural, Needs Reply y dos cuentas en una lista con ALinkgram",
           "href": "/es-mx-banco-de-alimentos-monterrey-alinkgram"
+        },
+        {
+          "title": "Una veterinària rural al Pallars i les fotos que li envien els ramaders per Telegram: desat automàtic al NAS, Tailscale integrat i cerca de text en imatges a ALinkgram",
+          "href": "/ca-una-veterinaria-rural-al-pallars-fotos-i-videos-dels-ramaders-desats-al-nas-tailscale-integrat-i-cerca-de-text-en-imatges-alinkgram"
         },
         {
           "title": "Using AI features in a Telegram client while keeping control: your own AI provider key and locked chats in ALinkgram",
