@@ -1,0 +1,43 @@
+---
+title: "Una tècnica d'una cooperativa agrícola de Lleida i l'app Android de camp de la cooperativa a l'iPhone: com instal·lar ALink Apps+ i què cal saber"
+description: "Una tècnica de camp d'una cooperativa de fruita de Lleida instal·la a l'iPhone, amb ALink Apps+ 1.2.5, l'APK de l'app interna que la cooperativa fa servir a les tauletes Android. Càmera, porta-retalls compartit, gir automàtic i les tres maneres d'instal·lació amb els seus límits."
+---
+
+Transparència: sóc el desenvolupador d'ALink Apps+, Chao Zhang, i aquest article parla del meu propi programari. Les funcions, els requisits i els límits que surten aquí estan presos de la pàgina oficial [alinkgram.com/ca/apps/plus/](https://alinkgram.com/ca/apps/plus/).
+
+## Una app de camp que només existia per a Android
+
+La Marta treballa com a tècnica de camp en una cooperativa de fruita dolça a prop de Lleida. La cooperativa va encarregar una petita app per a Android on els tècnics registren les visites a les finques: data, parcel·la, varietat, fotos dels fruits i observacions sobre plagues. La cooperativa reparteix l'APK als tècnics i el fa servir en unes tauletes Android que es carreguen al despatx. El problema és que la Marta porta un iPhone a la butxaca, i la tauleta sovint es queda al cotxe.
+
+Amb ALink Apps+ ha instal·lat aquell mateix APK, el que li ha donat la cooperativa, directament a l'iPhone.
+
+## Què és ALink Apps+
+
+És l'edició d'ALink Apps que es distribueix des del nostre web: no passa per l'App Store i les versions noves es publiquen a la mateixa pàgina. Instal·la apps d'Android a l'iPhone a partir dels APK que tinguis i inclou un terminal de Linux. Ara mateix és la versió 1.2.5, el paquet fa uns 550 MB, necessita iOS 15 o posterior i és una app independent amb la icona lila.
+
+## Com la fa servir a la finca
+
+- **Càmera**: les apps d'Android poden fer servir les càmeres de l'iPhone o l'iPad, així que la Marta fa les fotos dels fruits des de la mateixa app de la cooperativa.
+- **Porta-retalls compartit**: copia a iOS el número de parcel·la que li envia el pagès per missatge i l'enganxa a l'app d'Android, o al revés.
+- **Pantalla completa i botons d'Android**: l'app ocupa tota la pantalla, i a baix hi ha Enrere, Inici i Recents; també pot lliscar des de la vora per tornar enrere.
+- **Emmagatzematge ajustable**: a Configuració defineix la mida de l'emmagatzematge d'Android perquè hi càpiguen les fotos de tota la campanya.
+
+## Tres maneres d'instal·lar-la
+
+Les tres fan servir el mateix paquet:
+
+1. **TrollStore** (recomanat, el més ràpid): en dispositius on es pot fer servir TrollStore. Sense signatura ni caducitat, i amb més memòria disponible. Només és possible en les versions d'iOS que admet TrollStore.
+2. **Signatura de desenvolupador**: signes el paquet amb el teu propi compte d'Apple Developer i el carregues lateralment. Funciona en qualsevol iPhone o iPad amb iOS 15 o posterior, la signatura dura un any i les apps d'Android i el terminal de Linux funcionen tots dos. És més lent que amb TrollStore, i el dispositiu s'ha d'afegir abans a la llista del compte (UDID). La pàgina recomana activar a l'App ID les opcions Extended Virtual Addressing i Increased Memory Limit i generar un perfil d'aprovisionament nou.
+3. **Apple ID personal**: amb una eina de càrrega lateral. Les apps d'Android s'executen en mode de compatibilitat (més lentes, amb menys memòria) i la signatura caduca als 7 dies.
+
+La Marta no podia fer servir TrollStore i ja tenia un compte d'Apple Developer propi, així que va triar la segona opció.
+
+## Límits i privadesa
+
+- Amb signatura de desenvolupador no hi ha traducció al codi propi del dispositiu.
+- La plataforma Android necessita una llicència que s'obté a l'app o s'activa amb un codi.
+- Els fitxers i les dades de les apps es queden al dispositiu. Les estadístiques d'ús i els informes de fallades es poden desactivar a Configuració.
+- Fes servir només APK que tinguis dret a utilitzar, com aquí, l'app interna de la cooperativa.
+
+Més detalls i la descàrrega: [ALink Apps+ (pàgina oficial)](https://alinkgram.com/ca/apps/plus/#install).
+
