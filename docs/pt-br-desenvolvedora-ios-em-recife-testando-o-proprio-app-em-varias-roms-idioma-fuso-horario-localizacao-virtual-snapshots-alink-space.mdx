@@ -1,0 +1,42 @@
+---
+title: "Desenvolvedora iOS em Recife testa o próprio app em várias ROMs: idioma, fuso horário, localização virtual, proxy e snapshots no ALink Space"
+description: "Caso prático do ALink Space 1.0.3: uma desenvolvedora em Recife instala o .ipa do próprio app em várias ROMs no iPhone e no iPad, cada uma com idioma, região, fuso horário, localização virtual e proxy próprios, e usa snapshots para voltar a um estado limpo. Inclui formas de assinar e limites."
+---
+
+Transparência: sou o desenvolvedor do ALink Space, Chao Zhang, então este texto fala do meu próprio software. Tudo o que está aqui sobre recursos e limites vem da página oficial: [alinkgram.com/pt-br/space/](https://alinkgram.com/pt-br/space/).
+
+## O cenário
+
+Juliana desenvolve apps iOS em Recife para uma pequena rede de academias com unidades no Brasil e em Portugal. Antes de cada versão, ela precisa conferir o app em português do Brasil e de Portugal, em fusos diferentes, com contas de teste diferentes e, às vezes, simulando que o aluno está perto de outra unidade. Fazer isso trocando os ajustes do próprio iPhone toda hora era cansativo e bagunçava o aparelho dela.
+
+O ALink Space (versão 1.0.3, iOS 15 ou posterior, iPhone e iPad) executa apps iOS em ROMs. Cada ROM é um dispositivo separado, com a própria Tela de Início, apps e dados. Importante: o ALink Space não é uma máquina virtual. Não há hardware emulado; os apps de uma ROM rodam de forma nativa no iPhone ou iPad.
+
+## Uma ROM para cada situação de teste
+
+Juliana criou três ROMs e instalou em cada uma o .ipa do próprio app (um pacote não criptografado que ela mesma compilou):
+
+- **ROM "Brasil"**: idioma e região do Brasil, fuso de Recife e a conta de teste de um aluno brasileiro.
+- **ROM "Portugal"**: idioma e região de Portugal, fuso de Lisboa e outra conta de teste. Cada ROM usa o próprio idioma, região, fuso horário, data e hora, sem mudar os ajustes do aparelho dela.
+- **ROM "Unidade nova"**: com localização virtual em um ponto escolhido no mapa, para conferir a tela de "academia mais perto", e um proxy HTTP ou SOCKS5 definido só para essa ROM.
+
+Como cada ROM tem os próprios dados, o mesmo app fica com três contas logadas ao mesmo tempo, sem uma interferir na outra. Ela também dá um nome e escolhe o modelo exibido por cada ROM, e pode redefinir os identificadores do dispositivo da ROM quando quer simular uma instalação nova.
+
+## Snapshots para voltar ao início
+
+Antes de testar o fluxo de cadastro, Juliana tira um snapshot da ROM. Depois do teste, volta ao snapshot e o app está de novo no estado anterior. Quando precisa passar o ambiente para o colega, exporta a ROM inteira para um arquivo e leva para outro dispositivo.
+
+## Instalação e assinatura
+
+O ALink Space não oferece nenhum app. Você instala pacotes não criptografados que tem o direito de usar: escolhe um .ipa no app Arquivos ou digita o endereço de um pacote para instalar por URL. Para assinar há três caminhos: Apple ID pessoal, certificado de desenvolvedor ou TrollStore. Depois de configurar, os apps são assinados dentro do próprio ALink Space. O próprio ALink Space usa um só pacote: instale como está com o TrollStore ou assine o .ipa com seu Apple ID pessoal ou com sua conta de desenvolvedor. A validade e os outros limites seguem as regras da forma de assinatura escolhida.
+
+## Limites, com sinceridade
+
+- Nem todo app funciona direito.
+- Apps criptografados baixados da App Store não rodam; por isso o caso de uso aqui é o .ipa do próprio app da Juliana.
+- Os recursos de iPad, como janelas, ficam no iPadOS.
+- Segundo a política de privacidade da página, o ALink Space envia o próprio registro de execução para log.alinkgram.com para corrigir problemas (apagado após 16 dias), sem certificados, senhas ou dados dos apps.
+
+Dúvidas: support@alinkgram.com. Página oficial: [ALink Space](https://alinkgram.com/pt-br/space/).
+
+Transparência outra vez: este texto foi escrito por Chao Zhang, desenvolvedor do ALink Space.
+
