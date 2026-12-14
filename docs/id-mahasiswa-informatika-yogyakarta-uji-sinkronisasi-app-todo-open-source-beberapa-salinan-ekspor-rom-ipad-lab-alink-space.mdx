@@ -1,0 +1,34 @@
+---
+title: "Mahasiswa informatika di Yogyakarta menguji sinkronisasi app to-do open source buatannya: beberapa salinan satu app, zona waktu per ROM, dan ekspor ROM ke iPad lab di ALink Space"
+description: "Seorang mahasiswa tingkat akhir di Yogyakarta memakai ALink Space 1.0.3 untuk menguji fitur daftar tugas bersama di app iOS open source buatannya: dua salinan app dengan data terpisah, impor .ipa dari app File, zona waktu WIB dan WITA per ROM, snapshot, dan ekspor ROM ke iPad laboratorium."
+---
+
+Pengungkapan: saya pengembang ALink Space, Chao Zhang, dan tulisan ini tentang app saya sendiri. Semua fungsi, persyaratan, dan batasan di bawah diambil dari halaman resminya: [alinkgram.com/id/space/](https://alinkgram.com/id/space/).
+
+## Tugas akhir yang butuh "dua pengguna"
+
+Raka, mahasiswa informatika tingkat akhir di Yogyakarta, sedang menggarap tugas akhir berupa app to-do open source untuk iOS. Fitur utamanya adalah daftar tugas bersama: dua orang bisa mengedit daftar yang sama, dan perubahan dari satu orang muncul di sisi yang lain. Untuk mengujinya ia butuh dua akun yang login bersamaan, padahal ia hanya punya satu iPhone. Meminjam HP teman setiap kali ingin menguji jelas tidak praktis.
+
+ALink Space menjalankan app iOS di iPhone dan iPad lewat ROM. Setiap ROM adalah perangkat terpisah dengan Layar Utama, app, dan data sendiri. Ini bukan mesin virtual dan tidak ada emulasi perangkat keras: app berjalan secara native di perangkat. Versi saat ini 1.0.3, untuk iOS 15 atau lebih baru.
+
+## Cara Raka memakainya
+
+- Beberapa salinan satu app. Ia memasang build app to-do-nya di dua ROM bernama "Pengguna A" dan "Pengguna B". Tiap salinan menyimpan datanya sendiri, jadi ia bisa login dengan dua akun uji dan melihat apakah perubahan dari A muncul di B.
+- Impor dari File. Build .ipa tanpa enkripsi dari laptopnya ia salin ke app File, lalu ia pilih dan pasang ke ROM. Ia menandatangani dengan Apple ID pribadi; setelah diatur, app ditandatangani otomatis di dalam ALink Space.
+- Zona waktu per ROM. Karena pengingat tugas bergantung pada jam, ia mengatur ROM "Pengguna B" ke zona waktu WITA, sementara ROM "Pengguna A" tetap WIB. Pengaturan perangkatnya sendiri tidak berubah.
+- Folder dan Pustaka App. Di setiap ROM ia mengelompokkan app uji dalam folder dan menemukan sisanya di Pustaka App. Ikon bisa diseret ke mana saja, dan setiap langkah saat mengedit Layar Utama bisa diurungkan dan diulangi.
+- Snapshot sebelum migrasi. Sebelum mencoba versi baru dengan format database yang berbeda, ia membuat snapshot ROM supaya bisa kembali ke kondisi sebelumnya kalau migrasinya gagal.
+
+## Demo di iPad laboratorium
+
+Saat bimbingan, dosen pembimbingnya ingin melihat demo di iPad milik laboratorium. Raka mengekspor seluruh ROM ke file lalu memindahkannya ke iPad itu. Karena lisensi terikat pada perangkat, ALink Space di iPad lab juga perlu punya lisensinya sendiri. Di iPad, app di dalam ROM terbuka di jendela; jendela bisa dipindahkan, diubah ukurannya, diminimalkan, dan diperbesar, sehingga dua salinan app bisa terlihat berdampingan. Fitur jendela tersedia di iPadOS.
+
+## Jujur saja
+
+- Tidak semua app berjalan dengan baik. App terenkripsi yang diunduh dari App Store tidak bisa dijalankan; Raka hanya memasang build-nya sendiri tanpa enkripsi.
+- Dengan Apple ID pribadi, masa berlaku tanda tangan dan batasan lainnya mengikuti aturan cara penandatanganan itu.
+- ALink Space tidak menyediakan app apa pun; pasang hanya paket yang berhak Anda gunakan.
+- Menurut kebijakan privasinya, ALink Space otomatis mengirim log berjalannya sendiri ke log.alinkgram.com, dan log dihapus setelah 16 hari. Log tidak berisi sertifikat, kata sandi, kode lisensi, atau data app.
+
+Unduhan dan persyaratan lengkap ada di [halaman resmi ALink Space](https://alinkgram.com/id/space/). Ada pertanyaan atau masalah? Tulis ke support@alinkgram.com dan sebutkan bahwa Anda memakai ALink Space.
+
