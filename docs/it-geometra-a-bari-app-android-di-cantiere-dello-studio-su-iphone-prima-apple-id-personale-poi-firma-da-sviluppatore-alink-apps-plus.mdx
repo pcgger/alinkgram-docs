@@ -1,0 +1,44 @@
+---
+title: "Un geometra di Bari porta sull'iPhone l'app Android di cantiere del suo studio: prima l'Apple ID personale, poi la firma da sviluppatore con ALink Apps+ 1.2.5"
+description: "Un geometra di Bari installa l'app Android di rilievo del proprio studio sull'iPhone con ALink Apps+ 1.2.5: una prova con Apple ID personale in modalità di compatibilità, poi il passaggio alla firma da sviluppatore. Fotocamera, appunti condivisi, archiviazione regolabile e limiti."
+---
+
+Trasparenza: sono lo sviluppatore di ALink Apps+, Chao Zhang, e questo articolo parla della mia app. Funzioni, requisiti e limiti qui sotto vengono tutti dalla pagina ufficiale ([alinkgram.com/it/apps/plus/](https://alinkgram.com/it/apps/plus/)).
+
+## La situazione
+
+Nicola fa il geometra in uno studio tecnico di Bari, tre persone in tutto. Qualche anno fa lo studio ha commissionato una piccola app Android per i sopralluoghi: si annotano le misure stanza per stanza, si scattano le foto delle crepe e degli impianti, e alla fine si esporta un riepilogo. L'app appartiene allo studio e Nicola ha l'APK. Il problema è che lui, a differenza dei colleghi, usa un iPhone, e in cantiere non vuole portarsi dietro un secondo telefono.
+
+ALink Apps+ è l'edizione di ALink Apps distribuita dal sito: installa app Android sull'iPhone a partire dagli APK che hai e include un terminale Linux. La versione attuale è la 1.2.5, circa 550 MB, per iOS 15 o successivo. Non passa dall'App Store: il pacchetto si scarica dalla pagina.
+
+## Prima prova: Apple ID personale
+
+Per capire se l'app dello studio funzionasse, Nicola ha cominciato con il metodo più semplice: un Apple ID personale e uno strumento di sideload. La pagina è chiara su cosa aspettarsi. Con un Apple ID personale non si possono attivare le due funzionalità consigliate per l'App ID, quindi le app Android girano in modalità di compatibilità: più lente, con meno memoria, e le app grandi possono essere meno stabili. Inoltre la firma scade dopo 7 giorni.
+
+Per una prova di una settimana andava bene: l'app si apriva, la fotocamera funzionava, le misure si salvavano.
+
+## Il passaggio alla firma da sviluppatore
+
+Visto che l'app serviva tutti i giorni, lo studio ha deciso di usare l'account Apple Developer del programmatore che l'aveva sviluppata:
+
+1. aggiungere l'UDID dell'iPhone all'elenco dispositivi dell'account;
+2. su developer.apple.com, in Certificates, Identifiers & Profiles › Identifiers, spuntare Extended Virtual Addressing e Increased Memory Limit per l'App ID usato per firmare;
+3. creare un nuovo profilo di provisioning e usarlo nello strumento di firma.
+
+Ora la firma dura un anno e l'app non gira più in modalità di compatibilità. Resta comunque più lenta che con TrollStore, perché manca la traduzione nel codice del dispositivo stesso; sul suo iPhone TrollStore non era un'opzione.
+
+## In cantiere
+
+- **Fotocamera**: l'app dello studio usa la fotocamera dell'iPhone per le foto del sopralluogo.
+- **Archiviazione regolabile**: con molte foto per cantiere, Nicola ha aumentato lo spazio di Android nelle Impostazioni.
+- **Appunti condivisi**: copia una misura dall'app Android e la incolla in un messaggio iOS al collega, o viceversa.
+- **Schermo intero e gesti**: l'app riempie lo schermo attorno alla Dynamic Island; in basso ci sono Indietro, Home e Recenti, e dal bordo si torna indietro con un gesto.
+
+## Limiti, detti chiaramente
+
+- La piattaforma Android richiede una licenza, valida solo su quel dispositivo.
+- Statistiche di utilizzo e segnalazioni di arresto anomalo si possono disattivare in Impostazioni e non includono testo digitato, nomi dei file o comandi.
+- Gli APK installati devono essere tuoi o devi avere il diritto di usarli.
+
+Domande: support@alinkgram.com o il gruppo Telegram [t.me/ALinkApps_chat](https://t.me/ALinkApps_chat). Pagina ufficiale: [ALink Apps+](https://alinkgram.com/it/apps/plus/).
+
