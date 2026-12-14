@@ -1,0 +1,43 @@
+---
+title: "Pembangun di Kuala Lumpur menguji app pencari kedai makan halal sumber terbukanya: lokasi maya, bahasa dan rantau, dan proksi bagi setiap ROM dalam ALink Space"
+description: "Seorang pembangun iOS di Kuala Lumpur menguji app sumber terbukanya dengan ALink Space 1.0.3: pasang build daripada URL, lokasi maya, bahasa dan rantau, proksi HTTP, tetap semula pengecam peranti dan syot kilat bagi setiap ROM. Ini bukan mesin maya."
+---
+
+Pendedahan: saya pembangun ALink Space, Chao Zhang, dan artikel ini tentang app saya sendiri. Fungsi, keperluan dan had di bawah diambil daripada halaman rasmi ([alinkgram.com/ms/space/](https://alinkgram.com/ms/space/)).
+
+## Latar belakang
+
+Hafiz ialah pembangun iOS di Kuala Lumpur. Pada hujung minggu dia menyelenggara sebuah app sumber terbuka yang menyenaraikan kedai makan halal berdekatan, berdasarkan data yang disumbangkan pengguna. Laporan pepijat datang dari seluruh negara: senarai kosong di Kota Kinabalu, jarak yang salah di Johor Bahru dan teks bahasa Inggeris yang terpotong. Dia hanya ada satu iPhone, dan tidak mahu menukar tetapan bahasa dan lokasi telefonnya sendiri setiap kali menguji.
+
+ALink Space menjalankan app iOS pada iPhone dan iPad dalam ROM. Setiap ROM ialah peranti berasingan dengan Skrin Utama, app dan datanya sendiri. Ini bukan mesin maya: tiada perkakasan yang ditiru, dan app berjalan secara natif pada peranti. Versi 1.0.3, iOS 15 atau lebih baharu.
+
+## Memasang build sendiri daripada URL
+
+Pelayan CI projek menerbitkan fail .ipa bagi setiap build. Hafiz menggunakan Pasang daripada URL: dia memasukkan alamat pakej, dan ALink Space memuat turun serta memasangnya ke dalam ROM. Untuk tandatangan, dia memilih Apple ID peribadi; setelah disediakan, app ditandatangani untuknya terus dalam app. Pilihan lain ialah sijil pembangun atau TrollStore. Tarikh luput dan had lain mengikut peraturan cara tandatangan yang dipilih.
+
+## Satu ROM bagi setiap kes
+
+- ROM "Kota Kinabalu": Hafiz memilih satu tempat di tengah bandar pada peta, dan app dalam ROM menganggapnya sebagai lokasi semasa.
+- ROM "Johor Bahru": lokasi maya berhampiran Tambak Johor, untuk memeriksa pengiraan jarak.
+- ROM "English": bahasa dan rantau bahasa Inggeris, walaupun iPhone Hafiz sendiri dalam Bahasa Melayu, untuk mencari teks yang terpotong.
+
+Tetapan ini hanya terpakai pada app dalam ROM itu; tetapan iPhone Hafiz tidak diubah. Salinan app dalam setiap ROM menyimpan datanya sendiri, jadi kedai kegemaran ujian tidak bercampur. Setiap ROM juga mempunyai Pusat Kawalan dan pemberitahuannya sendiri.
+
+## Proksi untuk melihat permintaan API
+
+Dalam satu ROM, Hafiz menetapkan proksi HTTP yang menghala ke alat nyahpepijat pada komputer ribanya. Dengan itu dia boleh melihat permintaan app kepada API projek tanpa mengubah tetapan rangkaian telefon. ROM juga boleh menggunakan proksi SOCKS5.
+
+## Tetap semula pengecam dan syot kilat
+
+Sebelum menguji skrin sambutan untuk pengguna baharu, Hafiz memberi ROM satu set pengecam peranti yang baharu, kemudian mengambil syot kilat. Selepas setiap ujian, dia kembali kepada syot kilat itu dan mencuba build seterusnya. Jika mahu menyimpan keadaan ujian, dia boleh mengeksport keseluruhan ROM ke dalam fail.
+
+## Terus terang
+
+- Tidak semua app berfungsi dengan baik. App tersulit yang dimuat turun daripada App Store tidak boleh dijalankan.
+- ALink Space tidak menyediakan sebarang app; pasang hanya pakej tidak disulitkan yang anda berhak gunakan. App Hafiz ialah projeknya sendiri.
+- Ciri iPad, seperti tetingkap, terdapat pada iPadOS.
+- Lesen terikat pada peranti.
+- Menurut dasar privasinya, ALink Space menghantar log berjalannya sendiri secara automatik ke log.alinkgram.com, dan log dipadam selepas 16 hari. Log itu tidak mengandungi sijil, kata laluan, kod lesen atau data app.
+
+Muat turun dan keperluan penuh: [halaman rasmi ALink Space](https://alinkgram.com/ms/space/). Soalan atau masalah: support@alinkgram.com (nyatakan bahawa anda menggunakan ALink Space).
+
