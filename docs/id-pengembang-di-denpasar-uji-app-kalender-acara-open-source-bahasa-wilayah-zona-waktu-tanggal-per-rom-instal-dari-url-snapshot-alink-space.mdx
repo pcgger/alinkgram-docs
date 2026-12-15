@@ -1,0 +1,44 @@
+---
+title: "Pengembang di Denpasar menguji app kalender acara open source miliknya: bahasa dan wilayah, zona waktu, tanggal per ROM, Instal dari URL, snapshot (ALink Space)"
+description: "Cara seorang pengembang di Denpasar menguji app kalender acara open source buatannya di beberapa ROM ALink Space 1.0.4: bahasa dan wilayah per ROM, zona waktu, tanggal dan waktu khusus, Instal dari URL, Impor dari File, snapshot, serta batasan menurut halaman resmi."
+---
+
+Pengungkapan: Saya pengembang ALink Space, Chao Zhang, dan tulisan ini membahas app saya sendiri. Semua fitur, persyaratan, dan batasan diambil dari halaman [alinkgram.com/id/space/](https://alinkgram.com/id/space/).
+
+## Masalahnya: tanggal dan bahasa
+
+Putu adalah pengembang lepas di Denpasar. Di waktu luang ia merawat app kalender acara open source untuk komunitas seni di Bali: jadwal pentas tari, pameran, dan lokakarya. Penggunanya bukan hanya warga lokal, tetapi juga wisatawan dari Jepang, Jerman, dan Australia yang memasang iPhone mereka dengan bahasa dan zona waktu negara asal. Laporan bug yang paling sering ia terima: jam acara bergeser, nama bulan salah, dan acara yang melewati pergantian tahun hilang dari daftar.
+
+Dulu, setiap kali menguji, Putu harus mengubah bahasa dan zona waktu iPhone-nya sendiri, lalu mengembalikannya lagi. Sekarang ia memakai ALink Space di iPhone yang sama.
+
+## Apa itu ALink Space
+
+ALink Space menjalankan app iOS di iPhone dan iPad lewat ROM. Setiap ROM adalah perangkat terpisah dengan Layar Utama, app, dan data sendiri. Ini bukan mesin virtual dan tidak ada emulasi perangkat keras: app di dalam ROM berjalan secara native. Pengaturan perangkat sebuah ROM hanya berlaku untuk app di ROM tersebut; pengaturan iPhone Putu sendiri tidak berubah.
+
+## Tiga ROM untuk tiga skenario
+
+Putu membuat tiga ROM dan memasang app kalendernya di masing-masing. App yang sama di beberapa ROM menyimpan datanya sendiri-sendiri.
+
+1. **"Tokyo"**: bahasa dan wilayah Jepang, zona waktu Asia/Tokyo. Ia memeriksa apakah pentas pukul 19.00 WITA tampil sebagai pukul 20.00 waktu Tokyo dan apakah format tanggalnya benar.
+2. **"Berlin"**: bahasa Jerman dan zona waktu Eropa. Di sini ia menguji nama hari dan bulan serta tampilan jam 24 jam.
+3. **"Malam tahun baru"**: zona waktu Bali, tetapi tanggal dan waktu ROM diatur ke 31 Desember pukul 23.50. Dengan begitu ia bisa melihat langsung apakah acara yang dimulai sebelum tengah malam dan berakhir setelahnya tetap muncul.
+
+## Memasang build terbaru
+
+Putu membangun app-nya sendiri sebagai paket .ipa tanpa enkripsi. Build harian ia unggah ke server CI miliknya, lalu di ALink Space ia memakai Instal dari URL: cukup masukkan alamat paket, dan ALink Space mengunduh serta memasangnya. Kalau sedang offline, ia memilih file .ipa lewat app File dengan Impor dari File. Setelah cara menandatangani diatur, app ditandatangani otomatis di dalam ALink Space.
+
+Sebelum setiap pengujian ia membuat snapshot ROM. Jika data uji jadi berantakan, ia kembali ke kondisi snapshot itu. ROM "Tokyo" juga pernah ia ekspor ke file dan kirim ke rekan yang memakai iPad untuk mengulang pengujian yang sama.
+
+## Jujur saja
+
+- Tidak semua app berjalan dengan baik.
+- App terenkripsi yang diunduh dari App Store tidak bisa dijalankan.
+- ALink Space tidak menyediakan app apa pun; Anda memasang paket tanpa enkripsi yang berhak Anda gunakan. Putu hanya memasang app buatannya sendiri.
+- Perlu iPhone atau iPad dengan iOS 15 atau lebih baru, serta satu cara menandatangani: Apple ID pribadi, sertifikat developer, atau TrollStore. Masa berlaku dan batasan lain mengikuti aturan cara penandatanganan tersebut.
+- Lisensi terikat pada perangkat dan diambil di Pengaturan ALink Space.
+- ROM, app, dan data tetap di perangkat dan tidak ada statistik penggunaan. Menurut kebijakan privasi, log berjalan ALink Space sendiri dikirim ke log.alinkgram.com dan dihapus setelah 16 hari; log itu tidak berisi sertifikat, kata sandi, kode lisensi, atau data app.
+
+Unduhan dan detail lengkap ada di halaman [ALink Space](https://alinkgram.com/id/space/).
+
+Tulisan ini dibuat oleh pengembang ALink Space, Chao Zhang.
+
