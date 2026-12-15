@@ -1,0 +1,43 @@
+---
+title: "Ein Entwickler in Dresden testet seine Open-Source-Wander-App: virtueller Standort, Proxy, Gerätename und Modell, Kennungen zurücksetzen (ALink Space)"
+description: "Wie ein Entwickler aus Dresden seine eigene Open-Source-Wander-App in mehreren ROMs von ALink Space 1.0.3 testet: virtueller Standort pro ROM, HTTP- oder SOCKS5-Proxy, Gerätename und Modell, neue Gerätekennungen, Schnappschüsse und die Grenzen laut offizieller Seite."
+---
+
+Offenlegung: Ich bin der Entwickler von ALink Space, Chao Zhang, und schreibe hier über meine eigene App. Alle Angaben zu Funktionen, Voraussetzungen und Grenzen stammen von der Seite [alinkgram.com/de/space/](https://alinkgram.com/de/space/).
+
+## Worum es geht
+
+Jonas arbeitet in Dresden als Softwareentwickler und pflegt in seiner Freizeit eine kleine Open-Source-App für Wanderungen in der Sächsischen Schweiz. Sie zeigt Hinweise zu gesperrten Wegen an, sobald man sich einem bestimmten Gebiet nähert, und lädt die Daten von einem Server, den der Verein betreibt, für den er die App geschrieben hat. Zum Testen musste er bisher entweder wirklich ins Elbsandsteingebirge fahren oder Code einbauen, der den Standort vortäuscht.
+
+Mit ALink Space hat er sich auf seinem iPhone drei ROMs angelegt. Jedes ROM ist ein eigenes Gerät mit eigenem Home-Bildschirm, eigenen Apps und Daten. Wichtig vorweg: ALink Space ist keine virtuelle Maschine und emuliert keine Hardware. Die Apps im ROM laufen nativ auf dem iPhone.
+
+## Drei ROMs, drei Testfälle
+
+Seine App baut Jonas selbst als unverschlüsselte .ipa, wählt sie in der Dateien-App aus und installiert sie in jedes ROM. Dieselbe App behält in jedem ROM ihre eigenen Daten.
+
+1. **„Bastei“**: Unter „Virtueller Standort“ wählt er auf der Karte einen Punkt in der Nähe der Basteibrücke. Die App im ROM verwendet diesen Ort als aktuellen Standort, und Jonas sieht, ob der Hinweis zur Wegsperrung erscheint.
+2. **„Langsames Netz“**: Für dieses ROM richtet er einen HTTP-Proxy ein, der auf seinem Laptop läuft. So kann er die Anfragen der App an den Vereinsserver mitlesen und prüfen, was passiert, wenn der Server langsam antwortet. SOCKS5 wäre ebenfalls möglich.
+3. **„Altes Modell“**: Hier gibt er dem ROM einen eigenen Gerätenamen und wählt ein anderes Modell, das es anzeigen soll. Damit prüft er, ob die Absturzberichte seiner App die Geräteangaben korrekt übernehmen.
+
+Alle diese Einstellungen gelten nur für die Apps im jeweiligen ROM. Die Einstellungen seines iPhones selbst bleiben unverändert; die Navigations-App, die er beim echten Wandern nutzt, sieht weiterhin den echten Standort.
+
+## Erste Einrichtung, immer wieder
+
+Seine App zeigt beim ersten Start eine Einführung und erzeugt eine anonyme Installations-ID. Um diesen Ablauf erneut zu testen, setzt Jonas im ROM die Gerätekennungen zurück und gibt ihm damit einen neuen Satz Kennungen. Vor jedem Testlauf macht er außerdem einen Schnappschuss; geht etwas schief, kehrt er zu diesem Zustand zurück. Ein ganzes ROM kann er in eine Datei exportieren und so an eine Mitstreiterin mit iPad weitergeben.
+
+## Signieren und Lizenz
+
+ALink Space 1.0.3 lässt sich unverändert mit TrollStore installieren oder mit einer persönlichen Apple ID oder einem Entwicklerzertifikat signieren. Jonas nutzt sein Entwicklerzertifikat; nach der Einrichtung werden die Apps in ALink Space für ihn signiert. Gültigkeitsdauer und andere Einschränkungen richten sich nach den Regeln der gewählten Signiermethode. Die Lizenz ist an das Gerät gebunden und wird in den Einstellungen von ALink Space abgeholt.
+
+## Ehrlich gesagt
+
+- Nicht jede App läuft einwandfrei.
+- Verschlüsselte Apps aus dem App Store können nicht ausgeführt werden.
+- ALink Space liefert keine Apps mit. Man installiert nur unverschlüsselte Pakete, die man nutzen darf – Jonas installiert seine eigene App.
+- Voraussetzung ist ein iPhone oder iPad mit iOS 15 oder neuer; Fenster und andere iPad-Funktionen gibt es unter iPadOS.
+- ROMs, Apps und Daten bleiben auf dem Gerät, Nutzungsstatistiken werden nicht erfasst. Das eigene Laufprotokoll von ALink Space geht laut Datenschutzerklärung an log.alinkgram.com und wird nach 16 Tagen gelöscht; Zertifikate, Passwörter, Lizenzcodes und App-Daten sind nicht enthalten.
+
+Mehr dazu und den Download gibt es auf der Seite von [ALink Space](https://alinkgram.com/de/space/).
+
+Diesen Text hat der Entwickler von ALink Space, Chao Zhang, geschrieben.
+
