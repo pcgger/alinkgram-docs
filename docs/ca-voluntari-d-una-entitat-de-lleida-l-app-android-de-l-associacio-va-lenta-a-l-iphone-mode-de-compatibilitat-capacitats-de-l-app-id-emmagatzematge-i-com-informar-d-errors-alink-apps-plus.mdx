@@ -1,0 +1,50 @@
+---
+title: "Un voluntari d’una entitat de Lleida veu que l’app Android de l’associació va lenta a l’iPhone: mode de compatibilitat, capacitats de l’App ID, emmagatzematge i com informar d’errors (ALink Apps+)"
+description: "Què va revisar un voluntari d’una entitat de Lleida quan l’app Android pròpia de l’associació anava lenta amb ALink Apps+ a l’iPhone: mode de compatibilitat amb Apple ID personal, les dues capacitats de l’App ID, l’emmagatzematge d’Android i com enviar comentaris."
+---
+
+Abans de res: soc Chao Zhang, el desenvolupador d’ALink Apps+, i aquí parlo de la meva pròpia app. Tot el que hi ha sobre funcions i límits surt de la [pàgina oficial d’ALink Apps+](https://alinkgram.com/ca/apps/plus/) (versió 1.2.5, uns 550 MB, iOS 15 o posterior).
+
+## «Va molt a poc a poc»
+
+En Jordi (nom inventat) és voluntari d’una entitat de lleure de Lleida. Fa uns anys, un altre voluntari va programar una app Android per passar llista a les colònies i apuntar al·lèrgies i telèfons de contacte. L’entitat en té l’APK, perquè l’app és seva. Ara bona part dels monitors tenen iPhone, i en Jordi va provar ALink Apps+ per obrir-hi l’app.
+
+S’hi va instal·lar i s’obria, però anava lenta i, amb la llista sencera de l’estiu, de vegades es tancava. Aquesta és la llista de comprovacions que va fer, ordenada segons el que diu la pàgina.
+
+## 1. Quin mètode d’instal·lació has fet servir?
+
+La pàgina explica tres maneres d’instal·lar-la amb el mateix paquet: TrollStore, signatura de desenvolupador i Apple ID personal. En Jordi l’havia signat amb el seu Apple ID personal i una eina de càrrega lateral. En aquest cas, les apps d’Android s’executen en **mode de compatibilitat**: són més lentes, tenen menys memòria i les apps grans poden ser menys estables. A més, aquesta signatura caduca als 7 dies i s’ha de renovar.
+
+Això ja explicava gairebé tot.
+
+## 2. Les dues capacitats de l’App ID
+
+L’entitat té un compte d’Apple Developer per a una altra app, així que en Jordi va canviar a la signatura de desenvolupador. A developer.apple.com, a Certificates, Identifiers & Profiles › Identifiers, va marcar per a l’App ID:
+
+- Extended Virtual Addressing
+- Increased Memory Limit
+
+Després va generar un perfil d’aprovisionament nou i va afegir l’UDID de l’iPhone a la llista de dispositius. La pàgina avisa que, sense aquestes dues capacitats, l’app funciona igualment però en el mode de compatibilitat. La signatura de desenvolupador dura un any, però no tradueix el codi al codi propi del dispositiu, així que continua sent més lenta que amb TrollStore.
+
+## 3. L’emmagatzematge d’Android
+
+La base de dades de l’app havia crescut molt amb les fotos d’autoritzacions. A Configuració es pot definir la mida de l’emmagatzematge d’Android, i en Jordi la va augmentar perquè hi cabessin les dades.
+
+## 4. Si encara falla, informa’n bé
+
+Si després d’aquests canvis l’app encara falla, la pàgina indica què cal fer: escriure a support@alinkgram.com o entrar al [grup de Telegram](https://t.me/ALinkApps_chat), i dir que fas servir ALink Apps+. Va bé explicar el mètode d’instal·lació, el model de l’iPhone i la versió d’iOS.
+
+Sobre privadesa, en Jordi va comprovar dues coses abans de fer-la servir amb dades d’infants:
+
+- El que escrius, els fitxers i les dades de les apps es queden al dispositiu.
+- Les estadístiques d’ús i els informes de fallades es poden desactivar a Configuració, i mai no inclouen el que escrius, els noms de fitxer ni les ordres.
+
+## Límits a tenir en compte
+
+- TrollStore només és possible en les versions d’iOS que admet.
+- La plataforma Android necessita una llicència, que només funciona al dispositiu on s’obté.
+- No passa per l’App Store: les versions noves es publiquen al web.
+
+Tots els detalls dels mètodes són a la [secció d’instal·lació](https://alinkgram.com/ca/apps/plus/#install).
+
+Aquest article l’ha escrit Chao Zhang, el desenvolupador d’ALink Apps+.
