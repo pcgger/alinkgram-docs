@@ -1,0 +1,40 @@
+---
+title: "Programista z Wrocławia sprawdza sumę SHA-256 pakietu i wybiera sposób podpisywania: osobisty Apple ID, certyfikat developerski albo TrollStore (ALink Space)"
+description: "Jak programista z Wrocławia przygotowuje ALink Space na iPhonie i iPadzie: weryfikacja sumy SHA-256 pobranego pakietu, trzy sposoby podpisywania, automatyczne podpisywanie aplikacji w ROM-ach, import z aplikacji Pliki i ograniczenia opisane na stronie."
+---
+
+Na początek ujawnienie: jestem twórcą ALink Space, Chao Zhang, i piszę o własnej aplikacji. Wszystkie informacje pochodzą z [oficjalnej strony ALink Space](https://alinkgram.com/pl/space/) (wersja 1.0.4, iOS 15 lub nowszy, iPhone i iPad).
+
+## Najpierw sprawdzić paczkę
+
+Tomek (imię zmienione) pisze w wolnym czasie dwie aplikacje open source na iOS: czytnik rozkładów jazdy wrocławskich tramwajów i prosty notatnik. Chce testować je w osobnych ROM-ach. ALink Space uruchamia aplikacje na iOS w ROM-ach; każdy ROM to osobne urządzenie z własnym ekranem początkowym, aplikacjami i danymi. To nie jest maszyna wirtualna: aplikacje działają natywnie na urządzeniu.
+
+Pakiet ALink Space pobiera się ze strony, nie z App Store. Dlatego Tomek zaczął od tego, co robi z każdym plikiem spoza sklepu: porównał sumę kontrolną. Przy przycisku pobierania strona podaje sumę SHA-256 dla ALink Space 1.0.4 (182), zaczynającą się od `9f782cb1b8431d3d`. Na Macu wpisał w terminalu `shasum -a 256` z nazwą pobranego pliku i porównał wynik z całą wartością ze strony. Zgadzała się co do znaku, więc mógł instalować.
+
+## Trzy sposoby podpisywania
+
+Strona mówi wprost: jeden pakiet dla każdego sposobu instalacji. Można go zainstalować bez zmian przez TrollStore albo podpisać osobistym Apple ID lub certyfikatem developerskim. Okres ważności i inne ograniczenia zależą od zasad wybranego sposobu podpisywania.
+
+Tomek ma dwa urządzenia i wybrał dla nich różne drogi:
+
+- **Starszy iPad** działa na wersji iOS obsługiwanej przez TrollStore, więc tam zainstalował pakiet przez TrollStore.
+- **iPhone** nie obsługuje TrollStore. Tomek ma konto developerskie, więc podpisał ALink Space swoim certyfikatem developerskim. Trzecią możliwością byłoby samodzielne podpisanie osobistym Apple ID.
+
+Ten sam wybór pojawia się wewnątrz aplikacji: samodzielne podpisanie osobistym Apple ID, certyfikat developerski albo TrollStore. Po skonfigurowaniu aplikacje instalowane w ROM-ach są podpisywane automatycznie w aplikacji. Według polityki prywatności zaimportowane certyfikaty zostają na urządzeniu w systemowym pęku kluczy, a przy podpisywaniu Apple ID ALink Space łączy się bezpośrednio z serwerami Apple.
+
+## Instalacja własnych aplikacji
+
+ALink Space nie udostępnia żadnych aplikacji. Instalujesz niezaszyfrowane pakiety, do których masz prawo. Tomek buduje swoje aplikacje sam i korzysta z **Importu z aplikacji Pliki**: wybiera plik .ipa i instaluje go w ROM-ie. Mógłby też użyć **Instalacji z adresu URL**, podając adres paczki na swoim serwerze domowym.
+
+Przed każdym większym testem robi migawkę ROM-u, żeby w razie problemu do niej wrócić.
+
+## Czego się spodziewać
+
+- Nie każda aplikacja działa poprawnie. Zaszyfrowane aplikacje pobrane z App Store nie uruchomią się.
+- Licencja jest powiązana z urządzeniem i odbiera się ją w Ustawieniach ALink Space, więc Tomek ma osobną licencję na iPhonie i na iPadzie.
+- Funkcje iPada, takie jak okna, są dostępne w iPadOS.
+- Według polityki prywatności dziennik działania ALink Space trafia na log.alinkgram.com i jest usuwany po 16 dniach.
+
+Sumę SHA-256 i pakiet znajdziesz w sekcji [Pobieranie](https://alinkgram.com/pl/space/#download) na stronie ALink Space.
+
+Tekst napisał twórca ALink Space, Chao Zhang.

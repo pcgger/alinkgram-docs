@@ -1,0 +1,43 @@
+---
+title: "Eskişehirli bir bilişim öğretmeni ALink Apps+’ı kurduktan sonra: imza süreleri, web sitesinden gelen yeni sürümler, cihaza bağlı lisans ve Ayarlar (ALink Apps+)"
+description: "Bir lise bilişim öğretmeni, robotik kulübünün iPad’lerinde ALink Apps+ kurulduktan sonra neleri takip ettiğini anlatıyor: geliştirici imzasının bir yıllık süresi, kişisel Apple ID’de 7 günlük yenileme, yeni sürümlerin web sitesinden yayımlanması, lisans ve gizlilik ayarları."
+---
+
+Önce açıklama: Ben ALink Apps+’ın geliştiricisi Chao Zhang’ım ve bu yazı kendi uygulamam hakkında. Aşağıdaki bilgilerin tamamı [ALink Apps+ resmî sayfasından](https://alinkgram.com/tr/apps/plus/) alındı (sürüm 1.2.5, yaklaşık 550 MB, iOS 15 veya üzeri).
+
+## Kurulum bitti, peki sonra?
+
+Murat Bey (adı değiştirildi) Eskişehir’de bir lisede bilişim öğretmeni ve robotik kulübünü yürütüyor. Öğrenciler kulüpte robot kolu kumanda eden basit bir Android uygulaması yazdı. Okulun iPad’lerinde bu uygulamayı kendi APK dosyasından çalıştırmak için ALink Apps+ kurdular.
+
+Kurulumu anlatan pek çok yazı var. Murat Bey’in asıl derdi ise sonrasıydı: Bir ay sonra uygulama açılacak mı, yeni sürüm çıkınca ne olacak, lisans başka bir iPad’e geçince ne olacak? Bu yüzden öğretmenler odasındaki panoya bir “bakım takvimi” astı.
+
+## Her yöntemin kendi takvimi
+
+Sayfaya göre TrollStore, geliştirici imzası ve kişisel Apple ID aynı paketi kullanır; ama süreler farklıdır.
+
+- **Laboratuvardaki iPad (TrollStore):** İmzalama yok, süre sınırı yok, ara ara yeniden yükleme yok. Takvimde bu cihaz için yazılacak bir tarih yok. Ayrıca programlar önce cihazın kendi koduna çevrildiği için bu iPad’de uygulama belirgin şekilde daha hızlı çalışıyor.
+- **Kulübün diğer iPad’i (geliştirici imzası):** Okulun Apple Developer hesabıyla imzalandı. İmza bir yıl geçerli, her hafta yeniden imzalamak gerekmiyor. Murat Bey imza tarihinden bir yıl sonrasını takvime yazdı. Kurulumdan önce iPad’in UDID’si cihaz listesine eklenmiş, App ID’de Extended Virtual Addressing ve Increased Memory Limit açılmış, ardından yeni bir provisioning profile oluşturulmuştu.
+- **Kendi iPhone’u (kişisel Apple ID):** Geliştirici üyeliği olmadan, kişisel Apple ID ve bir sideload aracıyla yükledi. Bu durumda iki yetenek açılamadığı için Android uygulamaları uyumluluk modunda çalışıyor: daha yavaş, daha az bellekle. İmza 7 gün sonra sona eriyor; takvimde her hafta bir hatırlatma var.
+
+## Yeni sürümler web sitesinden gelir
+
+ALink Apps+ App Store’dan geçmez; yeni sürümler doğrudan web sitesindeki sayfada yayımlanır. Murat Bey bu yüzden sayfadaki sürüm numarasına ayda bir bakıyor. Yeni bir paket çıktığında aynı yöntemle yeniden yüklüyor.
+
+## Lisans cihaza bağlı
+
+Linux platformu için lisans gerekmez. Android platformu bir lisans gerektirir; lisans uygulama içinde alınır veya bir etkinleştirme koduyla etkinleştirilir ve yalnızca o cihazda çalışır. Lisansı almak, etkinleştirmek, yenilemek veya taşımak için uygulama license-plus.alinkgram.com adresine bağlanır. Hesap gerekmez. Murat Bey her iPad için lisans durumunu da takvime not etti.
+
+## Ayarlar’da bakılacak iki şey
+
+- **Depolama:** Android’in depolama boyutu Ayarlar’dan belirlenebiliyor. Öğrencilerin uygulaması küçük olsa da ileride sensör kayıtları büyürse buradan artıracaklar.
+- **İstatistikler:** Kullanım istatistikleri ve çökme raporları Ayarlar’dan kapatılabilir. Sayfaya göre bunlar yazdıklarınızı, dosya adlarını ve komutları asla içermez.
+
+## Dürüst sınırlar
+
+- TrollStore yalnızca desteklediği iOS sürümlerinde mümkün.
+- Geliştirici imzası bir Apple Developer hesabı gerektirir ve TrollStore’a göre daha yavaştır.
+- Bir sorun olursa support@alinkgram.com adresine yazmak veya [Telegram grubuna](https://t.me/ALinkApps_chat) katılmak gerekiyor; ALink Apps+ kullandığınızı belirtin.
+
+Yükleme yöntemlerinin ayrıntıları sayfanın [Yükleme bölümünde](https://alinkgram.com/tr/apps/plus/#install).
+
+Bu yazıyı ALink Apps+’ın geliştiricisi Chao Zhang yazdı.
