@@ -1,0 +1,41 @@
+---
+title: "Una investigadora de UX en Monterrey organiza pruebas de usabilidad con la app de su equipo: una ROM limpia, una instantánea por participante e identificadores nuevos (ALink Space)"
+description: "Cómo una investigadora de UX en Monterrey usa ALink Space en un iPhone para sus sesiones de prueba de usabilidad: ROM con pantalla de inicio preparada, instantáneas para volver al estado limpio, identificadores nuevos, nombre y modelo, notificaciones por ROM y límites."
+---
+
+Antes que nada: soy el desarrollador de ALink Space, Chao Zhang, y este texto trata de mi propia app. Todo lo que describo abajo (funciones, requisitos y límites) sale de la [página de ALink Space](https://alinkgram.com/es/space/): versión 1.0.5, iOS 15 o posterior, iPhone y iPad.
+
+## Doce participantes, un solo iPhone
+
+Daniela (nombre cambiado) es investigadora de UX en una agencia pequeña de Monterrey. Su equipo está terminando una app propia para reservar canchas deportivas, y ella organiza pruebas de usabilidad: cada participante se sienta veinte minutos con un iPhone y trata de hacer su primera reservación sin ayuda.
+
+El problema siempre era el mismo. Después del primer participante, la app ya “recuerda” cosas: la cuenta creada, los permisos aceptados, la última búsqueda. Borrar y reinstalar entre sesiones tomaba tiempo y a veces quedaban restos.
+
+## Una ROM preparada como punto de partida
+
+En ALink Space cada ROM es un dispositivo propio, con su pantalla de inicio, sus apps y sus datos. No es una máquina virtual: las apps se ejecutan directamente en el iPhone. Daniela creó una ROM llamada “Sesiones” y la dejó como la vería un usuario común:
+
+- Colocó los iconos donde quiso, con huecos incluidos, y agrupó apps en carpetas; lo demás queda en la Biblioteca de apps.
+- Le puso nombre a la ROM y eligió el modelo que muestra.
+- Ajustó idioma y región a español de México, solo para esa ROM. Los ajustes de su propio iPhone no cambian.
+
+La build de prueba es un .ipa sin cifrar que compiló su equipo. Lo importó desde Archivos; con un certificado de desarrollador configurado una vez, las apps se firman automáticamente dentro de ALink Space.
+
+## Instantánea antes de cada participante
+
+Con la ROM lista y la app recién instalada, Daniela hace una instantánea. Al terminar cada sesión, vuelve a esa instantánea y la app queda como nueva para la siguiente persona.
+
+Además usa “Restablecer identificadores del dispositivo”, que le da a la ROM un conjunto nuevo de identificadores. Así la app de su equipo ve identificadores nuevos en cada sesión, algo útil para revisar la pantalla de bienvenida y los avisos de primer uso.
+
+Cada ROM tiene su propio Centro de control y sus propias notificaciones, así que las notificaciones de prueba no se mezclan con las del iPhone personal de Daniela. Al final de la semana exporta la ROM entera a un archivo para guardarla con el reporte.
+
+## Con total franqueza
+
+- ALink Space no ofrece ninguna app; solo se instalan paquetes sin cifrar que uno tiene derecho a usar.
+- Las apps cifradas descargadas del App Store no se pueden ejecutar, y no todas las apps funcionan correctamente.
+- La caducidad de la firma depende de las reglas del método de firma; la licencia está vinculada al dispositivo.
+- La página pide respaldar lo importante: la exportación de ROM y las instantáneas ayudan, pero la app se ofrece tal cual.
+
+La lista completa de ajustes por ROM está en la [sección de ajustes del dispositivo](https://alinkgram.com/es/space/#environment). Si algo falla, escribe a support@alinkgram.com e indica que usas ALink Space.
+
+Escrito por Chao Zhang, desarrollador de ALink Space.
