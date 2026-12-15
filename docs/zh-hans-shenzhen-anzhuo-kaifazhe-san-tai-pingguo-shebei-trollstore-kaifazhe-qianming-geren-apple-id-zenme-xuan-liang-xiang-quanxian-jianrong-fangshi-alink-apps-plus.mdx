@@ -1,0 +1,52 @@
+---
+title: "深圳一位安卓开发者手上的三台苹果设备：TrollStore、开发者签名、个人 Apple ID 怎么选，两项权限和兼容方式（ALink Apps+）"
+description: "一位深圳的安卓开发者用 ALink Apps+ 1.2.5 在三台不同的 iPhone 和 iPad 上装自己的安卓 App：TrollStore、开发者签名、个人 Apple ID 三种方式各自的优点和注意事项，两项 App ID 权限的设置步骤，以及官网写明的授权与隐私说明。"
+---
+
+说明：我是 ALink Apps+ 的开发者 Chao Zhang，这篇写的是我自己的 App。功能、要求和限制都以官网页面 [alinkgram.com/zh/apps/plus/](https://alinkgram.com/zh/apps/plus/) 为准。
+
+## 一个人，三台设备
+
+阿杰在深圳做安卓开发，业余维护一个自己写的记账 App。最近几位用 iPhone 的朋友也想试试，他手边正好有三台苹果设备：一台旧 iPad、一台工作用的 iPhone，还有他妈妈的 iPhone。三台设备情况不同，正好把官网写的三种安装方式都用了一遍。
+
+先交代背景：ALink Apps+ 1.2.5 是 ALink Apps 在开发者网站上发布的版本，不经过 App Store。它用你手上的 APK 在 iPhone 和 iPad 上安装安卓应用，并自带 Linux 终端。安装包约 550 MB，需要 iOS 15 或更高版本，装好后是一个紫色图标的独立 App。三种方式用的是同一个安装包。
+
+## 旧 iPad：TrollStore
+
+旧 iPad 的系统版本在 TrollStore 支持范围内。他从官网下载安装包，在“文件”App 里用 TrollStore 打开并安装。
+
+官网列出的优点：程序和应用会先翻译成设备自身的代码再运行，速度比另外两种方式快；不用签名，不会过期，也不用隔一段时间重装；可用内存更多，大型应用更稳定。注意事项只有一条：只能在 TrollStore 支持的 iOS 版本上用。
+
+## 工作 iPhone：开发者签名
+
+工作 iPhone 的系统版本装不了 TrollStore，好在阿杰有 Apple 开发者帐号（付费会员）。步骤是：
+
+1. 把这台 iPhone 的 UDID 加进开发者帐号的设备列表；
+2. 在 developer.apple.com 的 Certificates, Identifiers & Profiles › Identifiers 里，为签名用的 App ID 勾选 Extended Virtual Addressing（扩展虚拟寻址）和 Increased Memory Limit（提高内存上限），保存；
+3. 用这个 App ID 重新生成描述文件，再在签名工具里用它签名安装。
+
+签名一年有效，不用每周重签，安卓应用和 Linux 终端都能用。官网也写明了代价：没有代码翻译加速，运行比 TrollStore 慢。少了那两项权限安卓应用也能跑，只是会改用兼容方式，速度更慢、可用内存更少。
+
+## 妈妈的 iPhone：个人 Apple ID
+
+妈妈的 iPhone 只能用个人 Apple ID 加侧载工具签名。个人帐号开不了上面那两项权限，所以安卓应用以兼容方式运行：速度更慢、可用内存更少，大型应用可能不够稳定；签名 7 天过期，需要定期重新签名。记账 App 很小，用起来没问题，阿杰在自己手机上设了每周提醒，周末回家顺手续签。
+
+## 三台设备上都一样的部分
+
+- 安卓应用全屏显示，绕开刘海和灵动岛，顶部是 iOS 的时间和状态图标；
+- 底部有返回、主页和最近任务键，最近任务里可以逐个关掉后台应用或一键清空；
+- 从左右边缘向内滑就是返回；
+- 剪贴板互通：在 iOS 里复制的金额可以直接粘贴到记账 App 里；
+- 横屏时画面跟着转，iPad 上会适配大屏；
+- 安卓的存储空间可以在设置里自己调。
+
+## 需要知道的
+
+- 安卓平台需要授权，在 App 里领取或用激活码激活，仅限本机使用，三台设备各自需要授权。
+- 使用统计和崩溃报告可以在设置里关闭，它们不包含你输入的内容、文件名和命令。领取、激活、续期或转移安卓授权时才会连接 license-plus.alinkgram.com，不需要帐号。
+- 只安装你有权使用的 APK。这里装的是阿杰自己写的 App。
+
+下载和详细说明见 [ALink Apps+ 官网页面](https://alinkgram.com/zh/apps/plus/)。有问题可以到页面上的 Telegram 交流群：[t.me/ALinkApps_chat](https://t.me/ALinkApps_chat)。
+
+本文由 ALink Apps+ 的开发者 Chao Zhang 撰写。
+

@@ -1,0 +1,44 @@
+---
+title: "Una voluntaria de una radio comunitaria en Puebla usa varias copias de su app de código abierto: datos separados, notificaciones por ROM, instantáneas y exportar a otro iPad (ALink Space)"
+description: "Cómo una voluntaria de una radio comunitaria en Puebla usa ALink Space 1.0.4 para tener varias copias de una app de código abierto que ella misma compila, cada una con sus datos, Centro de control y notificaciones por ROM, instantáneas y exportación de una ROM completa a otro iPad, con los límites de la página oficial."
+---
+
+Aclaración: soy el desarrollador de ALink Space, Chao Zhang, y aquí hablo de mi propia app. Todo lo que digo sobre funciones, requisitos y límites viene de la página [alinkgram.com/es/space/](https://alinkgram.com/es/space/).
+
+## Tres cuentas, una sola app
+
+Lupita es voluntaria en una radio comunitaria de Puebla. Lleva la cuenta de la radio en una red social descentralizada, la cuenta del taller de periodismo para jóvenes y su cuenta personal. Para eso usa un cliente de código abierto que ella misma compila desde el código fuente, como permite su licencia. El cliente que eligió maneja una sola cuenta a la vez, y cerrar y abrir sesión varias veces al día terminaba en publicaciones hechas desde la cuenta equivocada.
+
+## Varias copias, cada una con sus datos
+
+ALink Space ejecuta apps de iOS en el iPhone y el iPad dentro de ROM. Cada ROM es un dispositivo independiente, con su propia pantalla de inicio, sus apps y sus datos. No es una máquina virtual y no hay hardware emulado: las apps se ejecutan de forma nativa en el dispositivo.
+
+Lupita creó tres ROM, “Radio”, “Taller” y “Personal”, e instaló la misma app en cada una. Cuando la misma app está en varias ROM, cada copia conserva sus propios datos, así que cada una tiene su sesión iniciada con una cuenta distinta.
+
+## Notificaciones en su lugar
+
+Cada ROM tiene su propio Centro de control y sus propias notificaciones. Durante la transmisión del sábado solo abre “Radio”; las menciones de su cuenta personal se quedan en “Personal”. Para distinguir las ROM a simple vista, a cada una le puso un nombre de dispositivo en los ajustes de la ROM y acomodó la pantalla de inicio a su gusto, con iconos donde quiere, incluso dejando huecos.
+
+## Instalar y actualizar
+
+Compila la app como paquete .ipa sin cifrar, la elige en Archivos con Importar desde Archivos y la instala en cada ROM. Firma con un certificado de desarrollador que le presta el colectivo de la radio; una vez configurado, las apps se firman automáticamente dentro de ALink Space.
+
+Antes de actualizar la app, toma una instantánea de cada ROM. Si la versión nueva da problemas, vuelve al estado de la instantánea.
+
+## Cambio de iPad
+
+Este mes la radio le asignó otro iPad. En lugar de configurar todo desde cero, exportó la ROM “Radio” completa a un archivo y la pasó al iPad nuevo, como permite la exportación de ROM. Las otras dos ROM se quedaron en su iPad personal.
+
+## Para ser honestos
+
+- No todas las apps funcionan correctamente.
+- Las apps cifradas descargadas del App Store no se pueden ejecutar.
+- ALink Space no ofrece ninguna app: instalas paquetes sin cifrar que tienes derecho a usar. Lupita solo instala una app que compila ella misma con permiso de su licencia.
+- Se necesita un iPhone o iPad con iOS 15 o posterior y una forma de firmar: Apple ID personal, certificado de desarrollador o TrollStore. La caducidad y otros límites siguen las reglas de esa forma de firmar.
+- La licencia está ligada al dispositivo y se obtiene en los Ajustes de ALink Space; en el iPad nuevo hace falta su propia licencia.
+- Las ROM, las apps y los datos se quedan en el dispositivo y no se recopilan estadísticas de uso. Según la política de privacidad, el registro de funcionamiento del propio ALink Space se envía a log.alinkgram.com y se borra a los 16 días; no incluye certificados, contraseñas, códigos de licencia ni datos de las apps.
+
+Descarga y todos los detalles en la página de [ALink Space](https://alinkgram.com/es/space/).
+
+Este texto lo escribió el desarrollador de ALink Space, Chao Zhang.
+
