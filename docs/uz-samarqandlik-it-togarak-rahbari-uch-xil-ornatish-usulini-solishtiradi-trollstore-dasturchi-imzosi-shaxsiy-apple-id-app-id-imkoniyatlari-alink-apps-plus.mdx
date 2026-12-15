@@ -1,0 +1,46 @@
+---
+title: "Samarqandlik IT to‘garak rahbari uch xil o‘rnatish usulini solishtiradi: TrollStore, dasturchi imzosi va shaxsiy Apple ID, App ID’dagi ikki imkoniyat (ALink Apps+)"
+description: "Samarqanddagi maktab IT to‘garagi rahbari o‘quvchilar yozgan Android ilovalarini uchta har xil iPad’da ishga tushirish uchun ALink Apps+ 1.2.5 ning uch o‘rnatish usulini solishtiradi: tezlik, xotira, imzo muddati, App ID imkoniyatlari va litsenziya."
+---
+
+Avval ochiq aytay: Men ALink Apps+ dasturchisi Chao Zhang, bu maqola o‘zimning ilovam haqida. Imkoniyatlar, talablar va cheklovlar [alinkgram.com/uz/apps/plus/](https://alinkgram.com/uz/apps/plus/) sahifasidan olingan.
+
+## Uchta iPad, uchta vaziyat
+
+Dilshod (ismi o‘zgartirilgan) Samarqanddagi maktabda IT to‘garagini olib boradi. O‘quvchilar Android Studio’da kichik ilovalar yozishadi: viktorina, dars jadvali, so‘z o‘yini. Yil oxiridagi ko‘rgazmada bu ilovalarni ota-onalarga planshetda ko‘rsatish kerak, lekin to‘garakda faqat iPad’lar bor, ular ham har xil.
+
+ALink Apps+ o‘zingizdagi APK fayllaridan iPhone va iPad’ga Android ilovalarini o‘rnatadi. TrollStore, dasturchi imzosi va shaxsiy Apple ID bir xil paketdan foydalanadi. Dilshod uchala usulni ham sinab ko‘rdi.
+
+## 1-iPad: TrollStore
+
+Eski iPad’lardan biri TrollStore qo‘llab-quvvatlaydigan iOS versiyasida qolgan. Bu sahifadagi tavsiya etilgan usul: dasturlar va ilovalar avval qurilmaning o‘z kodiga o‘giriladi, keyin ishga tushadi. Imzolash shart emas, muddati tugamaydi, foydalanish mumkin bo‘lgan xotira ko‘proq. Paketni “Fayllar” ilovasida TrollStore bilan ochib o‘rnatdi. O‘quvchilarning so‘z o‘yini aynan shu iPad’da eng ravon ishladi.
+
+## 2-iPad: dasturchi imzosi
+
+Maktabning yangi iPad’ida TrollStore ishlamaydi. Dilshodning pullik Apple Developer hisobi bor. Avval iPad’ni hisobdagi qurilmalar ro‘yxatiga (UDID) qo‘shdi. Keyin developer.apple.com saytida, Certificates, Identifiers & Profiles › Identifiers bo‘limida imzolash uchun foydalanadigan App ID’da ikkita imkoniyatni belgiladi:
+
+1. Extended Virtual Addressing
+2. Increased Memory Limit
+
+So‘ng shu App ID uchun yangi provisioning profile yaratib, imzolash vositasida ishlatdi. Imzo bir yil amal qiladi, shuning uchun ko‘rgazmagacha qayta imzolash shart emas. Qurilmaning o‘z kodiga o‘girish yo‘q, shu sababli TrollStore’dagidan sekinroq, lekin Android ilovalari ham, Linux terminali ham ishlaydi.
+
+## 3-iPad: shaxsiy Apple ID
+
+Uchinchi iPad o‘quvchilardan birining oilasiga tegishli. U yerda shaxsiy Apple ID va sideload vositasi ishlatildi. Bu holda yuqoridagi ikki imkoniyatni yoqib bo‘lmaydi, shuning uchun Android ilovalari moslik rejimida ishlaydi: sekinroq, xotira kamroq, katta ilovalar kamroq barqaror bo‘lishi mumkin. Bunday imzo 7 kundan keyin tugaydi va muntazam yangilab turilishi kerak. Viktorina ilovasi uchun bu yetarli bo‘ldi.
+
+## Dilshodning xulosasi
+
+- Katta yoki og‘ir ilovalar uchun: TrollStore.
+- TrollStore bo‘lmasa: dasturchi imzosi va App ID’dagi ikki imkoniyat.
+- Kichik ilovani tez ko‘rsatish uchun: shaxsiy Apple ID, lekin moslik rejimini hisobga olish kerak.
+
+## Litsenziya va maxfiylik
+
+- Android platformasi uchun litsenziya kerak: uni ilovada olish yoki faollashtirish kodi bilan faollashtirish mumkin, u faqat shu qurilmada ishlaydi. Shuning uchun har bir iPad’da alohida litsenziya oldi. Linux platformasi litsenziya talab qilmaydi.
+- Kiritilgan narsalar, fayllar va ilovalar ma’lumotlari qurilmada qoladi. Foydalanish statistikasi va ishdan chiqish hisobotlari Sozlamalarda o‘chiriladi. Ilova faqat Android litsenziyasi uchun license-plus.alinkgram.com bilan bog‘lanadi, hisob kerak emas.
+- Ilova App Store orqali emas, sahifada chiqariladi: 1.2.5 versiyasi, taxminan 550 MB, iOS 15 yoki undan yangisi.
+
+Savollar bo‘lsa, support@alinkgram.com manziliga yozing yoki [Telegram guruhiga](https://t.me/ALinkApps_chat) qo‘shiling. Yuklab olish va batafsil ma’lumot: [ALink Apps+](https://alinkgram.com/uz/apps/plus/).
+
+Maqolani ALink Apps+ dasturchisi Chao Zhang yozgan.
+
