@@ -1,0 +1,52 @@
+---
+title: "Programistka z Gdańska czyta politykę prywatności, zanim wgra buildy klienta: co zostaje na urządzeniu, pęk kluczy, Apple ID, licencja, dziennik usuwany po 16 dniach (ALink Space)"
+description: "Programistka z Gdańska sprawdza ALink Space 1.0.4, zanim zacznie testować w nim buildy klienta: co zostaje na urządzeniu, certyfikaty w pęku kluczy, podpisywanie przez Apple ID bez przekazywania hasła, sprawdzanie licencji, dziennik działania, osobne Centrum sterowania i powiadomienia w każdym ROM-ie."
+---
+
+Informacja: jestem twórcą ALink Space, Chao Zhang, i piszę o własnej aplikacji. Wszystko o funkcjach, wymaganiach i ograniczeniach pochodzi ze strony [alinkgram.com/pl/space/](https://alinkgram.com/pl/space/) i z polityki prywatności opublikowanej na tej stronie.
+
+## Najpierw lektura, potem instalacja
+
+Agnieszka prowadzi w Gdańsku jednoosobową firmę i pisze aplikacje na iOS dla lokalnych firm. Chciała testować buildy klientów w osobnych ROM-ach ALink Space na swoim iPhonie. Klienci pytają ją jednak, gdzie trafiają ich dane, więc zanim cokolwiek zainstalowała, przeczytała politykę prywatności. Oto jej notatki.
+
+Najpierw krótko o samej aplikacji: ALink Space uruchamia aplikacje na iOS w ROM-ach. Każdy ROM to osobne urządzenie z własnym ekranem początkowym, aplikacjami i danymi. To nie jest maszyna wirtualna: aplikacje działają natywnie na urządzeniu.
+
+## Co zostaje na urządzeniu
+
+Według polityki na urządzeniu zostają i nigdy nie są przesyłane: ROM-y, zainstalowane aplikacje i ich dane, zrzuty ekranu, migawki, ustawiona nazwa urządzenia, model, wirtualna lokalizacja, proxy i strefa czasowa oraz zaimportowane certyfikaty podpisu. Certyfikaty są przechowywane w systemowym pęku kluczy. Agnieszka importuje swój certyfikat developerski, więc ten punkt był dla niej ważny.
+
+ALink Space nie zbiera statystyk użycia, nie wyświetla reklam, nie śledzi tego, co robisz w aplikacjach, i nie odczytuje danych aplikacji w ROM-ach.
+
+## Kiedy aplikacja łączy się z internetem
+
+Agnieszka spisała wszystkie sytuacje wymienione w polityce:
+
+1. **Instalacja z adresu URL** pobiera pakiet bezpośrednio z podanego adresu.
+2. Przy podpisywaniu za pomocą Apple ID ALink Space łączy się bezpośrednio z serwerami Apple; hasło nie przechodzi przez twórcę aplikacji.
+3. Przy sprawdzaniu licencji wysyłany jest klucz publiczny wygenerowany na urządzeniu, kod licencji i wersja aplikacji. Serwer zapisuje zakres sieci (pierwszą część adresu IP) i czas, wyłącznie po to, aby zapobiegać nadużywaniu licencji.
+4. Strona „Aplikacje” pobiera bezpośrednio z ich adresów dodane źródła aplikacji, źródło ALink w alinkgram.com i ich ikony.
+5. Przy instalacji aplikacji na tym urządzeniu ALink Space prosi serwer licencji o manifest instalacji z Bundle ID i wersją; serwer ich nie przechowuje, a sam pakiet nie opuszcza urządzenia.
+6. Dziennik działania trafia automatycznie na log.alinkgram.com i jest usuwany po 16 dniach. Zawiera m.in. informacje o instalacji i podpisywaniu, Bundle ID otwieranych aplikacji, nazwy wybranych plików, komunikaty o błędach i wyjście debugowania aplikacji, ale nie zawiera certyfikatów, haseł, kodów licencji ani danych aplikacji.
+
+Punkt 6 Agnieszka zapisała klientom wprost: nazwy plików i wyjście debugowania ich buildów mogą trafić do dziennika, dlatego w nazwach plików nie umieszcza nazw klientów.
+
+## Jak usunąć dane
+
+Usunięcie ROM-u albo całego ALink Space usuwa wszystkie dane na urządzeniu. Aby dezaktywować licencję lub usunąć jej zapisy, trzeba skontaktować się z twórcą przez stronę internetową.
+
+## A w codziennej pracy
+
+Każdy klient ma własny ROM. Każdy ROM ma własne Centrum sterowania i własne powiadomienia, więc powiadomienia testowe jednego klienta nie mieszają się z powiadomieniami drugiego. Buildy instaluje przez **Import z aplikacji Pliki**, wybierając plik .ipa, a aplikacje są podpisywane automatycznie jej certyfikatem developerskim.
+
+## Szczerze mówiąc
+
+- ALink Space nie udostępnia żadnych aplikacji; instaluje się niezaszyfrowane pakiety, do których ma się prawo. W przypadku Agnieszki to buildy, które klienci zlecili jej przygotować.
+- Nie każda aplikacja działa prawidłowo, a zaszyfrowane aplikacje pobrane z App Store nie mogą działać.
+- Wygasanie i inne ograniczenia podpisu zależą od wybranego sposobu podpisywania.
+- Potrzebny jest iPhone lub iPad z iOS 15 lub nowszym; okna działają w iPadOS.
+- Licencja jest powiązana z urządzeniem i odbiera się ją w Ustawieniach ALink Space.
+
+Pobieranie i szczegóły na stronie [ALink Space](https://alinkgram.com/pl/space/).
+
+Ten tekst napisał twórca ALink Space, Chao Zhang.
+

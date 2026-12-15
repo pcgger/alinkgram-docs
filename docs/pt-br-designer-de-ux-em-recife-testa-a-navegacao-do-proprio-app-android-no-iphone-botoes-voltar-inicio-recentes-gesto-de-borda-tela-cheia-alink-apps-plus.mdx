@@ -1,0 +1,45 @@
+---
+title: "Designer de UX em Recife testa a navegação do próprio app Android no iPhone: Voltar, Início e Recentes, gesto de voltar pela borda e tela cheia com barras translúcidas (ALink Apps+)"
+description: "Como uma designer de UX de Recife usa o ALink Apps+ 1.2.5 para revisar a navegação do app Android que a equipe dela criou, direto no iPhone: botões Voltar, Início e Recentes, fechar apps em segundo plano, gesto de voltar pela borda, tela cheia com notch e Dynamic Island, e as três formas de instalar."
+---
+
+Transparência: sou o desenvolvedor do ALink Apps+, Chao Zhang, e escrevo sobre o meu próprio app. Tudo o que aparece aqui sobre recursos, requisitos e limites foi tirado da página [alinkgram.com/pt-br/apps/plus/](https://alinkgram.com/pt-br/apps/plus/).
+
+## Uma revisão de navegação sem celular Android
+
+Juliana é designer de UX em uma pequena agência de Recife. A equipe dela fez um app Android para uma rede de academias do bairro: agenda de aulas, check-in e avisos. Antes de cada entrega, ela revisa a navegação tela por tela. O problema é que o celular dela é um iPhone, e o celular Android da agência vive emprestado para quem está programando.
+
+Ela passou a fazer essa revisão no próprio iPhone com o ALink Apps+, que instala apps Android a partir dos APKs que você tem. O APK é o build de teste que a equipe gera a cada sprint.
+
+## O que ela confere
+
+**1. Botão Voltar.** Na parte de baixo ficam os botões Voltar, Início e Recentes. Juliana percorre o fluxo de check-in e aperta Voltar em cada etapa para ver se o app volta para a tela certa ou se sai de repente. Foi assim que ela achou um bug: na tela de confirmação, Voltar levava de novo ao pagamento.
+
+**2. Gesto de voltar pela borda.** Deslizar a partir da borda esquerda ou direita também volta, com uma curva que acompanha o dedo, como nos celulares Android mais populares. Ela testa as mesmas telas com o gesto, porque muitos alunos da academia navegam assim.
+
+**3. Recentes.** Em Recentes, dá para ver os apps em segundo plano, fechar um por um ou limpar todos de uma vez. Juliana usa isso para conferir o que acontece quando o app é fechado no meio de um agendamento e aberto de novo: o formulário deveria continuar preenchido, e não continuava. Mais um item para a lista.
+
+**4. Tela cheia.** Os apps Android ocupam a tela inteira, contornando o notch e a Dynamic Island. No topo ficam a hora e os ícones de status do iOS, e as barras superior e inferior são translúcidas. Isso mostrou que o cabeçalho do app ficava parcialmente escondido atrás da barra de cima em uma das telas.
+
+**5. Área de transferência compartilhada.** Ela copia no app Android a mensagem de erro que aparece e cola direto no quadro de tarefas da equipe, no iOS.
+
+## Como ela instalou
+
+A página descreve três formas de instalar com o mesmo pacote:
+
+- **TrollStore:** a recomendada pela página, sem assinatura e sem expiração, mas só nas versões do iOS compatíveis com o TrollStore.
+- **Assinatura de desenvolvedor:** com uma conta Apple Developer paga, vale por um ano; o dispositivo precisa estar na lista de dispositivos da conta (UDID). Roda mais devagar do que com o TrollStore.
+- **Apple ID pessoal:** os apps Android rodam em modo de compatibilidade, mais lentos e com menos memória, e a assinatura expira em 7 dias.
+
+A agência já tinha conta de desenvolvedor, então Juliana usou a assinatura de desenvolvedor e marcou no App ID os dois recursos recomendados, Extended Virtual Addressing e Increased Memory Limit. Sem eles, os apps também rodam, mas em modo de compatibilidade.
+
+## Para ter em mente
+
+- Versão 1.2.5, cerca de 550 MB, iOS 15 ou posterior; é um app separado, com ícone roxo, baixado do site, não da App Store.
+- A plataforma Android precisa de uma licença, que vale só para aquele dispositivo.
+- Os dados dos apps ficam no dispositivo, e as estatísticas de uso e os relatórios de falhas podem ser desativados em Configurações.
+
+Dúvidas: support@alinkgram.com ou o [grupo no Telegram](https://t.me/ALinkApps_chat), avisando que você usa o ALink Apps+. Download e detalhes na página do [ALink Apps+](https://alinkgram.com/pt-br/apps/plus/).
+
+Este texto foi escrito pelo desenvolvedor do ALink Apps+, Chao Zhang.
+

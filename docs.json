@@ -231,12 +231,20 @@
           "href": "/pt-br-desenvolvedora-ios-em-recife-testando-o-proprio-app-em-varias-roms-idioma-fuso-horario-localizacao-virtual-snapshots-alink-space"
         },
         {
+          "title": "Designer de UX em Recife testa a navegação do próprio app Android no iPhone: Voltar, Início e Recentes, gesto de voltar pela borda e tela cheia com barras translúcidas (ALink Apps+)",
+          "href": "/pt-br-designer-de-ux-em-recife-testa-a-navegacao-do-proprio-app-android-no-iphone-botoes-voltar-inicio-recentes-gesto-de-borda-tela-cheia-alink-apps-plus"
+        },
+        {
           "title": "Een imker in Friesland bewaart video's uit Telegram-imkersgroepen op de NAS: automatisch opslaan, streamen, ingebouwde Tailscale, bulkdownload en chatexport in ALinkgram",
           "href": "/nl-een-imker-in-friesland-bewaart-videos-uit-telegram-imkersgroepen-op-de-nas-automatisch-opslaan-streamen-ingebouwde-tailscale-bulkdownload-en-chatexport-alinkgram"
         },
         {
           "title": "Ein Entwickler in Dresden testet seine Open-Source-Wander-App: virtueller Standort, Proxy, Gerätename und Modell, Kennungen zurücksetzen (ALink Space)",
           "href": "/de-entwickler-in-dresden-testet-seine-open-source-wander-app-virtueller-standort-proxy-geraetename-modell-kennungen-zuruecksetzen-alink-space"
+        },
+        {
+          "title": "Eine Chorleiterin in Dresden organisiert ihren Chor über Telegram: Gruppen-Sprachchats für Stimmproben, Bots und Mini-Apps, Geheime Chats, unbegrenzt anheften, Entwürfe und Erinnerungen (ALinkgram)",
+          "href": "/de-chorleiterin-in-dresden-gruppen-sprachchats-fuer-stimmproben-bots-und-mini-apps-geheime-chats-unbegrenzt-anheften-entwuerfe-erinnern-alinkgram"
         },
         {
           "title": "Eine Tanzlehrerin in Leipzig übt Choreografien mit Videos aus Telegram-Kanälen: Kurzvideo-Modus, NAS-Ablage und DLNA in ALinkgram",
@@ -381,6 +389,10 @@
         {
           "title": "Programista z Wrocławia, domowy NAS i rodzinna grupa na Telegramie: SMB, automatyczny zapis zdjęć, wbudowany Tailscale, strumieniowanie wideo i eksport czatu w ALinkgram",
           "href": "/pl-wroclaw-programista-domowy-nas-rodzinna-grupa-telegram-smb-automatyczny-zapis-zdjec-wbudowany-tailscale-strumieniowanie-wideo-eksport-czatu-alinkgram"
+        },
+        {
+          "title": "Programistka z Gdańska czyta politykę prywatności, zanim wgra buildy klienta: co zostaje na urządzeniu, pęk kluczy, Apple ID, licencja, dziennik usuwany po 16 dniach (ALink Space)",
+          "href": "/pl-programistka-z-gdanska-czyta-polityke-prywatnosci-alink-space-co-zostaje-na-urzadzeniu-pek-kluczy-apple-id-licencja-dziennik-16-dni-centrum-sterowania"
         },
         {
           "title": "Pulling two signed pages out of a forty-page PDF: the Split PDF modes in ALink Tools and what stays intact",
