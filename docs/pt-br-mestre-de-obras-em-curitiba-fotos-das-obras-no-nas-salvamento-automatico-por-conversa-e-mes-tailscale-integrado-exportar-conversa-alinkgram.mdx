@@ -1,0 +1,42 @@
+---
+title: "Um mestre de obras em Curitiba guarda as fotos de cada obra no NAS: salvamento automático dos grupos escolhidos, arquivo por conversa e mês, Tailscale integrado e conversas exportadas como página web (ALinkgram)"
+description: "Um mestre de obras em Curitiba usa o ALinkgram no iPhone e no iPad para levar as fotos e vídeos dos grupos de cada obra para o NAS de casa: WebDAV e SMB, salvamento automático por conversa e mês, Tailscale integrado, download em lote por tipo e data e exportação da conversa como página web."
+---
+
+Transparência: sou Chao Zhang, desenvolvedor do ALinkgram, e este texto fala do meu próprio app. O ALinkgram é um cliente não oficial de terceiros do Telegram para iPhone e iPad e não tem afiliação com o Telegram. Você entra com a sua própria conta do Telegram, e as conversas continuam sincronizadas com os apps oficiais.
+
+## Três obras, três grupos, milhares de fotos
+
+O Márcio é mestre de obras em Curitiba e toca três reformas ao mesmo tempo. Cada obra tem um grupo no Telegram com o cliente, o engenheiro e os fornecedores. Ali chegam fotos da laje antes da concretagem, vídeos do teste de estanqueidade no banheiro e PDFs de orçamento. O celular dele lotava todo mês, e quando o cliente perguntava "como estava a parede antes do reboco?", achar a foto certa levava meia hora.
+
+Em casa ele tem um NAS pequeno. A ideia era simples: tudo o que chega nos grupos das obras deveria ir para lá, organizado, sem ele precisar lembrar. Os recursos abaixo estão no site oficial: [alinkgram.com/pt-br/#features](https://alinkgram.com/pt-br/#features).
+
+## Ligando o NAS
+
+O ALinkgram conecta ao NAS por WebDAV ou SMB e aceita certificados autoassinados. O Márcio escolheu os três grupos das obras para salvamento automático: fotos, vídeos e arquivos novos vão direto para o NAS. Ele também definiu o NAS como armazenamento padrão, e o app arquiva tudo por conversa e por mês. Uma mensagem específica, ou uma conversa inteira, também pode ser salva com um toque.
+
+## Do canteiro até em casa
+
+No canteiro, o celular não está na rede de casa. Com o Tailscale integrado, o ALinkgram alcança o NAS de qualquer lugar, sem instalar outro app. Assim o Márcio abre, ali mesmo, o vídeo do teste de estanqueidade de duas semanas atrás: os vídeos salvos tocam direto do NAS, carregando enquanto reproduzem.
+
+## O arquivo antigo
+
+Para os meses anteriores, ele usou o download em lote: escolheu o grupo da obra mais antiga, filtrou por tipo (fotos e vídeos) e por intervalo de datas e baixou tudo de uma vez.
+
+## A entrega da obra
+
+Quando uma reforma termina, o Márcio exporta a conversa do grupo como página web, com fotos, vídeos e arquivos, e guarda no NAS. Se o cliente pedir o histórico, ele compartilha essa página. No iPad, com a tela dividida, ele confere a exportação ao lado da conversa.
+
+## Quando o NAS não aparece
+
+Na primeira tentativa, o NAS não apareceu. A seção de suporte do site, [alinkgram.com/pt-br/#support](https://alinkgram.com/pt-br/#support), explica o que verificar: celular e NAS na mesma rede, permissão de Rede Local liberada para o ALinkgram e, fora de casa, o Tailscale.
+
+## Com franqueza
+
+- Vários NAS e o Tailscale integrado fazem parte do ALinkgram Pro, assim como o modo de vídeos curtos, IA sem limite, detecção automática de anúncios e alertas de palavras-chave.
+- O NAS é seu: backup e espaço em disco continuam sendo responsabilidade de quem o mantém.
+
+Página na App Store: [ALinkgram](https://apps.apple.com/us/app/alinkgram/id6834787235). Dúvidas e sugestões: comunidade [t.me/ALinkgram_chat](https://t.me/ALinkgram_chat).
+
+Repetindo: o ALinkgram é um cliente não oficial de terceiros do Telegram para iPhone e iPad e não tem afiliação com o Telegram. Escrito pelo desenvolvedor, Chao Zhang.
+

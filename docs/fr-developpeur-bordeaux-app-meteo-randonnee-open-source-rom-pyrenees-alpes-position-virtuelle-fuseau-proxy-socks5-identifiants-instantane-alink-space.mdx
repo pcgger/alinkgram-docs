@@ -1,0 +1,43 @@
+---
+title: "Un développeur bordelais teste son app météo de randonnée open source dans plusieurs ROM : position virtuelle Pyrénées et Alpes, fuseau horaire, proxy SOCKS5, nouveaux identifiants et instantanés (ALink Space 1.0.3)"
+description: "Un développeur indépendant de Bordeaux utilise ALink Space 1.0.3 pour tester son app météo de randonnée open source dans des ROM distinctes : position virtuelle, fuseau horaire et langue, proxy HTTP ou SOCKS5, réinitialisation des identifiants, instantanés avant une migration et limites honnêtes."
+---
+
+Transparence : je suis Chao Zhang, le développeur d’ALink Space, et ce texte parle de ma propre app. Les fonctions et les limites décrites ici viennent uniquement de la page officielle : [alinkgram.com/fr/space/](https://alinkgram.com/fr/space/).
+
+## Le contexte
+
+Thomas est développeur indépendant à Bordeaux. Le week-end, il maintient une petite app open source de météo pour randonneurs : elle affiche les prévisions du massif où l’on se trouve, en heure locale, et passe hors ligne quand le réseau disparaît. Il compile lui-même le .ipa, sans chiffrement.
+
+Pour chaque version, il doit vérifier l’app depuis les Pyrénées, depuis les Alpes, en anglais pour ses utilisateurs britanniques, et derrière le proxy d’un client où il travaille la semaine. Changer tous les réglages de son propre iPhone à chaque fois n’était plus tenable.
+
+## Une ROM par scénario
+
+ALink Space exécute des apps iOS dans des ROM. Chaque ROM est un appareil distinct, avec son propre écran d’accueil, ses apps et ses données. Ce n’est pas une machine virtuelle : les apps tournent en natif sur l’iPhone ou l’iPad. Thomas a créé quatre ROM et installé dans chacune la même app ; chaque copie garde ses propres données.
+
+Les réglages d’appareil d’une ROM ne s’appliquent qu’aux apps de cette ROM, et les réglages de l’iPhone ne changent pas :
+
+- **Position virtuelle** : un point près de Gavarnie dans la ROM « Pyrénées », un autre près de Chamonix dans la ROM « Alpes ». L’app les prend pour sa position actuelle.
+- **Langue, région, fuseau horaire** : la ROM « UK » passe en anglais avec la région et le fuseau de Londres, pour vérifier l’affichage des heures de lever du soleil.
+- **Proxy réseau** : la ROM « Client » utilise un proxy SOCKS5, comme le réseau de son client. Un proxy HTTP est aussi possible.
+- **Nom et modèle** : chaque ROM porte un nom et affiche le modèle choisi.
+
+## Repartir de zéro
+
+Pour tester l’écran d’accueil d’une nouvelle installation, Thomas utilise « Réinitialiser les identifiants » : la ROM reçoit un nouvel ensemble d’identifiants d’appareil. Avant de livrer une version qui migre la base de données des favoris, il prend un instantané de chaque ROM. Si la migration casse quelque chose, il revient à l’instantané. À la fin, il exporte la ROM « Alpes » dans un fichier pour la transférer sur l’iPad d’un testeur.
+
+## Installer chaque build
+
+Il choisit le .ipa dans l’app Fichiers, ou saisit l’adresse du paquet publié par son serveur de build pour qu’ALink Space le télécharge et l’installe. La signature se fait dans l’app avec la méthode configurée : Apple ID personnel, certificat de développeur ou TrollStore.
+
+## En toute franchise
+
+- Toutes les apps ne fonctionnent pas correctement, et les apps chiffrées téléchargées depuis l’App Store ne peuvent pas être exécutées.
+- ALink Space ne fournit aucune app : on installe seulement des paquets non chiffrés qu’on a le droit d’utiliser, comme ici sa propre app open source.
+- La durée de validité et les autres limites suivent les règles de la méthode de signature.
+- La licence est liée à l’appareil. Les ROM, les apps et les données restent sur l’appareil.
+
+ALink Space 1.0.3 demande iOS 15 ou une version ultérieure et se télécharge depuis la [page officielle d’ALink Space](https://alinkgram.com/fr/space/). Questions : support@alinkgram.com.
+
+Écrit par le développeur d’ALink Space, Chao Zhang.
+
