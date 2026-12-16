@@ -1,0 +1,42 @@
+---
+title: "A developer in Lisbon checks her open-source habit app’s reminders across time zones: one ROM per time zone, per-ROM notifications, a proxy to her staging server and snapshots (ALink Space 1.0.6)"
+description: "A practical ALink Space 1.0.6 example: a volunteer developer sets a different time zone, date and region in each ROM to test daily reminders, routes one ROM through an HTTP proxy to her staging server, and rolls back with snapshots."
+---
+
+Disclosure up front: I’m Chao Zhang, the developer of ALink Space, so this post is about my own app. Everything below about features, installation and limits comes from the [ALink Space page](https://alinkgram.com/space/).
+
+## The bug report
+
+Inês (not her real name) maintains a small open-source habit tracker in her spare time from Lisbon. Its main feature is a daily reminder: “water the plants at 8 pm”. Two users wrote in during the same week. One in Auckland said the reminder arrived an hour late after the clocks changed; one in São Paulo said the streak counter reset at the wrong time of night. Inês has one iPhone, set to Lisbon time, and did not want to keep changing its clock and region.
+
+## What ALink Space is
+
+ALink Space runs iOS apps on iPhone and iPad in ROMs. Each ROM is a separate device with its own Home Screen, apps and data. It is not a virtual machine: apps run natively on the device. The current version is 1.0.6 and needs iOS 15 or later.
+
+## One ROM per time zone
+
+She built an unencrypted .ipa of her own app and, following the [install section](https://alinkgram.com/space/#install), installed it from the Files app into three ROMs: “Lisboa”, “Auckland” and “São Paulo”. The same app in several ROMs keeps separate data in each, so the three streak counters do not interfere.
+
+Then she used the [device settings](https://alinkgram.com/space/#environment). These apply to the apps in that ROM alone; the iPhone’s own settings are not changed:
+
+- **Time zone, date and time:** each ROM got its own time zone. In the Auckland ROM she also set the date to the night of a clock change to replay the late reminder.
+- **Language and region:** the São Paulo ROM uses Portuguese (Brazil), so she could see the date format her user sees.
+- **Network proxy:** the Lisboa ROM goes through an HTTP proxy on her laptop, so she can watch the app’s sync requests to her staging server while the other ROMs stay on the normal connection.
+
+Each ROM has its own Control Center and notifications, which made it easy to see which ROM’s reminder fired and when.
+
+## Snapshots between attempts
+
+Before each test run she took a snapshot of the Auckland ROM, so after changing the date she could go straight back to a clean state. When the fix was ready she installed the new build into the same ROMs and repeated the steps.
+
+## Limits, stated plainly
+
+- Not every app works properly, and encrypted apps downloaded from the App Store cannot run.
+- Signing uses a personal Apple ID, a developer certificate or TrollStore; expiry and other limits follow the rules of the method you choose.
+- A ROM changes what the apps inside it see. It does not replace a quick check on a real device in the user’s region before release.
+- The licence is tied to your device.
+- The privacy policy says ALink Space sends its own running log to log.alinkgram.com to find problems, deleted after 16 days; it contains no certificates, passwords, licence codes or app data.
+
+Questions go to support@alinkgram.com; mention that you use ALink Space. More: [ALink Space](https://alinkgram.com/space/).
+
+Written by Chao Zhang, developer of ALink Space.
