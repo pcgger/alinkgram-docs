@@ -1,0 +1,40 @@
+---
+title: "À Grenoble, un mainteneur reproduit un bug signalé depuis le Maroc dans son app open source : une ROM en arabe avec la région Maroc, et un instantané avant chaque essai (ALink Space)"
+description: "Exemple concret d’ALink Space 1.0.5 : un développeur bénévole crée une ROM dont la langue et la région diffèrent de celles de son iPhone pour reproduire un bug de mise en page de droite à gauche et de format de date, puis revient à un instantané entre chaque essai."
+---
+
+Je le dis d’emblée : je suis Chao Zhang, le développeur d’ALink Space, donc cet article parle de ma propre app. Toutes les informations sur les fonctions, l’installation et les limites viennent de la [page ALink Space](https://alinkgram.com/fr/space/) de notre site.
+
+## Le ticket
+
+Thomas (prénom modifié) maintient bénévolement, depuis Grenoble, une petite app open source de suivi des dépenses partagées entre colocataires. Un utilisateur de Casablanca ouvre un ticket : avec son iPhone en arabe, la liste des dépenses s’affiche mal alignée, et les dates apparaissent dans un format inattendu. Thomas n’a jamais utilisé un iPhone en arabe et ne veut pas basculer la langue de son propre téléphone pendant une soirée entière.
+
+## Ce qu’est ALink Space
+
+ALink Space exécute des apps iOS sur iPhone et iPad, dans des ROM. Chaque ROM est un appareil distinct, avec son propre écran d’accueil, ses apps et ses données. Ce n’est pas une machine virtuelle : les apps tournent en natif. ALink Space ne fournit aucune app ; Thomas installe le .ipa qu’il compile lui-même à partir de son dépôt.
+
+## Une ROM « Maroc »
+
+Dans les [réglages de l’appareil](https://alinkgram.com/fr/space/#environment) d’une nouvelle ROM, il choisit :
+
+- **Langue et région :** arabe, région Maroc. La page précise que chaque ROM utilise sa propre langue et sa propre région, même si elles diffèrent de celles de l’appareil, et que ces réglages ne s’appliquent qu’aux apps de la ROM.
+- **Fuseau horaire :** celui de Casablanca, pour que les dates « aujourd’hui » et « hier » tombent comme chez l’utilisateur.
+
+Son iPhone reste en français ; seule l’app dans la ROM voit l’arabe.
+
+## Un instantané avant chaque essai
+
+Avant de reproduire le bug, Thomas importe quelques dépenses de test, puis prend un instantané de la ROM. Après chaque essai (ajouter une dépense, changer la devise, supprimer un colocataire), il revient à l’instantané pour repartir exactement du même état. Il installe ensuite le .ipa corrigé dans la même ROM, depuis l’app Fichiers, et rejoue les mêmes étapes.
+
+Il garde aussi une deuxième ROM en français, avec les mêmes données, pour vérifier que la correction ne casse rien dans sa propre langue.
+
+## En toute franchise
+
+- Toutes les apps ne fonctionnent pas correctement, et les apps chiffrées téléchargées depuis l’App Store ne peuvent pas être exécutées.
+- ALink Space ne remplace pas un vrai test par l’utilisateur concerné : Thomas a demandé au rapporteur de confirmer la correction sur son propre iPhone.
+- Il faut iOS 15 ou ultérieur et une méthode de signature (Apple ID personnel, certificat de développeur ou TrollStore) ; la durée de validité suit les règles de cette méthode.
+- La licence est liée à l’appareil et s’obtient dans les Réglages d’ALink Space.
+
+En cas de problème, écris à support@alinkgram.com en précisant que tu utilises ALink Space. Le reste est sur la [page ALink Space](https://alinkgram.com/fr/space/).
+
+Encore une fois : je suis Chao Zhang, le développeur d’ALink Space.
