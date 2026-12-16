@@ -1,0 +1,43 @@
+---
+title: "Een privacybewuste ontwikkelaar in Leiden leest eerst wat ALink Space online doet en test dan haar eigen open-source app: licentiecontrole, Installeren via URL, logboek, ROM’s en meerdere kopieën"
+description: "Een iOS-ontwikkelaar in Leiden zet op een rij wat ALink Space volgens het privacybeleid online doet (licentie, Installeren via URL, Apple ID, installatiemanifest, logboek) en test daarna haar eigen open-source meldapp in een ROM met meerdere kopieën en een snapshot."
+---
+
+Eerlijk vooraf: ik ben Chao Zhang, de ontwikkelaar van ALink Space, en dit stuk gaat over mijn eigen app. Alles hieronder – functies, installatie en beperkingen – komt van de [pagina van ALink Space op onze website](https://alinkgram.com/nl/space/): versie 1.0.5, iOS 15 of nieuwer, iPhone en iPad.
+
+## Eerst lezen, dan installeren
+
+Sanne (gefingeerde naam) is freelance iOS-ontwikkelaar in Leiden en onderhoudt een kleine open-source app waarmee bewoners storingen aan de straatverlichting in hun wijk kunnen melden. Ze wilde ALink Space gebruiken om de app met meerdere testaccounts tegelijk te draaien. Maar voordat ze iets op haar werk-iPhone zet, leest ze het privacybeleid. Dit noteerde ze voor zichzelf.
+
+## Wat er online gaat, volgens de pagina
+
+- **Licentie**: om een licentie te controleren stuurt ALink Space een op het apparaat gemaakte publieke sleutel, de licentiecode en het appversienummer naar de licentieserver. Die registreert het netwerkbereik van het verzoek (het eerste deel van het IP-adres) en het tijdstip, alleen om misbruik te voorkomen.
+- **Installeren via URL**: het pakket wordt rechtstreeks gedownload van het adres dat je opgeeft.
+- **Ondertekenen met een Apple ID**: ALink Space communiceert rechtstreeks met de servers van Apple; het wachtwoord loopt nooit via de ontwikkelaar.
+- **Zelf installeren op het apparaat**: de licentieserver krijgt de Bundle ID en het versienummer om een installatiemanifest te maken en slaat die niet op. Het pakket zelf verlaat het apparaat niet.
+- **Logboek**: ALink Space stuurt zijn eigen logboek automatisch naar log.alinkgram.com, waar het na 16 dagen wordt verwijderd. Daarin staan onder meer installeren, ondertekenen, de bundle-ID’s van geopende apps, namen van gekozen bestanden, foutmeldingen en de debuguitvoer van apps. Er staan geen certificaten, wachtwoorden, licentiecodes of appgegevens in.
+- Er worden geen gebruiksstatistieken verzameld en er worden geen advertenties getoond.
+
+De debuguitvoer in het logboek was voor Sanne het belangrijkste punt. Haar testbuilds schrijven geen persoonsgegevens naar de console, dus voor haar was het acceptabel. Wie dat voor de eigen app niet kan uitsluiten, moet dit punt zelf afwegen.
+
+## Opzetten
+
+ALink Space draait iOS-apps in ROM’s; elke ROM is een apart apparaat met een eigen beginscherm, eigen apps en gegevens. Het is geen virtuele machine: de apps draaien native op de iPhone.
+
+1. Ondertekenen instellen: Sanne kiest haar ontwikkelaarscertificaat. Daarna worden apps in de app voor haar ondertekend.
+2. Een ROM “Melder-test” aanmaken.
+3. Haar eigen build installeren via URL, vanaf de buildserver van het project.
+4. Meerdere kopieën van de app draaien, elk met eigen gegevens: één ingelogd als bewoner, één als wijkbeheerder.
+5. Vóór elke testronde een snapshot van de ROM maken, zodat ze daarna terug kan naar de schone uitgangssituatie.
+
+Zo ziet ze hoe een melding van de bewoner bij de beheerder binnenkomt, zonder steeds uit en weer in te loggen. Elke ROM heeft ook een eigen bedieningspaneel en eigen meldingen, dus de meldingen van de testapp bekijkt ze binnen die ROM.
+
+## Beperkingen, eerlijk gezegd
+
+- ALink Space levert geen apps. Je installeert niet-versleutelde pakketten waarvoor je gebruiksrechten hebt – bij Sanne is dat haar eigen open-source build.
+- Niet elke app werkt goed. Versleutelde apps uit de App Store kunnen niet draaien.
+- Verloopdatum en andere beperkingen van het ondertekenen volgen de regels van je ondertekenmethode.
+- De licentie is gekoppeld aan het apparaat.
+- ALink Space is niet bedoeld voor kinderen onder de 13.
+
+Het volledige privacybeleid staat [onderaan de pagina](https://alinkgram.com/nl/space/#privacy).

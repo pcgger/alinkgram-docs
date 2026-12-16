@@ -1,0 +1,47 @@
+---
+title: "Datenschutz-Check in einem Hamburger Handwerksbetrieb: Bevor die eigene Android-Lager-App mit ALink Apps+ aufs Firmen-iPad darf – was auf dem Gerät bleibt, was ins Netz geht, Entwickler-Signatur (ALink Apps+)"
+description: "Ein Hamburger Sanitärbetrieb prüft vor der Einführung, welche Daten ALink Apps+ laut Website vom Gerät sendet, und installiert seine eigene Android-Lager-App per Entwickler-Signatur auf den Firmen-iPads: UDID, zwei Capabilities, Kamera, Drehung, Zwischenablage, Lizenz pro Gerät."
+---
+
+Vorweg: Ich bin Chao Zhang, der Entwickler von ALink Apps+, und schreibe hier über meine eigene App. Alle Angaben zu Funktionen, Installation und Grenzen stammen von der [Seite zu ALink Apps+ auf unserer Website](https://alinkgram.com/de/apps/plus/): Version 1.2.5, ca. 550 MB, iOS 15 oder neuer, eine eigenständige App mit violettem Symbol.
+
+## Die Ausgangslage
+
+Ein Sanitär- und Heizungsbetrieb in Hamburg-Wandsbek mit zwölf Leuten hat vor einigen Jahren eine kleine Android-App für das Lager entwickeln lassen: Material ausbuchen, Lieferscheine fotografieren, Materiallisten für die Monteure. Die Rechte an der App liegen beim Betrieb. Inzwischen arbeiten die Monteure allerdings mit iPads. Jens (Name geändert), der im Betrieb nebenbei die IT betreut, soll klären, ob die Lager-App mit ALink Apps+ auf den iPads laufen kann. Bevor er etwas installiert, will die Chefin wissen: Welche Daten verlassen das Gerät?
+
+## Was laut Website auf dem Gerät bleibt
+
+Jens hat den Abschnitt Datenschutz Satz für Satz gelesen und für die Chefin zusammengefasst:
+
+- Eingaben, Dateien und die Daten der Apps bleiben auf dem Gerät.
+- Nutzungsstatistiken und Absturzberichte lassen sich in den Einstellungen ausschalten; laut Seite enthalten sie nie Eingaben, Dateinamen oder Befehle. Jens schaltet sie trotzdem aus, weil das die interne Freigabe vereinfacht.
+- Ein Konto ist nicht nötig.
+- Mit license-plus.alinkgram.com verbindet sich die App, um die Android-Lizenz abzuholen, zu aktivieren, zu verlängern oder zu übertragen. Gesendet werden ein auf dem Gerät für die Lizenz erzeugter Schlüssel, eine Signatur und gegebenenfalls ein eingegebener Aktivierungscode.
+
+Was die Lager-App selbst ins Netz schickt, ist eine eigene Frage: Das bestimmt die App des Betriebs, nicht ALink Apps+.
+
+## Der Installationsweg: Entwickler-Signatur
+
+TrollStore läuft nur auf iOS-Versionen, die TrollStore unterstützt, und die Firmen-iPads sind aktuell. Eine persönliche Apple ID kam für Jens nicht in Frage: Damit laufen Android-Apps im Kompatibilitätsmodus, und die Signatur läuft nach 7 Tagen ab. Der Betrieb hat aber schon ein Apple-Entwicklerkonto. Also:
+
+1. Die UDIDs der iPads in die Geräteliste des Entwicklerkontos eintragen.
+2. Auf developer.apple.com unter Certificates, Identifiers & Profiles › Identifiers bei der App ID die Häkchen für Extended Virtual Addressing und Increased Memory Limit setzen und speichern.
+3. Ein neues Provisioning-Profil für diese App ID erstellen und im Signier-Tool verwenden.
+4. Das Paket von der Seite laden, signieren und installieren.
+
+Die Signatur gilt ein Jahr, wöchentliches Neusignieren entfällt. Der Haken steht ebenfalls auf der Seite: Ohne die Übersetzung in den eigenen Code des Geräts läuft es langsamer als mit TrollStore.
+
+## Im Alltag der Monteure
+
+- Die Lager-App nutzt die Kamera des iPads, um Lieferscheine zu fotografieren.
+- Im Querformat dreht sich die App mit, und die Darstellung passt sich dem größeren Bildschirm an.
+- Über die gemeinsame Zwischenablage kopiert ein Monteur eine Artikelnummer aus einer E-Mail in iOS und fügt sie in der Lager-App ein.
+- Die Taste Übersicht zeigt die Apps im Hintergrund; nach Feierabend beendet er sie alle auf einmal.
+
+## Was man wissen sollte
+
+- Die Android-Plattform braucht eine Lizenz, die in der App abgeholt oder mit einem Aktivierungscode aktiviert wird. Sie gilt nur für das jeweilige Gerät, Jens richtet also jedes iPad einzeln ein.
+- Eine zentrale Geräteverwaltung ist auf der Seite nicht beschrieben.
+- Nicht jede Android-App verhält sich auf dem iPad wie auf einem Android-Tablet. Der Betrieb hat deshalb eine Testwoche mit zwei Monteuren eingeplant, bevor alle umsteigen.
+
+Die einzelnen Schritte stehen im [Abschnitt Installation](https://alinkgram.com/de/apps/plus/#install). Fragen beantworten wir in der [Telegram-Gruppe](https://t.me/ALinkApps_chat).
