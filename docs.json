@@ -339,6 +339,10 @@
           "href": "/keeping-a-band-rehearsal-archive-from-a-telegram-group-auto-save-to-an-smb-share-chat-and-month-folders-and-built-in-tailscale-in-alinkgram"
         },
         {
+          "title": "Klub szachowy w Łodzi i własna aplikacja na Androida do zapisu partii na iPadzie: wspólny schowek w obie strony, autoobracanie, TrollStore i ograniczenia (ALink Apps+)",
+          "href": "/pl-klub-szachowy-w-lodzi-wlasna-aplikacja-android-do-zapisu-partii-na-ipadzie-wspolny-schowek-w-obie-strony-autoobracanie-trollstore-alink-apps-plus"
+        },
+        {
           "title": "Living abroad and following news from home alongside local community groups on Telegram: one Channel Feed, translating local-language chats, wide layouts on a foldable or iPad and 22 interface languages in ALinkgram",
           "href": "/living-abroad-and-following-news-from-home-alongside-local-community-groups-on-telegram-one-channel-feed-translating-local-language-chats-wide-layouts-on-a-foldable-or-ipad-and-22-interface-languages-in-alinkgram"
         },
@@ -417,10 +421,6 @@
         {
           "title": "Programistka z Gdańska czyta politykę prywatności, zanim wgra buildy klienta: co zostaje na urządzeniu, pęk kluczy, Apple ID, licencja, dziennik usuwany po 16 dniach (ALink Space)",
           "href": "/pl-programistka-z-gdanska-czyta-polityke-prywatnosci-alink-space-co-zostaje-na-urzadzeniu-pek-kluczy-apple-id-licencja-dziennik-16-dni-centrum-sterowania"
-        },
-        {
-          "title": "Programistka z Krakowa przesiadła się na iPhone’a i testuje swoją aplikację na Androida z rozkładem tramwajów: klawisze Wstecz i Ostatnie, gest cofania od krawędzi, pełny ekran i TrollStore (ALink Apps+)",
-          "href": "/pl-programistka-z-krakowa-przesiadla-sie-na-iphone-i-testuje-swoja-aplikacje-android-z-rozkladem-tramwajow-klawisze-wstecz-ostatnie-gest-od-krawedzi-pelny-ekran-trollstore-alink-apps-plus"
         },
         {
           "title": "Pulling two signed pages out of a forty-page PDF: the Split PDF modes in ALink Tools and what stays intact",
@@ -735,8 +735,8 @@
           "href": "/zh-hant-taichung-shouyao-yinliao-sanjia-fendian-ziji-de-ai-bot-zhengli-shoucang-byok-kuaijie-huifu-caogao-ye-alinkgram"
         },
         {
-          "title": "杭州开源开发者在 ALink Space 里给自己的几个 App 做兼容性清单：逐条对照“实话实说”、加密 App、签名有效期、运行日志和反馈（ALink Space）",
-          "href": "/zh-hans-hangzhou-kaiyuan-kaifazhe-zai-alink-space-li-zuo-jianrongxing-qingdan-shishishuo-yi-jie-jiami-app-buneng-yunxing-qianming-youxiaoqi-yunxing-rizhi-fankui-alink-space"
+          "title": "杭州开源开发者用 ALink Space 多开两份记账本验证数据升级，再把兼容性清单和运行日志说明写进 issue 模板（ALink Space）",
+          "href": "/zh-hans-hangzhou-kaiyuan-kaifazhe-yong-alink-space-duokai-liang-fen-yanzheng-jizhangben-shuju-shengji-jianrongxing-qingdan-yunxing-rizhi-xie-jin-issue-moban-alink-space"
         },
         {
           "title": "深圳一位安卓开发者手上的三台苹果设备：TrollStore、开发者签名、个人 Apple ID 怎么选，两项权限和兼容方式（ALink Apps+）",

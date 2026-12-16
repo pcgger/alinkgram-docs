@@ -1,6 +1,6 @@
 ---
-title: "杭州开源开发者在 ALink Space 里给自己的几个 App 做兼容性清单：逐条对照“实话实说”、加密 App、签名有效期、运行日志和反馈（ALink Space）"
-description: "一位杭州的开源开发者用 ALink Space 检查自己维护的几个 iOS App 能否在 ROM 里正常运行：先读官网“实话实说”和隐私政策，为每个 App 建 ROM 拍快照，记录结果，问题反馈时说明使用的是 ALink Space。"
+title: "杭州开源开发者用 ALink Space 多开两份记账本验证数据升级，再把兼容性清单和运行日志说明写进 issue 模板（ALink Space）"
+description: "一位杭州的开源开发者用 ALink Space 的多开功能装两份记账本验证数据升级，为每个项目建 ROM 拍快照做兼容性清单，并把运行日志的内容和反馈方式写进 README 和 issue 模板。"
 ---
 
 先交代身份：我是 ALink Space 的开发者 Chao Zhang，这篇写的是我自己的 App。文中的功能、安装方式和限制都来自 [ALink Space 官网页面](https://alinkgram.com/zh/space/)，页面上的版本是 1.0.5，要求 iOS 15 或更高版本。
@@ -31,7 +31,7 @@ ALink Space 用 ROM 的方式运行 iOS App，每个 ROM 是一台独立的设�
 
 ## 出问题时怎么反馈
 
-官网的隐私政策写了运行日志：ALink Space 会把自己的运行日志自动发到 log.alinkgram.com，16 天后删除，内容包括安装、签名、打开的 App 的 Bundle ID、选中的文件名、错误信息和 App 自己输出的调试信息，不含证书、密码、授权码和 App 里的数据。小周在 README 里把这一点写清楚，让用户知道日志里会有什么。遇到问题时，官网建议写信到 support@alinkgram.com，并说明用的是 ALink Space。
+官网的隐私政策写了运行日志：ALink Space 会把自己的运行日志自动发到 log.alinkgram.com，16 天后删除，内容包括安装、签名、打开的 App 的 Bundle ID、选中的文件名、错误信息和 App 自己输出的调试信息，不含证书、密码、授权码和 App 里的数据。小周在 README 和 issue 模板里把这一点写清楚，让用户知道日志里会有什么，也请报告问题的人写明 ROM 的设置和复现步骤。遇到问题时，官网建议写信到 support@alinkgram.com，并说明用的是 ALink Space。
 
 ## 其他限制
 
