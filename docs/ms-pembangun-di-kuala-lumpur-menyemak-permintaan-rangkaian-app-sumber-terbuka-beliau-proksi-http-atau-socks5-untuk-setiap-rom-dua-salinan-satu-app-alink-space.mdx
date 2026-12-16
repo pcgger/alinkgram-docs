@@ -1,0 +1,37 @@
+---
+title: "Pembangun di Kuala Lumpur menyemak permintaan rangkaian app sumber terbuka beliau: proksi HTTP atau SOCKS5 untuk setiap ROM dan dua salinan satu app (ALink Space)"
+description: "Contoh praktikal ALink Space 1.0.5: satu ROM tanpa proksi dan satu ROM melalui proksi HTTP atau SOCKS5 sendiri untuk menyemak trafik app sumber terbuka, tanpa mengubah tetapan Wi-Fi iPhone; serta had yang dinyatakan di laman."
+---
+
+Pendedahan: Saya pembangun ALink Space, Chao Zhang, dan artikel ini tentang app saya sendiri. Semua butiran di bawah diambil daripada [laman rasmi ALink Space](https://alinkgram.com/ms/space/) dalam bahasa Melayu.
+
+## Masalahnya
+
+Farid (nama rekaan) ialah pembangun di Kuala Lumpur. Pada hujung minggu beliau menyelenggara app iPhone sumber terbuka untuk jadual waktu bas dan LRT. Pengguna melaporkan bahawa app kadang-kadang memuat turun data yang sama berulang kali. Untuk mencari puncanya, Farid mahu melihat setiap permintaan rangkaian yang dibuat oleh app, tetapi beliau tidak mahu menukar tetapan proksi Wi-Fi iPhone yang juga digunakan untuk kerja dan perbankan.
+
+## Proksi untuk satu ROM sahaja
+
+ALink Space menjalankan app iOS dalam ROM. Setiap ROM ialah peranti berasingan dengan Skrin Utama, app dan datanya sendiri, dan app berjalan secara natif, bukan dalam mesin maya. Dalam [tetapan peranti](https://alinkgram.com/ms/space/#environment) sesebuah ROM, anda boleh menetapkan proksi HTTP atau SOCKS5. Tetapan ini hanya terpakai pada app dalam ROM itu; tetapan iPhone anda sendiri tidak diubah.
+
+Farid menjalankan pelayan proksi pengelogan sendiri pada komputer riba di rangkaian rumah, kemudian membuat dua ROM:
+
+- **ROM “Terus”**: tanpa proksi, sebagai perbandingan.
+- **ROM “Log”**: proksi HTTP ke komputer riba beliau, jadi setiap permintaan daripada app dalam ROM itu dicatat.
+
+## Dua salinan, data berasingan
+
+Laman menyatakan anda boleh meletakkan app yang sama dalam beberapa ROM dan setiap salinan menyimpan datanya sendiri. Farid memasang binaan yang sama dalam kedua-dua ROM, membuka skrin jadual pada masa yang sama, dan membandingkan log. Dalam ROM “Log”, beliau nampak app meminta fail jadual penuh setiap kali skrin dibuka semula. Itu punca muat turun berulang. Selepas membetulkan kod cache, beliau memasang binaan baharu dan mengulang ujian.
+
+Untuk menguji tetapan SOCKS5 yang digunakan oleh seorang penyumbang projek, beliau menukar proksi ROM “Log” kepada SOCKS5 tanpa menyentuh ROM lain.
+
+## Memasang binaan sendiri
+
+ALink Space tidak menyediakan sebarang app; anda memasang pakej tidak disulitkan yang anda berhak gunakan. Farid [memasang](https://alinkgram.com/ms/space/#install) fail .ipa daripada binaan projeknya melalui Import daripada Fail. Beliau menandatangani dengan Apple ID peribadi, dan selepas disediakan, app ditandatangani untuk anda dalam app.
+
+## Terus terang
+
+- Tidak semua app berfungsi dengan baik. App tersulit yang dimuat turun daripada App Store tidak boleh dijalankan.
+- Tarikh luput dan had tandatangan lain mengikut peraturan cara tandatangan anda.
+- Proksi hanya mengalihkan trafik; untuk melihat kandungan sambungan yang disulitkan, alat proksi anda memerlukan persediaan sendiri yang di luar skop ALink Space.
+
+Sekali lagi: Saya pembangun ALink Space, Chao Zhang.
