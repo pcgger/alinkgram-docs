@@ -1,0 +1,46 @@
+---
+title: "À Bordeaux, une développeuse teste la mise en page adaptative de son app de recettes open source : deux copies côte à côte dans des fenêtres redimensionnées sur iPad (ALink Space)"
+description: "Comment une développeuse bordelaise vérifie la mise en page de son app de recettes open source dans ALink Space sur iPad : deux copies de la même app avec des données différentes, fenêtres déplacées, redimensionnées, réduites et agrandies, Dock, instantanés, installation depuis Fichiers et limites."
+---
+
+Je le dis d’emblée : je suis Chao Zhang, le développeur d’ALink Space, donc cet article parle de ma propre app. Toutes les informations sur les fonctions, l’installation et les limites viennent de la [page ALink Space](https://alinkgram.com/fr/space/) de notre site.
+
+## Le problème
+
+Claire (prénom modifié) développe sur son temps libre une app de recettes open source, publiée sous licence libre. Les utilisateurs lui signalent régulièrement des mises en page cassées sur iPad : une liste d’ingrédients coupée quand l’app occupe une petite fenêtre, un écran vide mal centré quand il n’y a encore aucune recette. Elle voulait voir ces cas côte à côte, sans changer sans cesse les données de son propre appareil.
+
+## Ce qu’est ALink Space
+
+ALink Space exécute des apps iOS sur iPhone et iPad, dans des ROM. Chaque ROM est un appareil distinct, avec son propre écran d’accueil, ses apps et ses données. Ce n’est pas une machine virtuelle : les apps tournent en natif sur l’appareil.
+
+## Deux copies, deux jeux de données
+
+Dans une ROM « Mise en page », Claire installe deux copies de son app. Chaque copie garde ses propres données : dans la première, aucune recette, pour tester l’écran vide ; dans la seconde, elle importe un export de plusieurs centaines de recettes, pour tester les longues listes.
+
+## Le bureau sur iPad
+
+C’est là que la [partie iPad](https://alinkgram.com/fr/space/#ipad) devient utile. Sur le grand écran, les apps d’une ROM s’ouvrent dans des fenêtres, et on peut en utiliser plusieurs à la fois. Sa routine :
+
+1. Elle place les deux copies côte à côte, l’une vide, l’autre pleine.
+2. Elle redimensionne progressivement chaque fenêtre, de très étroite à large. L’app se redessine au fil des changements, et Claire note la largeur à laquelle la liste d’ingrédients se coupe.
+3. Elle réduit une fenêtre puis l’agrandit à nouveau, pour vérifier que l’écran revient dans le bon état.
+4. Le Dock garde ses deux copies épinglées, avec les apps récentes et la Bibliothèque d’apps à côté.
+
+## Revenir à un état propre
+
+Avant chaque série d’essais, elle prend un instantané de la ROM. Quand une version de test abîme les données, elle revient à l’instantané. Pour qu’un contributeur reproduise le bug sur son propre iPad, elle exporte toute la ROM dans un fichier.
+
+## L’installation
+
+ALink Space ne fournit aucune app : on installe des paquets non chiffrés qu’on a le droit d’utiliser, ici sa propre app. Claire choisit le .ipa dans Fichiers et l’installe dans la ROM. Elle signe avec son certificat de développeur ; un Apple ID personnel ou TrollStore conviennent aussi. La durée de validité et les autres limites suivent les règles de la méthode de signature. La licence est liée à l’appareil et s’obtient dans les Réglages d’ALink Space.
+
+## En toute franchise
+
+- Toutes les apps ne fonctionnent pas correctement.
+- Les apps chiffrées téléchargées depuis l’App Store ne peuvent pas être exécutées.
+- Les fenêtres sont une fonction iPadOS ; il faut iOS 15 ou ultérieur et une méthode de signature.
+- Les ROM, les apps et leurs données restent sur l’appareil, et aucune statistique d’utilisation n’est collectée.
+
+En cas de problème, écris à support@alinkgram.com en précisant que tu utilises ALink Space. Le reste est sur la [page ALink Space](https://alinkgram.com/fr/space/).
+
+Encore une fois : je suis Chao Zhang, le développeur d’ALink Space.
