@@ -1,0 +1,24 @@
+---
+title: "Com un dissenyador de producte a Girona organitza un escriptori multi-finestra a l'iPad amb ALink Space 1.0.7: Dock, Arxius per ROM i paquets d'icones .zip"
+description: "Cas pràctic d'ALink Space 1.0.7 a l'iPad i l'iPhone: aplicacions iOS en finestres amb execució nativa, Dock, app Arxius independent per ROM, paquets d'icones .zip, instantànies i mètodes de signatura."
+---
+
+Avís de transparència: soc el desenvolupador, Chao Zhang. Totes les funcions, requisits d'instal·lació i límits descrits aquí provenen directament de la pàgina oficial d'[ALink Space en català](https://alinkgram.com/ca/space/). ALink Space (versió 1.0.7, iOS 15 o posterior, compatible amb iPhone i iPad) es descarrega en format .ipa des del lloc web oficial i no passa per l'App Store.
+
+## Un escriptori de treball a l'iPad amb execució nativa
+
+En Marc dissenya interfícies mòbils a Girona i utilitza l'iPad tant per revisar prototips com per provar compilacions internes d'apps iOS en què col·labora. Volia separar del tot l'entorn de proves de l'ús personal sense arrossegar un segon dispositiu. Amb [ALink Space](https://alinkgram.com/ca/space/#ipad), cada ROM funciona com un dispositiu independent amb pantalla d'inici, aplicacions i dades pròpies. No és una màquina virtual ni una emulació de maquinari: les aplicacions s'executen de manera nativa sobre el mateix iPad.
+
+A la pantalla gran de l'iPad, les apps dins d'un ROM s'obren en finestres que es poden moure, redimensionar, minimitzar i maximitzar mentre el contingut es torna a dibuixar al moment. El Dock del ROM mostra les apps fixades, les recents i la Biblioteca d'aplicacions, de manera que en Marc pot tenir dues eines obertes en paral·lel per comparar fluxos.
+
+## App Arxius pròpia, paquets d'icones .zip i pantalla d'inici lliure
+
+Un detall clau del flux d'en Marc és que cada ROM inclou la seva pròpia aplicació Arxius amb la mateixa barra lateral que l'app del sistema, mantenint separats els documents de cada projecte. A la secció de [funcions d'ALink Space](https://alinkgram.com/ca/space/#features), també aprofita la disposició lliure de la pantalla d'inici (permet deixar espais buits), les carpetes, el Centre de control i les notificacions independents per ROM, així com l'opció de desfer i refer cada canvi en arrossegar icones.
+
+Per distingir visualment el ROM de proves del ROM de demostracions per a clients, importa un paquet d'icones personalitzat en format `.zip`. A més, pot instal·lar la mateixa aplicació en dos ROM diferents amb dades completament aïllades, crear instantànies per tornar enrere després d'una prova i exportar tot un ROM a un arxiu per guardar-ne còpia o traslladar-lo a un altre dispositiu.
+
+## Instal·lació d'arxius .ipa, signatura automàtica i límits
+
+Segons la guia d'[instal·lació d'ALink Space](https://alinkgram.com/ca/space/#install), l'aplicació no subministra cap app. Cal aportar paquets `.ipa` sense xifrar sobre els quals l'usuari tingui drets d'ús (creats per un mateix, sota llicència oberta o amb permís del titular), ja sigui important-los des d'Arxius o introduint-ne l'URL directe.
+
+Per signar les aplicacions dins del ROM es pot triar entre TrollStore, un certificat de desenvolupador o un Apple ID personal; un cop configurat el mètode escollit, la signatura es fa automàticament dins d'ALink Space. Cal tenir presents les limitacions reals: només s'admeten paquets `.ipa` no xifrats amb drets legítims, les opcions de signatura depenen del compte o de la compatibilitat de la versió d'iOS amb TrollStore, i les actualitzacions d'ALink Space s'obtenen des del lloc web oficial.
