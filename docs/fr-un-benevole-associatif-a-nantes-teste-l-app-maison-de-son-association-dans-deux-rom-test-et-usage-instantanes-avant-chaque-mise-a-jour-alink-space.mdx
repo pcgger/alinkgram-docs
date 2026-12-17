@@ -1,0 +1,44 @@
+---
+title: "Un bénévole associatif à Nantes teste l’app maison de son association dans deux ROM, « test » et « usage » : instantanés avant chaque mise à jour (ALink Space)"
+description: "Exemple concret d’ALink Space 1.0.6 : un bénévole garde la version utilisée de l’app de son association dans une ROM et la nouvelle version dans une autre, avec des données séparées et des instantanés."
+---
+
+Une précision d’abord : je suis Chao Zhang, le développeur d’ALink Space, et cet article parle de ma propre app. Fonctions, exigences et limites viennent de la [page d’ALink Space](https://alinkgram.com/fr/space/).
+
+## La situation
+
+Julien (prénom modifié) est bénévole dans une association de quartier à Nantes qui organise une épicerie solidaire. Un autre bénévole, développeur, a écrit une petite app iOS pour gérer les créneaux de distribution et l’inventaire. L’association dispose de son propre fichier .ipa non chiffré. Julien est chargé de tester chaque nouvelle version avant qu’elle soit installée sur les téléphones des responsables. Le problème : il utilise lui-même l’app le samedi matin, et une version de test qui modifie ses données l’a déjà mis en difficulté.
+
+## Ce qu’est ALink Space
+
+D’après la page, ALink Space exécute des apps iOS sur iPhone et iPad dans des ROM. Chaque ROM est un appareil distinct, avec son propre écran d’accueil, ses apps et ses données. Ce n’est pas une machine virtuelle : aucun matériel émulé, les apps s’exécutent nativement sur l’appareil. La version actuelle est la 1.0.6, et il faut iOS 15 ou ultérieur.
+
+## Deux ROM, deux rôles
+
+Dans la [liste des ROM](https://alinkgram.com/fr/space/#roms), Julien en a créé deux : « usage » et « test ». Il a installé l’app de l’association dans chacune. La même app placée dans plusieurs ROM garde ses propres données dans chaque copie, donc les essais faits dans « test » ne touchent pas aux créneaux réels de « usage ».
+
+Les nouvelles versions arrivent par un lien. Avec « Installer depuis une URL », il saisit l’adresse du paquet et ALink Space le télécharge et l’installe dans la ROM « test ».
+
+## Les instantanés comme filet de sécurité
+
+Avant chaque mise à jour, Julien prend un instantané de la ROM « test ». Si la nouvelle version pose problème, il revient à l’état précédent et recommence. Quand une version est validée, il exporte la ROM entière dans un fichier pour la transmettre au développeur avec les données de test.
+
+## Petites choses utiles
+
+Parmi les [fonctions](https://alinkgram.com/fr/space/#features), celles qu’il utilise :
+
+- **Centre de contrôle et notifications propres à chaque ROM :** les rappels de test ne se mélangent pas aux vrais rappels du samedi.
+- **Dossiers et bibliothèque d’apps :** il range les outils de test dans un dossier.
+- **Écran d’accueil libre, annuler et rétablir :** il place les icônes où il veut, espaces compris, et peut annuler chaque étape pendant l’édition.
+- **App Fichiers par ROM :** les exports d’inventaire de test restent dans la ROM « test ».
+
+Pour la signature, il a le choix entre un identifiant Apple personnel, un certificat de développeur ou TrollStore ; il utilise son identifiant Apple personnel, en sachant que l’expiration suit les règles de cette méthode.
+
+## Les limites, franchement
+
+- Toutes les apps ne fonctionnent pas correctement.
+- Les apps chiffrées téléchargées sur l’App Store ne peuvent pas s’exécuter ; on installe seulement des paquets qu’on a le droit d’utiliser.
+- La licence est liée à l’appareil et se récupère dans les Réglages d’ALink Space.
+
+Les ROM, les apps et leurs données restent sur l’appareil, sans statistiques d’utilisation. En cas de souci, écrivez à support@alinkgram.com en précisant que vous utilisez ALink Space.
+
