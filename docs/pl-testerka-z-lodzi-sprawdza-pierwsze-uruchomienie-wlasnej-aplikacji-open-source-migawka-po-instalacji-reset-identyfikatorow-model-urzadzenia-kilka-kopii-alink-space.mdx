@@ -1,0 +1,38 @@
+---
+title: "Testerka z Łodzi sprawdza ekran powitalny własnej aplikacji open source: migawka zaraz po instalacji, reset identyfikatorów, nazwa i model urządzenia, kilka kopii aplikacji (ALink Space)"
+description: "Jak testerka z Łodzi używa ALink Space na iPhonie i iPadzie, by wielokrotnie przechodzić ekran powitalny własnej aplikacji open source: ROM testowy, migawki, reset identyfikatorów urządzenia, wybór modelu, kilka kopii aplikacji i ograniczenia z oficjalnej strony."
+---
+
+Ujawnienie: jestem Chao Zhang, twórca ALink Space, i piszę o własnej aplikacji. Wszystkie informacje o funkcjach, instalacji i ograniczeniach pochodzą z [polskiej strony ALink Space](https://alinkgram.com/pl/space/#roms). ALink Space pobiera się jako plik .ipa z oficjalnej strony, nie z App Store.
+
+## Ekran powitalny, który trzeba przejść sto razy
+
+Kasia (imię zmienione) pracuje jako testerka w małym łódzkim zespole, który rozwija otwartoźródłową aplikację do planowania treningów biegowych. Przed każdym wydaniem musi sprawdzić ekran powitalny: wybór języka, zgody, pierwsze pytania o tempo i dystans. Taki test ma sens tylko na „czystym” urządzeniu, a usuwanie i ponowna instalacja aplikacji za każdym razem zajmowały jej sporo czasu.
+
+## ROM testowy i migawka zaraz po instalacji
+
+W ALink Space każdy ROM to osobne urządzenie z własnym ekranem początkowym, aplikacjami i danymi. To nie jest maszyna wirtualna: aplikacje działają natywnie na iPhonie lub iPadzie. Kasia tworzy ROM „onboarding”, importuje plik .ipa z aplikacji Pliki i instaluje go w tym ROM-ie.
+
+Zaraz potem robi migawkę. Po każdym przejściu ekranu powitalnego wraca do niej i znów ma aplikację w stanie tuż po instalacji. Gdy znajdzie błąd, eksportuje cały ROM do pliku i przekazuje go programiście, żeby mógł odtworzyć dokładnie ten stan na innym urządzeniu.
+
+## Ustawienia urządzenia tylko dla ROM-u
+
+W sekcji [ustawień urządzenia](https://alinkgram.com/pl/space/#environment) Kasia korzysta z trzech opcji, które dotyczą wyłącznie aplikacji w danym ROM-ie, a nie jej własnego telefonu:
+
+- **Nazwa i model urządzenia**: aplikacja ma osobny układ dla mniejszych ekranów, więc Kasia sprawdza, co pokazuje, gdy ROM zgłasza inny model.
+- **Reset identyfikatorów urządzenia**: nadaje ROM-owi nowy zestaw identyfikatorów, dzięki czemu po stronie własnego serwera testowego zespołu każde przejście wygląda jak nowe urządzenie.
+- **Język i region**: ekran powitalny jest przetłumaczony na polski, angielski i ukraiński, więc testuje każdy wariant bez zmiany ustawień telefonu.
+
+## Kilka kopii tej samej aplikacji
+
+Do porównań przydaje się to, że tę samą aplikację można umieścić w kilku ROM-ach albo uruchomić kilka jej kopii, każdą z własnymi danymi. W jednej kopii Kasia trzyma konto po pełnej konfiguracji, w drugiej świeży stan.
+
+## Podpisywanie
+
+Zespół ma certyfikat developerski, więc Kasia wybrała ten sposób. Możliwe jest też samodzielne podpisanie osobistym Apple ID albo TrollStore. Okres ważności i inne ograniczenia zależą od zasad wybranego sposobu podpisywania.
+
+## Czego się spodziewać
+
+Strona mówi uczciwie: nie każda aplikacja działa prawidłowo, a zaszyfrowane aplikacje pobrane z App Store nie mogą działać. ALink Space nie udostępnia żadnych aplikacji; instaluje się niezaszyfrowane pakiety, do których ma się prawo, tak jak tutaj własny projekt open source. Licencja jest powiązana z urządzeniem. Wymagany jest iPhone lub iPad z iOS 15 lub nowszym. Test w ROM-ie nie zastępuje też końcowego sprawdzenia na zwykłym urządzeniu przed wydaniem.
+
+Pytania można wysyłać na support@alinkgram.com, dopisując, że chodzi o ALink Space; szczegóły są w sekcji [wsparcia](https://alinkgram.com/pl/space/#support). Jeszcze raz: jestem twórcą ALink Space.

@@ -535,6 +535,10 @@
           "href": "/pl-studentka-informatyki-z-poznania-terminal-linux-i-wlasna-aplikacja-android-z-zajec-w-alink-apps-plus-na-ipadzie-licencje-podpis-developerski-prywatnosc-polecen"
         },
         {
+          "title": "Testerka z Łodzi sprawdza ekran powitalny własnej aplikacji open source: migawka zaraz po instalacji, reset identyfikatorów, nazwa i model urządzenia, kilka kopii aplikacji (ALink Space)",
+          "href": "/pl-testerka-z-lodzi-sprawdza-pierwsze-uruchomienie-wlasnej-aplikacji-open-source-migawka-po-instalacji-reset-identyfikatorow-model-urzadzenia-kilka-kopii-alink-space"
+        },
+        {
           "title": "Tidying a messy docker-compose or CI config: what the YAML Formatter in ALink Tools re-indents, sorts and silently drops",
           "href": "/tidying-a-messy-docker-compose-or-ci-config-what-the-yaml-formatter-in-alink-tools-re-indents-sorts-and-silently-drops"
         },
