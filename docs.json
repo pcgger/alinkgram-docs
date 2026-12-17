@@ -795,6 +795,10 @@
           "href": "/zh-hant-taipei-duli-kaifazhe-yong-rom-ceshi-ziji-de-app-shebei-xinghao-yuyan-diqu-shiqu-ipad-chuangkou-kuaizhao-alink-space"
         },
         {
+          "title": "大阪の個人開発者がイベント告知アプリの日時処理を ROM ごとに検証：タイムゾーン、日付と時刻、言語と地域、スナップショット（ALink Space）",
+          "href": "/ja-osaka-kojin-kaihatsusha-ga-event-kokuchi-app-no-nichiji-shori-wo-rom-goto-ni-kenshou-time-zone-hiduke-gengo-to-chiiki-snapshot-alink-space"
+        },
+        {
           "title": "杭州开源开发者用 ALink Space 多开两份记账本验证数据升级，再把兼容性清单和运行日志说明写进 issue 模板（ALink Space）",
           "href": "/zh-hans-hangzhou-kaiyuan-kaifazhe-yong-alink-space-duokai-liang-fen-yanzheng-jizhangben-shuju-shengji-jianrongxing-qingdan-yunxing-rizhi-xie-jin-issue-moban-alink-space"
         },
