@@ -1,0 +1,45 @@
+---
+title: "Ankara’da bir geliştirici, açık kaynak harcama uygulamasının sayı ve para biçimlerini ROM’larda deniyor: ROM başına dil ve bölge, Dosyalar’dan .ipa, anlık görüntü ve dışa aktarma (ALink Space)"
+description: "Ankara’da bir geliştirici, ALink Space ile açık kaynak harcama uygulamasının ondalık ayırıcı, tarih ve para biçimlerini farklı dil ve bölgedeki ROM’larda karşılaştırıyor: Dosyalar’dan yükleme, geliştirici sertifikası, anlık görüntüler, dışa aktarma ve sınırlar."
+---
+
+Açıklama: ALink Space’in geliştiricisi Chao Zhang benim ve bu yazı kendi uygulamam hakkında. Aşağıdaki özellik ve sınırların tamamı [ALink Space’in Türkçe sayfasından](https://alinkgram.com/tr/space/) alındı. Sayfada şu anda sürüm 1.0.7 yazıyor; iOS 15 veya üzeri, iPhone ve iPad.
+
+## ALink Space nedir
+
+ALink Space, iOS uygulamalarını iPhone ve iPad’de ROM’lar içinde çalıştırır. Her ROM kendi Ana Ekranı, uygulamaları ve verileriyle ayrı bir cihazdır. Sanal makine değildir; uygulamalar cihazda yerel olarak çalışır.
+
+## Virgül mü, nokta mı?
+
+Elif (adı değiştirildi) Ankara’da yaşıyor ve boş zamanında açık kaynak bir harcama takip uygulaması geliştiriyor. Kullanıcıların çoğu Türkiye’de, ama Almanya ve ABD’den katkıda bulunanlar da var. Gelen hata bildirimleri hep benzer: “1.250,50 yazdım, 125.050 olarak kaydetti” ya da “tarihler ay/gün sırasıyla görünüyor”. Elif’in kendi iPhone’u Türkçe ve Türkiye bölgesinde; diğer biçimleri görmek için telefonun ayarlarını sürekli değiştirmek istemiyor.
+
+## Her ROM’a ayrı dil ve bölge
+
+[Cihaz ayarları](https://alinkgram.com/tr/space/#environment) bölümüne göre her ROM, cihazın kendisinden farklı olsa bile kendi dilini ve bölgesini kullanır. Bu ayarlar yalnızca o ROM’daki uygulamalar için geçerlidir; telefonun kendi ayarları değişmez.
+
+Elif üç ROM oluşturuyor:
+
+1. “TR”: Türkçe, Türkiye bölgesi.
+2. “DE”: Almanca, Almanya bölgesi.
+3. “US”: İngilizce, ABD bölgesi.
+
+ROM’lara ad veriyor, böylece listede hangisinin hangisi olduğu hemen görülüyor. Aynı uygulamayı üç ROM’a da koyuyor; sayfanın dediği gibi her kopya kendi verisini saklıyor. Her ROM’da aynı örnek harcamaları giriyor ve ondalık ayırıcının, binlik ayracının ve tarih sırasının nasıl göründüğünü yan yana karşılaştırıyor.
+
+## Yükleme ve imzalama
+
+Uygulama Elif’in kendi projesi. ALink Space hiçbir uygulama sunmaz; kullanma hakkınız olan, şifrelenmemiş paketleri yüklersiniz. Elif derlediği .ipa dosyasını Dosyalar’dan seçip her ROM’a yüklüyor. İmzalama için kendi geliştirici sertifikasını kullanıyor; kurulum bittikten sonra uygulamalar uygulama içinde onun yerine imzalanıyor. ALink Space’i ise [İndir](https://alinkgram.com/tr/space/#download) bölümündeki tek paketle kurmuş; sayfa, geçerlilik süresi ve diğer sınırların imzalama yönteminin kurallarına bağlı olduğunu yazıyor.
+
+## Anlık görüntü ve dışa aktarma
+
+Her yeni sürümü denemeden önce Elif üç ROM’un da anlık görüntüsünü alıyor. Yeni sürüm eski kayıtları yanlış dönüştürürse anlık görüntüye geri dönüyor. Almanya’daki katkı sağlayıcıyla aynı durumu paylaşmak istediğinde “DE” ROM’unu bir dosyaya aktarıyor; ROM başka bir cihaza taşınabiliyor.
+
+## Dürüst olalım
+
+- Bazı uygulamalar düzgün çalışmaz; App Store’dan indirilen şifreli uygulamalar çalışamaz.
+- Pencereler gibi iPad özellikleri iPadOS’tadır.
+- Bazı özellikler lisans gerektirir ve lisans cihaza bağlıdır.
+- ALink Space, sorunları bulmak için çalışma günlüğünü log.alinkgram.com’a gönderir; günlük 16 gün sonra silinir ve sertifika, parola, lisans kodu veya uygulama verisi içermez.
+
+Sorular için support@alinkgram.com adresine yazabilir ya da [Destek](https://alinkgram.com/tr/space/#support) bölümüne bakabilirsiniz.
+
+Son açıklama: Bu yazıyı ALink Space’in geliştiricisi Chao Zhang yazdı.
