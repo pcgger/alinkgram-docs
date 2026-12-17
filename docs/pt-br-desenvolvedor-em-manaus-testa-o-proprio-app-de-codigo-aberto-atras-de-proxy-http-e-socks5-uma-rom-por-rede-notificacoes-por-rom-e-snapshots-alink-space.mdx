@@ -1,0 +1,43 @@
+---
+title: "Um desenvolvedor em Manaus testa o próprio app de código aberto atrás de proxy HTTP e SOCKS5: uma ROM por rede, notificações por ROM e snapshots (ALink Space)"
+description: "Como um desenvolvedor de Manaus usa ROMs do ALink Space para testar seu app de código aberto sem proxy, com proxy HTTP e com proxy SOCKS5, cada cenário com os próprios dados, Central de Controle, notificações e snapshots."
+---
+
+Antes de tudo, uma divulgação: eu sou Chao Zhang, o desenvolvedor do ALink Space, e este texto fala do meu próprio app. Tudo o que está abaixo vem da [página do ALink Space](https://alinkgram.com/pt-br/space/) no alinkgram.com, que hoje mostra a versão 1.0.7, para iPhone e iPad com iOS 15 ou posterior.
+
+## O que é o ALink Space
+
+O ALink Space executa apps iOS no seu iPhone e iPad em ROMs. Cada ROM é um dispositivo separado, com a própria Tela de Início, apps e dados. Não é uma máquina virtual: os apps rodam de forma nativa no dispositivo.
+
+## O problema do Felipe
+
+Felipe (nome fictício) mantém em Manaus um app de código aberto para ouvir as rádios comunitárias da região. Alguns usuários escrevem dizendo que, na rede da empresa ou da universidade, o app não carrega a lista de rádios. Essas redes passam por proxy, e Felipe precisa reproduzir o problema no iPhone dele sem mexer na configuração de rede do aparelho.
+
+## Uma ROM para cada rede
+
+Ele cria três ROMs e instala nelas o .ipa que ele mesmo compila. A página é clara: o ALink Space não oferece nenhum app, você instala pacotes não criptografados que tem o direito de usar, importando do app Arquivos ou [por URL](https://alinkgram.com/pt-br/space/#install). Felipe usa a instalação por URL, apontando para o build mais recente do repositório.
+
+- ROM «Direto»: sem proxy, como referência.
+- ROM «Empresa»: com um proxy HTTP, igual ao que um usuário descreveu.
+- ROM «SOCKS5»: com um proxy SOCKS5 que ele montou em casa.
+
+O [proxy de rede](https://alinkgram.com/pt-br/space/#environment) é um dos ajustes de dispositivo de cada ROM. Esses ajustes valem só para os apps daquela ROM; os ajustes do iPhone não são alterados.
+
+## Dados separados, testes lado a lado
+
+Como cada ROM tem os próprios apps e dados, as três cópias do app guardam favoritos e cache separadamente. Assim Felipe sabe que um erro na ROM «Empresa» não vem de um cache antigo da ROM «Direto». Cada ROM também tem a própria Central de Controle e as próprias notificações, então ele confere se o aviso de «rádio ao vivo agora» aparece nos três cenários.
+
+## Snapshot antes de cada build
+
+Antes de instalar um build novo, ele tira um snapshot de cada ROM. Se a correção piorar algo, volta ao snapshot e compara. Quando encontra a causa, exporta a ROM «Empresa» para um arquivo e a guarda junto com a issue, para testar de novo na próxima versão.
+
+## Os limites
+
+- Nem todo app funciona corretamente; apps criptografados baixados da App Store não rodam.
+- É preciso uma forma de assinar: Apple ID pessoal, certificado de desenvolvedor ou TrollStore. A validade e outros limites seguem as regras da forma escolhida.
+- Recursos de janelas são do iPadOS.
+- A licença fica vinculada ao dispositivo e é obtida em Ajustes, no ALink Space.
+
+Requisitos e contato estão na seção de [suporte](https://alinkgram.com/pt-br/space/#support); dúvidas podem ir para support@alinkgram.com.
+
+Mais uma vez: eu sou Chao Zhang, o desenvolvedor do ALink Space.
