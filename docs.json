@@ -889,6 +889,10 @@
         {
           "title": "Comment un testeur mobile à Lyon exécute deux copies d'une même app iOS dans des ROM séparées avec ALink Space 1.0.10",
           "href": "/fr-lyon-testeur-mobile-deux-rom-meme-app-donnees-separees-proxy-instantanee-ipad-alink-space"
+        },
+        {
+          "title": "Hoe een mobiele QA-ingenieur in Eindhoven twee exemplaren van dezelfde iOS-app in aparte ROM's draait met ALink Space 1.0.10",
+          "href": "/nl-eindhoven-mobiele-qa-ingenieur-twee-roms-dezelfde-app-aparte-data-proxy-snapshots-ipad-alink-space"
         }
       ]
     }
