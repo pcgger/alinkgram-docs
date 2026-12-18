@@ -1,0 +1,22 @@
+---
+title: Cara Penganalisis Produk di Pulau Pinang Menjalankan Dua Akaun App iOS yang Sama dalam Dua ROM Natif di iPad dan iPhone dengan ALink Space 1.0.10
+description: Kajian kes di Pulau Pinang: mengasingkan dua akaun bagi app iOS tidak disulitkan dalam dua ROM natif dengan tetapan bahasa, zon waktu, lokasi maya, proksi dan snapshot dalam ALink Space 1.0.10.
+---
+
+Seorang penganalisis produk mudah alih di Pulau Pinang kerap menyemak tingkah laku aplikasi iOS dalaman bagi dua pasaran berbeza: satu akaun menggunakan tetapan Bahasa Melayu dengan zon waktu Malaysia, manakala satu lagi akaun ujian meniru persekitaran rantau lain. Log keluar dan log masuk berulang kali pada peranti yang sama sering meninggalkan cache sesi lama dan melambatkan perbandingan antara muka. Untuk mengelakkan keperluan membawa dua peranti berasingan, ruang kerja boleh dipisahkan terus pada satu iPhone atau iPad.
+
+## Dua ROM Berasingan yang Berjalan Secara Natif
+
+[ALink Space 1.0.10](https://alinkgram.com/ms/space/) (untuk iPhone dan iPad dengan iOS 15 atau lebih baharu) membolehkan pengguna mencipta beberapa ROM pada satu peranti. Setiap ROM bertindak sebagai peranti tersendiri dengan Skrin Utama, app Fail, Pusat Kawalan, pemberitahuan dan data yang terasing sepenuhnya daripada ROM lain. Ini bukan mesin maya dan tiada perkakasan yang ditiru: app di dalam ROM berjalan secara natif terus pada iPhone atau iPad anda.
+
+Dalam aliran kerja harian di Pulau Pinang, penganalisis memasang pakej `.ipa` tidak disulitkan yang sama ke dalam dua ROM berbeza. Setiap salinan menyimpan log masuk, fail dan tetapan secara berasingan. Bagi setiap ROM, pengguna boleh menetapkan nama dan model peranti, bahasa dan rantau, zon waktu serta tarikh dan masa, lokasi maya pada peta, proksi rangkaian HTTP atau SOCKS5, serta set semula pengecam peranti. Semua tetapan ini hanya terpakai kepada app di dalam ROM berkenaan tanpa mengubah tetapan sistem utama iPhone atau iPad.
+
+## Tetingkap pada iPad, Snapshot dan Eksport
+
+Pada iPad dengan iPadOS, ROM menyediakan pengalaman gaya desktop: app dibuka dalam tetingkap yang boleh dialihkan, diubah saiz, diminimumkan dan diskalakan sambil paparan dilukis semula mengikut saiz tetingkap. Dock menyenaraikan app yang dipin, app yang baru digunakan dan Pustaka App, manakala susunan ikon menyokong seret serta buat asal dan buat semula. Sebelum menguji kemas kini konfigurasi, penganalisis mengambil snapshot ROM supaya boleh kembali ke keadaan asal pada bila-bila masa, atau mengeksport keseluruhan ROM ke dalam satu fail untuk sandaran atau pemindahan ke peranti lain.
+
+## Kaedah Pemasangan dan Had yang Perlu Diketahui
+
+Pakej pemasangan dimuat turun terus daripada [halaman rasmi ALink Space](https://alinkgram.com/ms/space/) dan boleh dipasang melalui TrollStore atau ditandatangani sendiri menggunakan sijil pembangun atau Apple ID peribadi; selepas disediakan, app di dalam ROM ditandatangani secara automatik. Beberapa had praktikal perlu diambil kira: ALink Space tidak membekalkan sebarang app — pengguna memasang pakej `.ipa` tidak disulitkan daripada Fail atau melalui URL yang sah untuk digunakan. App yang disulitkan daripada App Store tidak boleh dijalankan, tidak semua app berfungsi seperti yang dijangka, dan tempoh sah tandatangan bergantung pada kaedah tandatangan yang dipilih. Semua ROM, app dan data kekal pada peranti anda.
+
+**Pendedahan:** Saya pembangun perisian ini, Chao Zhang.
