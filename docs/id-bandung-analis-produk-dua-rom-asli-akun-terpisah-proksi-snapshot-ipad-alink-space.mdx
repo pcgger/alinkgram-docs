@@ -1,0 +1,24 @@
+---
+title: Cara Analis Produk di Bandung Menjalankan Dua Akun Aplikasi iOS yang Sama dalam Dua ROM Asli di iPad dan iPhone dengan ALink Space 1.0.10
+description: Studi kasus di Bandung: menjalankan satu aplikasi iOS tidak terenkripsi dalam dua ROM asli terpisah dengan bahasa, zona waktu, lokasi virtual, proksi, dan snapshot di ALink Space 1.0.10.
+---
+
+Seorang analis produk di Bandung rutin membandingkan tampilan aplikasi iOS internal antara akun pengguna lokal Indonesia dan akun uji pasar luar negeri. Sebelumnya, ia harus terus keluar-masuk akun dan mengubah pengaturan bahasa serta zona waktu di iPad atau iPhone, sehingga notifikasi dan data sementara sering bercampur.
+
+Kini ia memakai [ALink Space](https://alinkgram.com/id/space/) 1.0.10 (untuk iPhone dan iPad dengan iOS 15 atau versi lebih baru; fitur jendela di iPad berjalan pada iPadOS). Keterbukaan: saya adalah pengembangnya, Chao Zhang.
+
+## Dua ROM terpisah yang berjalan secara asli
+
+Di dalam ALink Space, setiap ROM berfungsi seperti perangkat tersendiri dengan Layar Utama, aplikasi File, Pusat Kontrol, notifikasi, serta data aplikasi masing-masing. ALink Space bukan mesin virtual dan tidak meniru perangkat keras: aplikasi di dalam ROM berjalan secara asli langsung di iPhone atau iPad.
+
+Ia mengimpor paket `.ipa` tidak terenkripsi yang sama (dari aplikasi File atau melalui alamat URL) ke dua ROM berbeda. Setiap salinan menyimpan data akun secara terpisah, sehingga kedua akun dapat diuji bergantian tanpa login ulang. Di setiap ROM, ia juga bisa mengatur nama perangkat, model, bahasa, zona waktu, lokasi virtual, dan server proksi tanpa mengubah pengaturan sistem utama iPhone atau iPad.
+
+## Snapshot sebelum pengujian dan ekspor ROM
+
+Sebelum mencoba alur baru yang mengubah data lokal aplikasi, ia membuat snapshot ROM. Jika hasil uji perlu diulang dari kondisi bersih, ROM dapat dikembalikan ke snapshot tersebut dalam sekejap. Untuk pencadangan atau pemindahan ke perangkat lain, seluruh ROM juga dapat diekspor menjadi satu berkas. Seluruh ROM, data aplikasi, snapshot, dan sertifikat penandatanganan (disimpan di keychain sistem) tetap berada di perangkat, dan tidak ada statistik penggunaan yang dikumpulkan.
+
+## Cara instalasi dan batasan yang perlu diketahui
+
+Paket `.ipa` tunggal [ALink Space](https://alinkgram.com/id/space/) diunduh langsung dari situs resmi. Instalasi dapat dilakukan dengan TrollStore, atau dengan menandatangani paket menggunakan sertifikat pengembang sendiri maupun Apple ID pribadi. Setelah metode penandatanganan diatur di dalam aplikasi, ALink Space menandatangani paket yang diimpor untuk tiap ROM.
+
+Ada beberapa batasan penting yang perlu diperhatikan sejak awal: ALink Space tidak menyediakan aplikasi bawaan, dan aplikasi terenkripsi yang diunduh dari App Store tidak dapat dijalankan—hanya paket `.ipa` tidak terenkripsi yang berhak Anda gunakan. Selain itu, tidak semua aplikasi dapat berjalan sempurna, dan masa berlaku tanda tangan mengikuti aturan metode penandatanganan yang Anda pakai.
