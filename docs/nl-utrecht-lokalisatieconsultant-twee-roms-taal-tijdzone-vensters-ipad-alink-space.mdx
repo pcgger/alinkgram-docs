@@ -1,0 +1,22 @@
+---
+title: Hoe een lokalisatieconsultant in Utrecht twee taal- en tijdzoneprofielen van dezelfde iOS-app in vensters op de iPad test met ALink Space 1.0.10
+description: Praktijkvoorbeeld uit Utrecht: een lokalisatieconsultant draait twee exemplaren van dezelfde onversleutelde .ipa in aparte native ROM's met eigen taal, tijdzone, virtuele locatie en proxy in ALink Space 1.0.10.
+---
+
+Een lokalisatieconsultant in Utrecht controleert iOS-apps voor Europese klanten voordat een nieuwe vertaalronde live gaat. Datumnotaties, tijdzonegrenzen, regionale valuta en kaartweergaven veroorzaken vaak pas fouten wanneer twee regio's direct naast elkaar worden vergeleken. Telkens de systeemtaal en regio van de eigen iPad of iPhone omzetten kostte tijd en verstoorde andere werkapps. Daarom gebruikt zij nu [ALink Space](https://alinkgram.com/nl/space/) versie 1.0.10 (iOS 15 of nieuwer, geschikt voor iPhone en iPad).
+
+## Aparte native ROM's zonder virtuele machine
+
+In ALink Space is elke ROM een opzichzelfstaand apparaat met een eigen beginscherm, eigen apps, eigen meldingen, een eigen Bedieningspaneel en een eigen Bestanden-app. Het systeem is geen virtuele machine en emuleert geen hardware: geïnstalleerde apps draaien rechtstreeks en native op de iPhone of iPad. Voor een klantreview maakt de consultant twee ROM's aan en installeert zij dezelfde onversleutelde `.ipa`-testversie in beide omgevingen. Elke kopie behoudt volledig gescheiden gegevens, aanmeldstatus en cache.
+
+## Taal, tijdzone, virtuele locatie, proxy en vensters op de iPad
+
+Per ROM stelt zij afzonderlijke apparaatopties in, terwijl de instellingen van de echte iPad ongemoeid blijven: apparaatnaam en model, taal en regio, tijdzone plus datum en tijd, een virtuele locatie op de kaart en een eigen HTTP- of SOCKS5-proxy. Indien nodig kan zij de apparaat-ID's van één ROM opnieuw instellen om een nieuwe installatie te simuleren. Op het grote scherm van de iPad openen apps binnen een ROM in afzonderlijke vensters die zich laten verplaatsen, verkleinen, vergroten en naast elkaar zetten, met een eigen Dock en Appbibliotheek. Voor elke testronde maakt zij een snapshot van de ingerichte ROM om later snel terug te keren, of exporteert zij een volledige ROM naar een bestand als back-up of om op een tweede testapparaat te laden.
+
+## Installatie, ondertekening en eerlijke beperkingen
+
+ALink Space bevat zelf geen apps: je importeert eigen onversleutelde `.ipa`-pakketten via de Bestanden-app of via een URL. Voor het installeren en ondertekenen beschrijft het [download- en installatieoverzicht van ALink Space](https://alinkgram.com/nl/space/#download) drie methoden: TrollStore, een eigen ontwikkelaarscertificaat of een persoonlijke Apple ID. Na eenmalige instelling ondertekent ALink Space pakketten automatisch binnen de app. Alle ROM's, apps, gegevens en snapshots blijven lokaal op het apparaat, en er worden geen gebruiksstatistieken verzameld.
+
+Daarbij gelden duidelijke, eerlijke grenzen: niet elke app werkt probleemloos in een ROM, en versleutelde apps uit de App Store kunnen niet worden uitgevoerd. De geldigheidsduur en andere ondertekeningsbeperkingen hangen steeds af van de gekozen methode (een persoonlijke Apple ID kent bijvoorbeeld andere beperkingen dan een ontwikkelaarscertificaat of TrollStore). Voor het naast elkaar controleren van onversleutelde eigen testbuilds in meerdere talen en tijdzones biedt deze opzet op iPhone en iPad een overzichtelijke werkplek.
+
+*Openbaarmaking: ik ben de ontwikkelaar, Chao Zhang.*
