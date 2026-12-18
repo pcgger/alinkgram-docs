@@ -885,6 +885,10 @@
         {
           "title": "Samarqandlik iOS dasturchisi bitta sayohat ilovasini uchta alohida ROM’da sinash uchun ALink Space 1.0.10’dan qanday foydalanadi",
           "href": "/uz-samarqand-ios-dasturchi-sayohat-ilovasi-uchta-rom-til-joylashuv-proksi-snapshot-alink-space"
+        },
+        {
+          "title": "Comment un testeur mobile à Lyon exécute deux copies d'une même app iOS dans des ROM séparées avec ALink Space 1.0.10",
+          "href": "/fr-lyon-testeur-mobile-deux-rom-meme-app-donnees-separees-proxy-instantanee-ipad-alink-space"
         }
       ]
     }

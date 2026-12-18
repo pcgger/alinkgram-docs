@@ -1,0 +1,25 @@
+---
+title: "Comment un testeur mobile à Lyon exécute deux copies d'une même app iOS dans des ROM séparées avec ALink Space 1.0.10"
+description: "Utiliser ALink Space 1.0.10 sur iPhone et iPad pour isoler deux exemplaires d'une même app .ipa non chiffrée dans des ROM natives avec réglages, proxy, instantanés et export distincts."
+---
+
+# Comment un testeur mobile à Lyon exécute deux copies d'une même app iOS dans des ROM séparées avec ALink Space 1.0.10
+
+Un testeur mobile indépendant basé à Lyon vérifie régulièrement des versions de préproduction d'applications iOS destinées à plusieurs marchés francophones et européens. Pour comparer un compte client standard et un compte administrateur — ou contrôler l'affichage selon la langue, le fuseau horaire et la géolocalisation —, il devait auparavant jongler entre deux appareils ou réinitialiser ses réglages système entre chaque session. Avec [ALink Space](https://alinkgram.com/fr/space/) (version 1.0.10, pour iPhone et iPad sous iOS 15 ou version ultérieure), il crée plusieurs ROM indépendantes sur un seul appareil : chaque ROM fonctionne comme un appareil à part entière, avec son propre écran d'accueil, ses apps et ses données.
+
+## Exécution native sans machine virtuelle
+
+ALink Space n'est pas une machine virtuelle et n'émule pas de matériel : les apps installées dans une ROM tournent directement en natif sur l'iPhone ou l'iPad. Le testeur peut placer la même app `.ipa` non chiffrée dans deux ROM distinctes afin que chaque copie conserve ses propres données sans interférence. Les paramètres d'une ROM s'appliquent uniquement aux apps qu'elle contient, sans toucher aux réglages principaux de l'appareil :
+
+- **ROM 1 (profil France)** : nom et modèle d'appareil personnalisés, langue française, fuseau horaire de Paris et position virtuelle placée sur la carte à Lyon.
+- **ROM 2 (profil international)** : langue et région distinctes, date et heure propres à la ROM, **proxy réseau HTTP ou SOCKS5** dédié pour joindre un environnement de recette distant, et réinitialisation des identifiants d'appareil au besoin.
+
+## Mode bureau sur iPad, instantanés et export de ROM
+
+Sous iPadOS, les apps d'une ROM s'ouvrent dans des fenêtres que l'on peut déplacer, redimensionner, réduire ou agrandir, avec redessin de l'interface lors du changement de taille. Chaque ROM dispose aussi de son Dock (apps épinglées, récentes et bibliothèque), de sa propre app Fichiers et d'actions annuler/rétablir lors de l'organisation des icônes. Avant de tester une migration de base de données ou un scénario de réinitialisation, le testeur enregistre un instantané de la ROM pour y revenir immédiatement en cas d'anomalie. Pour sauvegarder un environnement de recette complet ou le transférer vers un autre iPad, il exporte l'ensemble de la ROM dans un fichier unique.
+
+## Installation, signature et limites à connaître
+
+ALink Space ne fournit aucune app préinstallée : l'utilisateur importe uniquement des paquets `.ipa` non chiffrés qu'il a le droit d'utiliser, depuis l'app Fichiers ou via une URL. La [section d'installation d'ALink Space](https://alinkgram.com/fr/space/#install) détaille les trois méthodes de signature prises en charge : TrollStore, certificat développeur ou identifiant Apple personnel. Une fois la méthode configurée, les apps sont signées directement dans ALink Space, et leur durée de validité ainsi que les éventuelles restrictions dépendent des règles de la méthode choisie.
+
+Deux limites techniques méritent d'être gardées en tête : les apps chiffrées provenant de l'App Store ne peuvent pas être exécutées, et toutes les apps non chiffrées ne fonctionnent pas nécessairement sans incident. Côté confidentialité, les ROM, les apps et leurs données restent sur l'appareil, aucune statistique d'utilisation n'est collectée, et la seule connexion réseau sert à vérifier la licence. Transparence : je suis le développeur, Chao Zhang.
