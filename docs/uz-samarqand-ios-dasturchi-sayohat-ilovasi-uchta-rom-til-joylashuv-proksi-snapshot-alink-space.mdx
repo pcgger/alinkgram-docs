@@ -1,0 +1,32 @@
+---
+title: "Samarqandlik iOS dasturchisi bitta sayohat ilovasini uchta alohida ROM’da sinash uchun ALink Space 1.0.10’dan qanday foydalanadi"
+description: "ALink Space 1.0.10 yordamida bitta iPhone yoki iPad’da bir xil .ipa ilovasining bir nechta nusxasini alohida til, vaqt mintaqasi, virtual joylashuv, proksi va snapshotlar bilan sinash."
+---
+
+# Samarqandlik iOS dasturchisi bitta sayohat ilovasini uchta alohida ROM’da sinash uchun ALink Space 1.0.10’dan qanday foydalanadi
+
+Samarqandda ishlaydigan mustaqil iOS dasturchisi ko‘p tilli sayohat marshrutlari ilovasini chiqarishdan oldin turli mintaqalar uchun sana formati, valyuta ko‘rinishi, mahalliy vaqt mintaqasi va xaritadagi yaqin nuqtalarni tekshirishi kerak bo‘ladi. Bitta qurilma tizim sozlamalarini qayta-qayta o‘zgartirish va hisobdan chiqib qayta kirish ko‘p vaqt oladi. [ALink Space](https://alinkgram.com/uz/space/) (1.0.10-versiya, iOS 15 yoki undan yangi tizimli iPhone va iPad uchun) yordamida u bitta qurilma ichida bir nechta mustaqil ROM yaratadi: har bir ROM o‘zining Bosh ekrani, ilovalari va ma’lumotlariga ega alohida qurilma sifatida ishlaydi.
+
+## Virtual mashina emas — ilovalar bevosita ishlaydi
+
+ALink Space virtual mashina emas va apparat emulyatsiyasidan foydalanmaydi: ROM ichidagi ilovalar to‘g‘ridan-to‘g‘ri iPhone yoki iPad’ning o‘zida ishlaydi. Dasturchi o‘zining shifrlanmagan `.ipa` paketini uchta alohida ROM’ga o‘rnatadi, shunda bir xil ilovaning uchta nusxasi bir-biridan butunlay ajratilgan ma’lumotlar bilan ishlaydi:
+
+- **1-ROM**: o‘zbek tili, Toshkent vaqt mintaqasi va Samarqanddagi virtual joylashuv nuqtasi.
+- **2-ROM**: boshqa til va hudud, boshqa sana/vaqt sozlamasi hamda xaritada tanlangan boshqa shahar nuqtasi.
+- **3-ROM**: test serveriga ulanish uchun alohida **HTTP** yoki **SOCKS5** tarmoq proksisi, alohida qurilma nomi va modeli.
+
+Har bir ROM sozlamalari faqat shu ROM ichidagi ilovalarga ta’sir qiladi va asosiy iPhone yoki iPad sozlamalarini o‘zgartirmaydi. Zarur bo‘lganda ROM uchun qurilma identifikatorlarini yangilash ham mumkin.
+
+## iPad ish stoli oynalari, snapshotlar va ROM eksporti
+
+iPadOS’da ROM ichidagi ilovalar hajmini o‘zgartirish, ko‘chirish, yig‘ish va kattalashtirish mumkin bo‘lgan oynalarda ochiladi; Dock, har bir ROM uchun alohida Fayllar ilovasi, Boshqaruv markazi, bildirishnomalar hamda `.zip` formatidagi maxsus ikonka to‘plamlari mavjud. Yangi ma’lumotlar bazasi migratsiyasini sinashdan oldin dasturchi ROM snapshotini oladi — xatolik chiqsa, darhol avvalgi holatga qaytadi. Sinov muhitini zaxiralash yoki boshqa qurilmaga ko‘chirish uchun esa butun ROM’ni bitta faylga eksport qiladi.
+
+## O‘rnatish tartibi va muhim cheklovlar
+
+ALink Space ichida tayyor ilovalar berilmaydi: foydalanuvchi o‘zi ishlatish huquqiga ega bo‘lgan shifrlanmagan `.ipa` paketlarini Fayllar ilovasidan import qiladi yoki URL orqali yuklab o‘rnatadi. Batafsil ko‘rsatmalar [ALink Space o‘rnatish bo‘limida](https://alinkgram.com/uz/space/#install) keltirilgan:
+
+- **Imzolash usullari**: TrollStore, dasturchi sertifikati yoki shaxsiy Apple ID orqali sozlangach, ilovalar ALink Space ichida avtomatik imzolanadi; amal qilish muddati va boshqa cheklovlar tanlangan imzolash usuli qoidalariga bog‘liq.
+- **Texnik cheklovlar**: App Store’dan yuklab olingan shifrlangan ilovalar ishlamaydi, shuningdek barcha ilovalar ham birdek barqaror ishlashiga kafolat yo‘q; muhim ma’lumotlarni snapshot va ROM eksporti orqali zaxiralab borish tavsiya etiladi.
+- **Maxfiylik**: ROM’lar, ilovalar va ma’lumotlar qurilmangizda qoladi, foydalanish statistikasi yig‘ilmaydi; ilova internetga faqat litsenziyani tekshirish uchun ulanadi.
+
+So‘nggi paket va rasmiy hujjatlar [ALink Space rasmiy sahifasida](https://alinkgram.com/uz/space/) joylashtirilgan. Dasturchi: Chao Zhang.
