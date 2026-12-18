@@ -1,0 +1,26 @@
+---
+title: "Jurutera QA di Kuala Lumpur Mengasingkan Dua ROM untuk Satu App pada iPhone dan iPad dengan ALink Space 1.0.9"
+description: "Contoh penggunaan ALink Space 1.0.9 pada iPhone dan iPad: dua ROM terasing berjalan secara natif, tetapan bahasa, zon waktu, lokasi maya dan proksi HTTP/SOCKS5 tersendiri, serta syot kilat dan eksport ROM."
+---
+
+> Pendedahan: saya ialah pembangunnya, Chao Zhang.
+
+Seorang jurutera QA aplikasi mudah alih di Kuala Lumpur sering perlu menguji tingkah laku binaan dalaman satu aplikasi iOS yang sama pada dua akaun ujian dan dua tetapan rantau yang berlainan. Membawa dua iPhone tambahan ke setiap sesi semakan terasa menyusahkan, manakala mengelog keluar dan masuk berulang kali pada satu telefon pula mudah mencampuradukkan cache serta data ujian.
+
+Dengan [ALink Space](https://alinkgram.com/ms/space/) (versi 1.0.9, untuk iOS 15 atau lebih baharu pada iPhone dan iPad), beliau mencipta dua ROM berasingan pada satu peranti. Setiap ROM bertindak seperti peranti tersendiri dengan Skrin Utama, app dan datanya sendiri. ALink Space bukan mesin maya dan tidak meniru perkakasan: setiap app dalam ROM berjalan secara natif terus pada iPhone atau iPad anda.
+
+## Dua salinan app yang sama dengan tetapan peranti berasingan
+
+Dalam aliran kerja ini, ROM pertama ditetapkan dengan bahasa, rantau dan zon waktu tempatan untuk menyemak tingkah laku pengguna domestik, manakala ROM kedua diberi nama model peranti, bahasa, zon waktu, lokasi maya pada peta dan proksi rangkaian HTTP atau SOCKS5 yang berbeza. Semua tetapan ini hanya terpakai pada app di dalam ROM berkenaan tanpa mengubah tetapan sistem iPhone atau iPad sebenar. Apabila ujian baru memerlukan identiti segar, pengecam peranti bagi ROM itu boleh ditetapkan semula secara berasingan.
+
+Pada iPad dengan iPadOS, setiap ROM terbuka sebagai ruang kerja gaya desktop: app berjalan dalam tetingkap yang boleh dialihkan, diubah saiz, dikecilkan dan dizum, lengkap dengan Dock, Pustaka App, Pusat Kawalan tersendiri serta app Fail yang berasingan bagi setiap ROM. Ikon Skrin Utama boleh disusun bebas dengan sokongan buat asal dan buat semula, malah pek ikon tersuai dalam format `.zip` boleh diimport untuk membezakan suasana setiap ROM dengan cepat.
+
+## Syot kilat, eksport ROM dan privasi setempat
+
+Sebelum memulakan ujian ciri baharu, jurutera QA mengambil syot kilat bagi ROM tersebut supaya mudah kembali ke keadaan asal jika berlaku ralat. Keseluruhan ROM juga boleh dieksport ke dalam satu fail untuk sandaran atau dipindahkan ke peranti lain. Semua ROM, app, data, tangkapan skrin, syot kilat dan sijil tandatangan kekal pada peranti anda (sijil disimpan dalam rantai kunci sistem), dan tiada statistik penggunaan dikumpulkan.
+
+## Cara pemasangan, tandatangan dan had yang perlu diketahui
+
+Pakej pemasangan tunggal bagi [ALink Space 1.0.9](https://alinkgram.com/ms/space/) boleh dipasang terus dengan TrollStore, atau ditandatangani menggunakan sijil pembangun ataupun Apple ID peribadi. Tarikh luput serta had tandatangan mengikut peraturan kaedah tandatangan yang anda pilih, dan lesen terikat pada peranti anda melalui Tetapan ALink Space.
+
+Secara terus terang, ALink Space tidak menyediakan sebarang app: anda memasang fail `.ipa` tidak disulitkan yang anda berhak gunakan melalui app Fail atau daripada URL. App tersulit yang dimuat turun daripada App Store tidak boleh dijalankan, dan tidak semua app berfungsi dengan sempurna dalam semua keadaan. Semak keperluan iOS 15 atau lebih baharu serta kaedah tandatangan pilihan anda di halaman produk rasmi sebelum bermula.
