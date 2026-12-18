@@ -1,0 +1,36 @@
+---
+title: "Analis QA di Bandung Menjadikan iPad Ruang Kerja Multi-Jendela dengan ALink Space 1.0.8"
+description: "Contoh penggunaan ALink Space 1.0.8 di iPad dan iPhone: ROM terpisah secara native, jendela aplikasi, Dock, aplikasi File per ROM, pengaturan wilayah dan proxy, serta snapshot dan ekspor."
+---
+
+> Keterbukaan: saya pengembangnya, Chao Zhang.
+
+Seorang analis QA aplikasi mobile di Bandung sering perlu memeriksa perilaku satu aplikasi yang sama pada dua konfigurasi wilayah dan akun berbeda secara berdampingan. Membawa dua iPhone tambahan ke setiap sesi pengujian terasa merepotkan, apalagi saat ia sudah menggunakan iPad di meja kerja untuk mencatat laporan bug.
+
+Dengan [ALink Space](https://alinkgram.com/id/space/) (versi 1.0.8, untuk iOS 15 atau lebih baru di iPhone dan iPad), ia membuat beberapa ROM terpisah di satu perangkat. Setiap ROM berperilaku seperti perangkat iOS tersendiri dengan Layar Utama, aplikasi, notifikasi, Pusat Kontrol, dan aplikasi File sendiri. ALink Space bukan mesin virtual: aplikasi berjalan secara native di perangkat, sementara data tiap ROM tetap terpisah sehingga aplikasi yang sama dapat dipasang di beberapa ROM tanpa saling mencampur sesi login atau berkas lokal.
+
+## Ruang kerja bergaya desktop di iPad
+
+Pada layar iPad yang lebih luas (iPadOS), aplikasi di dalam sebuah ROM dapat dibuka dalam jendela terpisah:
+
+- **Jendela yang fleksibel:** setiap jendela dapat dipindahkan, diubah ukurannya, diperkecil, atau diperbesar, dan tampilan aplikasi menyesuaikan ulang saat ukuran jendela berubah.
+- **Dock dan penataan ikon:** Dock menampung aplikasi yang disematkan, aplikasi terakhir dibuka, dan Perpustakaan Aplikasi. Ikon di Layar Utama bisa disusun bebas termasuk menyisakan ruang kosong, dikelompokkan ke folder, atau disesuaikan tampilannya dengan mengimpor paket ikon berformat `.zip`. Setiap langkah penataan dapat diurungkan (undo) maupun diulang (redo).
+- **Aplikasi File khusus per ROM:** setiap ROM memiliki aplikasi File sendiri dengan bilah sisi seperti aplikasi File sistem, sehingga log pengujian dari ROM A tidak tercampur dengan ROM B.
+
+## Pengaturan perangkat independen per ROM
+
+Setiap ROM memiliki panel pengaturan perangkat sendiri yang hanya berlaku bagi aplikasi di dalamnya tanpa mengubah pengaturan utama iPad:
+
+- Nama perangkat dan model yang ditampilkan, serta opsi mengatur ulang pengenal perangkat ROM.
+- Bahasa, wilayah, zona waktu, tanggal, dan jam tersendiri.
+- Lokasi virtual pada peta serta proxy jaringan HTTP atau SOCKS5 khusus untuk ROM tersebut.
+
+## Snapshot dan ekspor ROM
+
+Sebelum mencoba pembaruan build atau mengubah konfigurasi proxy, analis QA mengambil snapshot ROM. Jika terjadi masalah, keadaan ROM dapat dikembalikan ke snapshot sebelumnya. Seluruh ROM juga dapat diekspor ke satu berkas untuk cadangan atau dipindahkan ke perangkat lain.
+
+## Cara memasang dan batasannya
+
+Paket instalasi diunduh langsung dari [halaman resmi ALink Space](https://alinkgram.com/id/space/). ALink Space tidak menyediakan file aplikasi apa pun; pengguna mengimpor paket `.ipa` tidak terenkripsi yang berhak digunakan melalui aplikasi File atau alamat URL.
+
+Tersedia tiga jalur pemasangan dan penandatanganan: **TrollStore** (pasang langsung pada versi iOS yang mendukung), **sertifikat pengembang**, atau **Apple ID pribadi**. Setelah pemasangan selesai, aplikasi di dalam ROM ditandatangani otomatis sesuai metode yang dipilih. Masa berlaku tanda tangan dan batasan lain mengikuti aturan metode penandatanganan masing-masing (misalnya Apple ID pribadi perlu pembaruan berkala). Lisensi ALink Space terikat pada perangkat dan dapat dikelola dari menu Pengaturan aplikasi.
