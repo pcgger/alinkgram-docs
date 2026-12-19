@@ -1,0 +1,39 @@
+---
+title: How a Localization Engineer in Denver Runs Two Accounts of the Same iOS App in Isolated Native ROMs on iPad and iPhone with ALink Space 1.0.11
+description: Practical workflow using ALink Space 1.0.11 on iPhone and iPad (iOS 15+): native ROMs with isolated app data, per-ROM language, time zone, location and proxy settings, iPad windows, and snapshots/export.
+---
+
+# How a Localization Engineer in Denver Runs Two Accounts of the Same iOS App in Isolated Native ROMs on iPad and iPhone with ALink Space 1.0.11
+
+*2026-12-19 · ALink Space 1.0.11 · iPhone and iPad · English*
+
+A localization engineer based in Denver who verifies regional releases of an iOS app often needs to keep two separate accounts signed into the same app simultaneously—one configured for a North American English profile and another for a European or East Asian locale—without constantly signing out, wiping caches, or changing the main system settings on their personal iPhone or iPad. [ALink Space](https://alinkgram.com/space/) (version 1.0.11, for iPhone and iPad running iOS 15 or later) addresses this workflow by creating multiple ROMs inside one device. Each ROM acts as a separate device with its own Home Screen, apps, and data. It is not a virtual machine and does not emulate hardware: the apps inside each ROM run natively on the iPhone or iPad.
+
+## Running Two Copies of One App with Isolated Data
+
+To keep test accounts completely separate, the engineer creates two distinct ROMs—one labeled for US staging and another for Tokyo staging—and installs the same unencrypted .ipa build into both. Each copy keeps its own login state, local database, notifications, Control Center, and Files app sidebar, completely isolated from the other ROM and from the host device.
+
+Each ROM also carries its own device settings that apply strictly to the apps inside that ROM without touching the host iPhone or iPad settings:
+- **Device name and model**: assign a distinct name and reported device model.
+- **Language, region, time zone, date and time**: verify date formatting, RTL/CJK text wrapping, and scheduled triggers independently per ROM.
+- **Virtual location and network proxy**: pick a coordinate on the map for location-aware screens and configure an HTTP or SOCKS5 proxy dedicated to that ROM.
+- **Reset device identifiers**: generate a fresh set of device identifiers for a ROM when testing onboarding flows.
+
+## iPad Windowing, Snapshots, and ROM Export
+
+On iPad under iPadOS, a ROM presents a desktop-style workspace where apps open in movable, resizable, minimizable windows alongside a Dock holding pinned apps, recent apps, and the App Library. Comparing a localized layout side by side with the ROM's Files app becomes straightforward on a single tablet.
+
+Before running destructive migration or sign-up tests, the engineer takes a snapshot of the ROM so they can roll back to the exact clean state afterward. When a teammate needs to reproduce a locale-specific bug, the entire ROM can be exported to a file for backup or transfer to another device.
+
+## Installation, Signing Options, and Honest Limits
+
+The ALink Space 1.0.11 package is downloaded from the [official ALink Space website](https://alinkgram.com/space/). One package covers all three installation methods: TrollStore, signing with your own Apple developer certificate, or self-signing with a personal Apple ID. ALink Space does not provide any apps—you import your own unencrypted .ipa packages that you have the right to use from Files or from a URL, and once signing is configured, ALink Space signs installed apps for you inside the app.
+
+A few practical limits are important to keep in mind:
+- Not every iOS app works properly inside a ROM.
+- Encrypted apps downloaded from the App Store cannot run.
+- Expiry and other signing limits follow the rules of the signing method you choose (for example, developer certificate vs. personal Apple ID vs. TrollStore).
+
+---
+
+*Disclosure: I'm the developer, Chao Zhang.*
