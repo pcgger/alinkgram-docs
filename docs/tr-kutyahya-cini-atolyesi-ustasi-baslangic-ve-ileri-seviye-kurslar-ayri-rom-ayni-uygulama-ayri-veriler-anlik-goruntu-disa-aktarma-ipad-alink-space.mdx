@@ -1,0 +1,34 @@
+---
+title: Kütahya'da bir çini atölyesi ustasının iPad'de ALink Space 1.0.11 ile başlangıç ve ileri seviye kursları için ayrı ROM'lar kurması, anlık görüntü ve dışa aktarma
+description: ALink Space 1.0.11 ile iPhone ve iPad'de (iOS 15 veya üzeri) aynı açık kaynak uygulamayı ayrı verilerle iki ROM'da kullanma, Dosyalar'dan veya adresten şifrelenmemiş .ipa yükleme, anlık görüntü alma ve ROM'u dışa aktarma üzerine bir çalışma örneği.
+---
+
+# Kütahya'da bir çini atölyesi ustası iPad'de ALink Space 1.0.11 ile başlangıç ve ileri seviye kursları için ayrı ROM'lar kuruyor: aynı uygulama, ayrı veriler, anlık görüntü ve dışa aktarma
+
+*2026-12-19 · ALink Space 1.0.11 · iPhone ve iPad · Türkçe*
+
+Kütahya'da küçük bir çini atölyesi işleten bir usta, hafta içi başlangıç seviyesinde, hafta sonu ise ileri seviyede kurs veriyor. Her iki kursta da motifleri çizmek ve renk denemelerini kaydetmek için açık kaynaklı bir çizim uygulaması kullanıyor; bu uygulama, şifrelenmemiş bir .ipa paketi olarak dağıtılıyor. Başlangıç grubunun eskizleri ile ileri seviye grubunun sır altı denemeleri aynı uygulamada birbirine karışmaya başlayınca, usta atölyenin iPad'inde [ALink Space](https://alinkgram.com/tr/space/) kullanmaya başladı (sürüm 1.0.11, paket resmi siteden indirildi). ALink Space, iOS uygulamalarını iPhone ve iPad'de ROM'lar içinde çalıştırır. Her ROM, kendi Ana Ekranı, uygulamaları ve verileriyle ayrı bir cihazdır. Sanal makine değildir: uygulamalar cihazda yerel olarak çalışır.
+
+## İki kurs, iki ROM, aynı uygulama
+
+Usta iki ROM oluşturuyor: biri başlangıç kursu, diğeri ileri seviye kurs için. Her ROM'un kendi uygulamaları ve verileri olduğundan, aynı çizim uygulamasını iki ROM'a da koyabiliyor ve her kopya kendi verisini saklıyor. Başlangıç grubunun basit lale eskizleri ilk ROM'da, ileri seviye grubunun katmanlı desenleri ikinci ROM'da kalıyor. ROM listesinde her ROM ayrı bir cihaz olarak görünüyor ve her birine bir ad verilebiliyor, örneğin "Başlangıç" ve "İleri seviye". ROM'a gösterilecek model de seçilebiliyor.
+
+## Uygulamayı ROM'a yüklemek
+
+ALink Space kendi uygulamasını sunmaz; kullanma hakkınız olan şifrelenmemiş paketler yüklenir. .ipa dosyası iPad'de bulunuyorsa usta onu Dosyalar'da seçip bir ROM'a yüklüyor. Proje paketin adresini yayımlıyorsa adresten yükleme kullanılabiliyor: paketin adresi giriliyor, ALink Space onu indirip yüklüyor. Uygulamalar cihazda üç yöntemden biriyle imzalanıyor: kişisel Apple ID, geliştirici sertifikası veya TrollStore. Kurulum tamamlandıktan sonra uygulamalar uygulama içinde imzalanıyor.
+
+## iPad'de pencereler ve Dosyalar
+
+iPad'de bir ROM'un uygulamaları pencerelerde açılıyor; pencereler taşınabiliyor, yeniden boyutlandırılabiliyor, simge durumuna küçültülebiliyor ve büyütülebiliyor. Usta çizim uygulamasını bir pencerede, kurs notlarını başka bir pencerede açıp yan yana kullanabiliyor. Her ROM'un kendi Dosyalar uygulaması da var; kenar çubuğu düzeni sistemdeki Dosyalar uygulamasıyla aynı. Böylece iki kursun desen PDF'leri ayrı tutulabiliyor.
+
+## Anlık görüntü ve dışa aktarma
+
+Bir kurs dönemi başlamadan önce usta, ROM'un içinde boş bir desen şablonu ve malzeme listesi bulunan hâlini anlık görüntü olarak alıyor. Dönem içinde bir öğrenci yanlışlıkla şablonu değiştirirse, gerektiğinde bu ana geri dönebiliyor. Dönem sonunda ROM'un tamamını bir dosyaya aktarıp yedekleyebiliyor veya başka bir cihaza taşıyabiliyor; örneğin atölye yeni bir iPad aldığında. Ayrıntılar [ALink Space'in resmi sayfasında](https://alinkgram.com/tr/space/) yer alıyor.
+
+## Bilinmesi gereken sınırlar
+
+ALink Space, iOS 15 veya üzerini çalıştıran bir iPhone ya da iPad gerektirir; pencereler gibi iPad özellikleri iPadOS'tadır. Ayrıca bir imzalama yöntemi gerekir: kişisel bir Apple ID, geliştirici sertifikası veya TrollStore. Bazı uygulamalar düzgün çalışmaz ve App Store'dan indirilen şifreli uygulamalar çalışamaz. Geçerlilik süresi ve diğer imzalama sınırları, seçilen imzalama yönteminin kurallarına bağlıdır. ROM'lar, uygulamalar ve veriler cihazda kalır.
+
+---
+
+*Açıklama: Geliştirici benim, Chao Zhang.*
