@@ -1,0 +1,39 @@
+---
+title: Jak konsultantka wdrożeń mobilnych w Gdańsku oddziela środowiska klientów w natywnych ROM-ach na iPhonie i iPadzie z ALink Space 1.0.11
+description: Praktyczny scenariusz pracy z ALink Space 1.0.11 na iPhonie i iPadzie (iOS 15+): osobne natywne ROM-y, izolowane dane tej samej aplikacji iOS, indywidualne ustawienia języka, strefy czasowej, lokalizacji i proxy oraz migawki i eksport ROM.
+---
+
+# Jak konsultantka wdrożeń mobilnych w Gdańsku oddziela środowiska klientów w natywnych ROM-ach na iPhonie i iPadzie z ALink Space 1.0.11
+
+*2026-12-19 · ALink Space 1.0.11 · iPhone i iPad · Polski*
+
+Konsultantka wdrożeń mobilnych pracująca z Gdańska dla kilku zespołów produktowych z różnych krajów często musi sprawdzać tę samą aplikację na iOS w zupełnie odmiennych konfiguracjach: z innym językiem interfejsu, inną strefą czasową, innym adresem proxy oraz całkowicie odseparowanymi danymi logowania i pamięci podręcznej. Ciągłe wylogowywanie się na jednym iPhonie albo noszenie osobnego zestawu telefonów testowych dla każdego klienta spowalnia odbiory wersji i utrudnia odtwarzanie błędów.
+
+## Osobne ROM-y uruchamiane natywnie
+
+[ALink Space](https://alinkgram.com/pl/space/) (wersja 1.0.11, iOS 15 lub nowszy, iPhone i iPad) uruchamia aplikacje na iOS wewnątrz niezależnych ROM-ów. Utworzenie nowego ROM-u działa jak dodanie osobnego urządzenia: ma ono własny ekran początkowy, własny zestaw zainstalowanych aplikacji oraz oddzielne dane.
+
+Istotna różnica architektoniczna polega na tym, że ALink Space nie jest maszyną wirtualną i nie emuluje sprzętu — aplikacje w ROM-ie działają natywnie na Twoim iPhonie lub iPadzie. Tę samą aplikację można zainstalować w kilku ROM-ach jednocześnie, a każda kopia zachowuje własne dane bez wzajemnego wpływu.
+
+## Niezależne ustawienia urządzenia dla każdego ROM-u
+
+Każdy ROM może mieć własny zestaw parametrów środowiskowych, który obowiązuje wyłącznie aplikacje uruchomione w tym ROM-ie i nie zmienia ustawień systemowych głównego urządzenia:
+
+- **Nazwa i model urządzenia:** łatwe rozróżnienie profili klientów oraz wybór raportowanego modelu.
+- **Język i region:** testowanie tłumaczeń, formatów dat i walut niezależnie od języka głównego iPhone'a lub iPada.
+- **Strefa czasowa, data i godzina:** weryfikacja harmonogramów i powiadomień czasowych bez przestawiania zegara systemowego.
+- **Wirtualna lokalizacja i proxy:** wskazanie punktu na mapie oraz konfiguracja osobnego serwera proxy dla danego ROM-u.
+
+## Migawki i eksport całych ROM-ów
+
+Przed testem aktualizacji lub ważną prezentacją dla klienta można zapisać migawkę (snapshot) bieżącego stanu ROM-u i w razie potrzeby szybko do niej wrócić. Cały ROM da się również wyeksportować do pliku jako kopię zapasową albo przenieść na inne urządzenie — na przykład z biurowego iPada na iPhone'a zabieranego w podróż służbową.
+
+## Sposoby instalacji i uczciwe ograniczenia
+
+Na oficjalnej stronie [ALink Space po polsku](https://alinkgram.com/pl/space/) udostępniany jest jeden pakiet instalacyjny, który można zainstalować bezpośrednio przez TrollStore albo podpisać osobistym kontem Apple ID lub certyfikatem deweloperskim. Termin ważności i pozostałe ograniczenia podpisu wynikają z zasad wybranej metody podpisywania.
+
+Warto pamiętać o dwóch technicznych zastrzeżeniach podanych wprost przez twórcę: nie każda aplikacja działa poprawnie w takim środowisku, a zaszyfrowanych aplikacji pobranych bezpośrednio z App Store nie można uruchamiać.
+
+## Prywatność
+
+ROM-y, zainstalowane w nich aplikacje oraz wszystkie dane pozostają wyłącznie na urządzeniu, a aplikacja nie zbiera statystyk użycia. ALink Space należy do rodziny aplikacji ALink rozwijanej przez Chao Zhanga i nie jest powiązana z Apple Inc.
