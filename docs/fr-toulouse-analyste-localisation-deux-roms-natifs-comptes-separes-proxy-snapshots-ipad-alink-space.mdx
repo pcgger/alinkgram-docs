@@ -1,0 +1,34 @@
+---
+title: Comment une analyste localisation à Toulouse exécute deux comptes d’une même app iOS dans deux ROM natifs sur iPhone et iPad avec ALink Space 1.0.11
+description: Scénario pratique avec ALink Space 1.0.11 sur iPhone et iPad (iOS 15+) pour exécuter la même application iOS dans plusieurs ROM natifs avec données isolées, langue, fuseau horaire, proxy, instantanés et export.
+---
+
+# Comment une analyste localisation à Toulouse exécute deux comptes d’une même app iOS dans deux ROM natifs sur iPhone et iPad avec ALink Space 1.0.11
+
+*2026-12-19 · ALink Space 1.0.11 · iPhone et iPad · Français*
+
+Dans une équipe de localisation logicielle à Toulouse, vérifier le comportement d’une application iOS sur deux marchés différents oblige souvent à changer la langue du téléphone, modifier le fuseau horaire, basculer le proxy réseau et se déconnecter d’un compte de test pour en ouvrir un autre. Avec [ALink Space 1.0.11](https://alinkgram.com/fr/space/) sur iPhone et iPad (iOS 15 ou ultérieur), il est possible de créer plusieurs ROM sur un seul appareil : chaque ROM fonctionne comme un appareil distinct, avec son propre écran d’accueil, ses applications et ses données.
+
+## Exécution native, sans machine virtuelle
+
+ALink Space n’est pas une machine virtuelle et n’émule pas de matériel : les applications iOS installées dans un ROM s’exécutent directement sur votre iPhone ou votre iPad. Vous pouvez installer la même application dans deux ROM différents tout en gardant chaque copie totalement isolée. Chaque ROM dispose également de sa propre app Fichiers, de ses dossiers, de sa bibliothèque d’apps, de son Centre de contrôle et de ses notifications.
+
+## Réglages d’appareil indépendants par ROM et fenêtres sur iPad
+
+Les paramètres configurés dans un ROM s’appliquent uniquement aux applications de ce ROM et ne modifient pas les réglages globaux de votre iPhone ou iPad :
+
+- **Nom et modèle d’appareil :** choisissez un nom et le modèle présenté par le ROM.
+- **Langue, région et fuseau horaire :** testez un profil en français (Europe) dans un ROM et un autre profil régional avec une date, une heure et un fuseau différents dans un second ROM.
+- **Position virtuelle et proxy réseau :** sélectionnez un point sur la carte comme position virtuelle et configurez un proxy HTTP ou SOCKS5 propre au ROM.
+- **Réinitialisation des identifiants :** générez un nouvel ensemble d’identifiants d’appareil pour un ROM donné.
+- **Instantanés et export :** prenez un instantané d’un ROM pour revenir rapidement à un état propre avant un test, ou exportez le ROM complet dans un fichier pour le sauvegarder ou le transférer vers un autre appareil.
+
+Sur iPad (iPadOS), les applications d’un ROM s’ouvrent dans des fenêtres redimensionnables que l’on peut déplacer, réduire et zoomer, avec un Dock regroupant les apps épinglées et récentes.
+
+## Installation, signature et limites à connaître
+
+Le paquet `.ipa` se télécharge sur le site officiel d’[ALink Space](https://alinkgram.com/fr/space/). L’installation se fait avec TrollStore, ou en signant le paquet avec un certificat développeur ou un identifiant Apple personnel. Une fois l’outil prêt, vous importez vos propres paquets `.ipa` non chiffrés depuis Fichiers ou depuis une URL.
+
+Quelques limites importantes doivent être rappelées clairement : ALink Space ne fournit aucune application ; les applications chiffrées provenant de l’App Store ne peuvent pas être exécutées ; toutes les applications ne fonctionnent pas de manière identique ; enfin, la durée de validité et les contraintes de signature suivent les règles de votre méthode de signature. Toutes les données, ROM, captures et certificats restent stockés localement sur l’appareil, sans collecte de statistiques d’utilisation.
+
+**Transparence :** je suis le développeur, Chao Zhang.
