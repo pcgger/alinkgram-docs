@@ -1,0 +1,31 @@
+---
+title: How a QA Lead in Seattle Runs Two Isolated Accounts of the Same iOS App in Native ROMs on iPad and iPhone with ALink Space 1.0.11
+description: Practical workflow with ALink Space 1.0.11 on iPhone and iPad (iOS 15+): separate native ROMs, isolated app data, per-ROM proxy and location settings, iPad windowed desktop, and ROM snapshots/export.
+---
+
+# How a QA Lead in Seattle Runs Two Isolated Accounts of the Same iOS App in Native ROMs on iPad and iPhone with ALink Space 1.0.11
+
+*2026-12-18 · ALink Space 1.0.11 · iPhone and iPad · English*
+
+Testing regional rollouts for an iOS app from Seattle often requires keeping two accounts of the same app active side by side—for instance, a US staging profile and a European release profile with a different language, time zone, virtual location, and HTTP or SOCKS5 proxy. Switching system settings and signing in and out on a single iPhone or iPad slows down regression checks and risks mixing cached app data between test runs.
+
+## Separate Native ROMs Instead of a Virtual Machine
+
+[ALink Space](https://alinkgram.com/space/) (version 1.0.11, iOS 15 or later, iPhone and iPad) lets you create multiple ROMs on one device. Each ROM works like a separate device with its own Home Screen, apps, data, Control Center, notifications, and Files app. It is not a virtual machine and does not emulate hardware: apps inside a ROM run natively on your iPhone or iPad.
+
+Because each ROM keeps its storage separate, you can install the same app in two or more ROMs and sign in to different accounts without their data overlapping. On iPad, a ROM opens into a desktop-style workspace with a Dock and resizable, movable windows, making it practical to inspect two apps or compare logs alongside an app on the larger screen.
+
+## Per-ROM Device Settings, Snapshots, and Export
+
+Every ROM has its own device settings that apply only to the apps inside that ROM without changing your physical iPhone or iPad settings:
+
+- **Device identity:** Set a custom ROM name and device model, or reset the ROM's device identifiers before a fresh onboarding test.
+- **Locale and clock:** Configure a separate language, region, time zone, date, and time per ROM.
+- **Location and network:** Pick a virtual location on the map for apps inside the ROM and assign an HTTP or SOCKS5 network proxy to that ROM alone.
+- **Snapshots and export:** Take a snapshot before testing a destructive flow so you can roll the ROM back afterward, or export an entire ROM to a file to back it up or move it to another device.
+
+## Installation and Honest Limits
+
+The IPA is downloaded from the [official ALink Space website](https://alinkgram.com/space/) and installed either with TrollStore or by signing the IPA with your own Apple Developer account for sideloading. Keep the practical limits in mind: because of iOS constraints and individual app behavior, not every app is guaranteed to work inside a ROM and data loss cannot be ruled out. Back up anything important using snapshots and ROM export. ALink Space is not affiliated with or endorsed by Apple Inc.
+
+> **Disclosure:** I'm the developer, Chao Zhang. All details reflect the current ALink Space 1.0.11 documentation on the official website.

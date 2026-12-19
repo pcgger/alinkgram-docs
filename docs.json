@@ -929,6 +929,10 @@
         {
           "title": "چگونه یک متخصص آزمون نرم‌افزار در اصفهان دو حساب یک اپ iOS را در دو ROM بومی روی iPad و iPhone با ALink Space 1.0.11 اجرا می‌کند",
           "href": "/fa-isfahan-motakhasses-azmoon-narmafzar-do-rom-boomi-dade-joda-proxy-snapshot-ipad-alink-space"
+        },
+        {
+          "title": "How a QA Lead in Seattle Runs Two Isolated Accounts of the Same iOS App in Native ROMs on iPad and iPhone with ALink Space 1.0.11",
+          "href": "/en-seattle-qa-lead-isolated-native-roms-separate-app-data-proxy-snapshots-ipad-alink-space"
         }
       ]
     }
