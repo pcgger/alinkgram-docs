@@ -1,0 +1,46 @@
+---
+title: "Een imker in Zwolle gebruikt zijn eigen registratie-app in twee ALink Space-ROM's op de iPad: aparte gegevens voor de eigen volken en de beginnerscursus, een momentopname voor elke cursusdag en een ROM exporteren"
+description: "Praktijkvoorbeeld met ALink Space 1.0.11 op iPhone en iPad (iOS 15 of nieuwer): dezelfde app in twee ROM's met gescheiden gegevens, momentopnamen, een ROM exporteren, apparaat-ID's resetten en de beperkingen."
+---
+
+# Een imker in Zwolle gebruikt zijn eigen registratie-app in twee ALink Space-ROM's op de iPad: aparte gegevens voor de eigen volken en de beginnerscursus, een momentopname voor elke cursusdag en een ROM exporteren
+
+*2026-12-19 · ALink Space 1.0.11 · iPhone en iPad · Nederlands*
+
+In Zwolle houdt een imker een tiental bijenvolken en geeft hij in het voorjaar een beginnerscursus bij de plaatselijke imkervereniging. Voor het bijhouden van controles, behandelingen en oogsten heeft hij zelf een eenvoudige registratie-app gemaakt, die hij als niet-versleuteld .ipa-bestand bewaart. Voor zijn eigen volken wil hij de gegevens van jaren bewaren. Tijdens de cursus laat hij cursisten dezelfde app gebruiken, maar dan met oefengegevens, en na elke cursusdag wil hij weer met een schone oefenstand beginnen. Op zijn iPad gebruikt hij daarvoor [ALink Space](https://alinkgram.com/nl/space/) (versie 1.0.11, het ipa-bestand wordt van de officiële site gedownload). ALink Space draait iOS-apps op iPhone en iPad in ROM's. Elke ROM is een apart apparaat met een eigen beginscherm, eigen apps en eigen gegevens. Het is geen virtuele machine: apps draaien native op het apparaat.
+
+## Dezelfde app, twee ROM's, gescheiden gegevens
+
+Een nieuwe ROM maken is alsof je een nieuw apparaat krijgt: een eigen beginscherm, eigen apps en eigen gegevens, gescheiden van de andere ROM's. Elke ROM heeft eigen apps en gegevens. Als dezelfde app in meerdere ROM's staat, bewaart elke kopie zijn eigen gegevens. Je kunt ook meerdere kopieën van dezelfde app draaien, elk met eigen gegevens.
+
+De imker maakt twee ROM's: een voor zijn eigen volken en een voor de cursus. In beide installeert hij zijn registratie-app. De controles van zijn eigen volken blijven in de eerste ROM, en de oefengegevens van de cursisten blijven in de cursus-ROM. Zo komen aantekeningen van een cursist niet tussen zijn eigen registraties terecht.
+
+## Apparaatinstellingen per ROM
+
+Elke ROM heeft eigen apparaatinstellingen, die alleen gelden voor de apps in die ROM. De instellingen van de iPad zelf veranderen niet. Je kunt de ROM een naam geven en het model kiezen dat hij toont. Elke ROM gebruikt zijn eigen taal en regio, ook als die verschillen van het apparaat. Je kunt ook een tijdzone, datum en tijd alleen voor de ROM instellen, een plek op de kaart kiezen als virtuele locatie voor de apps in de ROM, en een HTTP- of SOCKS5-proxy voor de ROM instellen. Daarnaast kun je de ROM een nieuwe set apparaat-ID's geven.
+
+De imker geeft de ROM's duidelijke namen, zodat hij bij het openen meteen ziet welke voor de cursus is. Voor de cursus-ROM geeft hij een nieuwe set apparaat-ID's, zodat die ROM als een apart apparaat begint.
+
+## Op de iPad in vensters
+
+Op het grote scherm van de iPad openen de apps in een ROM in vensters, zodat je er meerdere tegelijk kunt gebruiken. Vensters kun je verplaatsen, van grootte veranderen, minimaliseren en zoomen; de app tekent zich opnieuw terwijl het venster verandert. Het Dock bevat vastgezette apps, recent gebruikte apps en de appbibliotheek. Elke ROM heeft een eigen Bestanden-app, met dezelfde indeling van de zijbalk als de Bestanden-app van het systeem, en een eigen bedieningspaneel en eigen meldingen.
+
+Tijdens de cursus zet hij de registratie-app in een venster naast een venster met een handleiding, zodat cursisten de stappen kunnen volgen.
+
+## Installeren en ondertekenen
+
+ALink Space levert zelf geen apps. Je installeert niet-versleutelde pakketten die je mag gebruiken: kies een .ipa in Bestanden en installeer het in een ROM, of voer het adres van een pakket in, waarna ALink Space het downloadt en installeert. Er zijn drie manieren om te ondertekenen, waarvan je er een kiest: zelf ondertekenen met een persoonlijke Apple ID, een ontwikkelaarscertificaat of TrollStore. Na het instellen worden apps binnen ALink Space voor je ondertekend. ALink Space zelf installeer je zoals het is met TrollStore, of je ondertekent het met je persoonlijke Apple ID of een ontwikkelaarscertificaat. Beperkingen zoals de geldigheidsduur volgen de regels van de gekozen manier van ondertekenen.
+
+## Momentopnamen en exporteren
+
+Je kunt een momentopname van een ROM maken en er later naar teruggaan, of een hele ROM naar een bestand exporteren om er een back-up van te maken of hem naar een ander apparaat te verplaatsen. Voor de eerste cursusdag richt de imker de cursus-ROM in met oefengegevens en maakt hij een momentopname. Na elke cursusdag gaat hij terug naar die momentopname, zodat de volgende groep met dezelfde oefenstand begint. De ROM met zijn eigen volken laat hij daarbij ongemoeid.
+
+Aan het einde van het seizoen exporteert hij de ROM met zijn eigen volken als back-up. Hij exporteert ook de cursus-ROM om hem naar de iPad van de vereniging te verzetten. Belangrijke gegevens blijven het waard om apart te bewaren.
+
+## Beperkingen
+
+Je hebt een iPhone of iPad met iOS 15 of nieuwer nodig; de iPad-functies, zoals vensters, werken op iPadOS. Je hebt ook een manier nodig om te ondertekenen: een persoonlijke Apple ID, een ontwikkelaarscertificaat of TrollStore. Niet elke app werkt goed, en versleutelde apps die uit de App Store zijn gedownload, kunnen niet draaien. ROM's, apps en gegevens blijven op het apparaat. Meer staat op de [officiële pagina van ALink Space](https://alinkgram.com/nl/space/).
+
+---
+
+*Openbaarmaking: ik ben de ontwikkelaar, Chao Zhang.*
