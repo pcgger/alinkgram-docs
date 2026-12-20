@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "倉敷の観光案内ボランティアの会の代表が、複数の Telegram グループに届く問い合わせを iPhone と iPad で拾い上げる：ALinkgram のキーワードアラートと正規表現、Webhook への転送、画像内文字検索、翻訳、保存したフォルダー",
+          "href": "/ja-kurashiki-kanko-annai-volunteer-kai-telegram-group-keyword-alert-regex-webhook-ocr-kensaku-honyaku-saved-folder-iphone-ipad-alinkgram"
+        },
+        {
           "title": "高山の家具工房の職人が、家族と弟子の Telegram グループの写真や動画を NAS に自動保存する：ALinkgram の WebDAV と SMB、内蔵 Tailscale、NAS からの動画再生、チャットのウェブページ書き出しと一括ダウンロード（iPhone・iPad）",
           "href": "/ja-takayama-kagu-kobo-shokunin-kazoku-to-deshi-no-telegram-group-shashin-douga-wo-nas-ni-jidou-hozon-webdav-smb-tailscale-naizo-nas-kara-saisei-chat-export-ikkatsu-download-iphone-ipad-alinkgram"
         },
