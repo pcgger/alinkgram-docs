@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "高山の家具工房の職人が、家族と弟子の Telegram グループの写真や動画を NAS に自動保存する：ALinkgram の WebDAV と SMB、内蔵 Tailscale、NAS からの動画再生、チャットのウェブページ書き出しと一括ダウンロード（iPhone・iPad）",
+          "href": "/ja-takayama-kagu-kobo-shokunin-kazoku-to-deshi-no-telegram-group-shashin-douga-wo-nas-ni-jidou-hozon-webdav-smb-tailscale-naizo-nas-kara-saisei-chat-export-ikkatsu-download-iphone-ipad-alinkgram"
+        },
+        {
           "title": "Nauczycielka historii w Sandomierzu śledzi ogłoszenia w grupach Telegram z ALinkgram na iPhonie i iPadzie: alerty słów kluczowych z wyrażeniami regularnymi i webhookiem, wyszukiwanie tekstu w obrazach, podsumowania nieprzeczytanych i szablony odpowiedzi",
           "href": "/pl-nauczycielka-historii-w-sandomierzu-slowa-kluczowe-w-grupach-telegram-alerty-z-regex-webhook-wyszukiwanie-ocr-podsumowania-nieprzeczytanych-szablony-odpowiedzi-iphone-ipad-alinkgram"
         },
