@@ -1,0 +1,26 @@
+---
+title: "How a coastal sail loft in Maine archives rigging videos and client chats to a NAS from iPhone and iPad with ALinkgram"
+description: "Practical iPhone and iPad workflow for a Maine sail loft using ALinkgram: NAS over WebDAV/SMB with built-in Tailscale, streaming video player, bulk download, web page chat export, and AI search with BYOK."
+---
+
+*Disclosure: I'm the developer, Chao Zhang. ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram.*
+
+At a small coastal sail loft in Camden, Maine, captains and boatyard managers send high-resolution sail-measurement photos, rigging walk-around videos, and PDF lofting notes over Telegram throughout the spring haul-out season. Between the sewing floor and the dock, the loft manager works on both iPhone and iPad, and keeping multi-gigabyte boat records organized without filling up local phone storage used to mean manually saving clips one by one at the end of the week.
+
+By signing in with the loft's existing Telegram account on iPhone and iPad through [ALinkgram on the App Store](https://apps.apple.com/us/app/alinkgram/id6834787235) (chats remain synced with the official apps), the team moved its media archive and search workflow into one place.
+
+## Archiving boat media to the shop NAS with built-in Tailscale
+
+The loft keeps a local NAS server in its office over SMB and WebDAV. ALinkgram connects directly to that NAS so incoming rigging clips and sail-cloth photos can be browsed, streamed, or archived straight off the phone instead of eating up iPhone storage. When the loft manager is away at a marina in Rockland or Portland, built-in Tailscale lets the app reach the office NAS remotely without running a separate VPN setup on the phone. Note that connecting multiple NAS servers and using built-in Tailscale are Pro features in ALinkgram; single-NAS workflows and feature details are outlined on the [ALinkgram features overview](https://alinkgram.com/#features).
+
+## Streaming video playback, bulk downloads, and web page chat exports
+
+Dockside inspection videos are often several minutes long. Rather than waiting for an entire file to finish downloading over marina Wi-Fi, the built-in video player streams while downloading and supports speed control, external subtitles, Picture in Picture, and DLNA casting to the shop display during morning crew briefings.
+
+At the end of each refit project, the manager uses bulk download filtered by file type and date range to pull every photo and drawing for that hull in one pass. When an owner requests a permanent record of approved stitch changes and hardware specs, ALinkgram exports the conversation to a web page—complete with photos, videos, and attached files—ready to store on the shop NAS or share with the yard. More details on export and storage tools are listed in the [ALinkgram comparison section](https://alinkgram.com/#compare) and [additional features list](https://alinkgram.com/#more).
+
+## Plain-language AI search, BYOK, and iPad split view
+
+When a captain calls asking about "the jib luff tension note from last April," scrolling through months of group messages wastes time. ALinkgram provides unread summaries and plain-language search across chats, with Bring Your Own Key (BYOK) support so the loft can connect its own AI API key (unlimited AI usage is a Pro feature, as are Short Video Mode, automatic ad detection, and keyword alerts). Back at the cutting table, iPad split view keeps the vessel chat list alongside open schematics and saved folders.
+
+If you run a workshop or field team on iPhone and iPad and want to share workflow feedback, you can join the [ALinkgram Telegram community](https://t.me/ALinkgram_chat).
