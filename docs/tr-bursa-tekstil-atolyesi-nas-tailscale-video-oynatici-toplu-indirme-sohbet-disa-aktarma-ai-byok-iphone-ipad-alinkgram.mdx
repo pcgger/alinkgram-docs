@@ -1,0 +1,28 @@
+---
+title: "Bursa'daki bir tekstil tasarım atölyesi iPhone ve iPad üzerinde ALinkgram ile NAS arşivi, yerleşik Tailscale ve video oynatıcıyı nasıl kullanıyor?"
+description: "Bursa'daki bir tekstil atölyesinin iPhone ve iPad'de ALinkgram ile WebDAV/SMB NAS arşivi, yerleşik Tailscale, video oynatıcı, toplu indirme ve AI özetlerini kullanma rehberi."
+---
+
+# Bursa'daki bir tekstil tasarım atölyesi iPhone ve iPad üzerinde ALinkgram ile NAS arşivi, yerleşik Tailscale ve video oynatıcıyı nasıl kullanıyor?
+
+Bursa'da döşemelik kumaş ve numune üretimi yapan küçük bir tasarım atölyesi, dokuma makinesi test videolarını, iplik kartelalarını ve müşteri revizyonlarını gün boyu Telegram grupları üzerinden paylaşıyor. Atölyede çalışan teknisyenler çekimleri iPhone ile yüklerken, tasarım sorumluları ofiste iPad üzerinden detayları inceliyor. Kısa sürede biriken yüksek boyutlu videolar telefon depolamasını doldurduğu için, eski bir numunenin videosunu aylarca sonra bulmak zaman alıyordu.
+
+Ekip, tüm Telegram arşivini düzenli tutmak için iPhone ve iPad'de çalışan [ALinkgram](https://apps.apple.com/us/app/alinkgram/id6834787235) istemcisine geçti. iPad bölünmüş ekran desteği sayesinde numune sohbetleri ile teknik çizimler aynı anda görüntülenebiliyor; tüm özelliklerin özeti [ALinkgram Özellikler](https://alinkgram.com/tr/#features) sayfasında yer alıyor.
+
+## WebDAV/SMB NAS Arşivi ve Yerleşik Tailscale
+
+Atölye, ofisteki mevcut NAS cihazını WebDAV ve SMB üzerinden ALinkgram'a bağladı; kendi imzalı sertifikalar (self-signed certificates) doğrudan kabul edildiği için ek sertifika dönüşümü gerekmedi. Belirli müşteri sohbetleri için yeni fotoğraf, video ve dosyaların otomatik olarak NAS'a kaydedilmesi seçildi ve NAS varsayılan depolama alanı yapıldı; böylece tüm medya sohbet adına ve aya göre düzenli biçimde arşivleniyor.
+
+Fuar veya müşteri ziyareti sırasında ofis dışından arşivdeki dokuma videolarına erişmek gerektiğinde, yerleşik Tailscale (Pro özelliği) sayesinde ayrı bir uygulama kurmadan ofis NAS'ına bağlanılıyor. Kaydedilen videolar doğrudan NAS üzerinden akışla oynatılabiliyor. Birden fazla NAS bağlantısı yönetmek de Pro özellikleri arasında yer alıyor.
+
+## Video Oynatıcı, Toplu İndirme ve Web Sayfası Olarak Dışa Aktarma
+
+ALinkgram'ın yerleşik video oynatıcısı, dosyayı indirirken oynatma, hız kontrolü, harici altyazı desteği, Resim İçinde Resim (Picture in Picture) ve DLNA yansıtma sunuyor. Atölye, sezon sonlarında yıl boyunca biriken numune görsellerini tür ve tarihe göre tek seferde toplu indirme (bulk download) ile dışa alıyor ya da müşteri onayı tamamlanan bir sohbeti fotoğraf, video ve dosyalarıyla birlikte bir web sayfası olarak dışa aktarıp NAS arşivine ekliyor.
+
+## AI Özetleri, BYOK ve Sohbet Kilidi
+
+Yoğun üretim günlerinde kaçırılan grup mesajları için AI okunmamış özetleri ve doğal dilde arama kullanılıyor; ekip kendi API anahtarını bağlamak için BYOK desteğinden yararlanıyor (sınırsız AI, kısa video modu, otomatik reklam algılama ve Webhook destekli anahtar kelime uyarıları Pro özellikleridir). Gizlilik gerektiren koleksiyon görüşmeleri ise sohbet kilidi ile korunuyor; kilitli sohbetler AI kapsamına girmiyor ve paylaşım menüsünde görünmüyor. Ek ayrıntılar için [ALinkgram Gelişmiş Özellikler](https://alinkgram.com/tr/#more) sayfasına bakabilir veya [ALinkgram Topluluk Grubu](https://t.me/ALinkgram_chat) üzerinden geri bildirim paylaşabilirsiniz.
+
+> **Bilgilendirme:** ALinkgram, resmi olmayan üçüncü taraf bir Telegram istemcisidir ve Telegram ile herhangi bir bağlantısı yoktur. Kısa Video Modu, sınırsız AI, otomatik reklam algılama, anahtar kelime uyarıları, çoklu NAS ve yerleşik Tailscale Pro özellikleridir.
+>
+> **Açıklama:** Geliştirici Chao Zhang benim.
