@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "Как геодезическая бригада в Новосибирске использует перевод, расшифровку голоса, OCR и архивацию на NAS через Tailscale в ALinkgram на iPhone и iPad",
+          "href": "/ru-novosibirsk-geodezicheskaya-brigada-perevod-golos-v-tekst-ocr-nas-tailscale-webhook-iphone-ipad-alinkgram"
+        },
+        {
           "title": "Comment un atelier de lutherie à Bordeaux archive ses médias Telegram sur NAS via Tailscale, utilise l'OCR et les alertes Webhook dans ALinkgram sur iPhone et iPad",
           "href": "/fr-bordeaux-atelier-lutherie-nas-tailscale-telechargement-lot-export-discussion-ocr-webhook-iphone-ipad-alinkgram"
         },
