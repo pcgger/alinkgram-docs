@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "Как реставрационная мастерская в Екатеринбурге организует несколько аккаунтов Telegram, AI-сводки BYOK, расшифровку голоса и архив NAS в ALinkgram на iPhone и iPad",
+          "href": "/ru-ekaterinburg-restavracionnaya-masterskaya-multi-account-ai-byok-voice-to-text-ocr-nas-tailscale-iphone-ipad-alinkgram"
+        },
+        {
           "title": "How a Seattle Audio Hardware Lab Organizes Multi-Account Chats, AI Agent (BYOK), OCR Search and NAS Archives on iPhone and iPad with ALinkgram",
           "href": "/en-seattle-audio-hardware-lab-multi-account-ai-agent-byok-ocr-chat-export-nas-tailscale-iphone-ipad-alinkgram"
         },
