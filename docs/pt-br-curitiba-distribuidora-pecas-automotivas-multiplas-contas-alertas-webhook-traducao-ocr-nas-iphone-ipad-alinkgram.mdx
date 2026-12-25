@@ -1,0 +1,24 @@
+---
+title: "Como uma distribuidora de autopeças em Curitiba organiza múltiplas contas, alertas com Webhook, tradução, OCR e backup em NAS no iPhone e iPad com o ALinkgram"
+description: "Fluxo real de uma distribuidora de autopeças em Curitiba usando o ALinkgram no iPhone e iPad: lista unificada de múltiplas contas, Needs Reply, alertas de palavras-chave com Webhook, tradução, busca OCR e NAS com Tailscale integrado."
+---
+
+*Aviso: o ALinkgram é um cliente não oficial de terceiros para o Telegram e não é afiliado à Telegram FZ-LLC. Transparência: sou o desenvolvedor, Chao Zhang.*
+
+Uma distribuidora de autopeças de médio porte em Curitiba negocia remessas com fornecedores no exterior e atende oficinas mecânicas em todo o Paraná pelo Telegram. Para evitar confusão entre compras internacionais e pedidos locais, a equipe de logística mantém três contas ativas no iPhone e no iPad: uma voltada para exportadores e despachantes, outra para balcão de oficinas e uma terceira para grupos de cotações rápidas de peças. Alternar manualmente entre perfis durante o expediente fazia com que pedidos urgentes de código OEM ficassem enterrados no meio de grupos movimentados.
+
+## Lista unificada de contas, alertas com Webhook e prévia de grupos
+
+Ao migrar a rotina para o [ALinkgram para iPhone e iPad](https://apps.apple.com/us/app/alinkgram/id6834787235), todas as conversas passaram a aparecer em uma única linha do tempo, com cada chat identificado pela conta correspondente, permitindo responder ou atender chamadas sem trocar de perfil. A fila **Needs Reply** reúne mensagens privadas sem resposta e menções em grupos de todas as contas, enquanto o **Remind Me** traz de volta confirmações agendadas, como checar a chegada de um lote no depósito no dia seguinte.
+
+Para monitorar códigos críticos de peças em grupos de fornecedores sem ler centenas de mensagens irrelevantes, o comprador configurou **alertas de palavras-chave** com expressões regulares encaminhados via **Webhook** para o painel interno de estoque (os alertas de palavras-chave fazem parte do ALinkgram Pro). Antes de entrar em um novo grupo de atacadistas, a equipe usa a **prévia de grupo** para verificar quantidade de membros, atividade e proporção de anúncios. Os detalhes completos estão na [página de recursos do ALinkgram](https://alinkgram.com/pt-br/#features).
+
+## Tradução automática, busca OCR em etiquetas e NAS com Tailscale
+
+Como parte dos fornecedores escreve em inglês, espanhol ou chinês, a **tradução automática** de conversas inteiras e de mensagens enviadas agiliza negociações técnicas sem sair do chat. Quando uma oficina envia a foto de uma etiqueta desgastada ou de uma nota fiscal impressa, a **busca por texto em imagens (OCR)** executada no próprio dispositivo ajuda a localizar o código exato semanas depois. Além disso, a equipe usa **download em lote** e **pastas salvas** em dois níveis para separar fotos de avarias e comprovantes por fornecedor, consultando também a seção de [mais recursos do ALinkgram](https://alinkgram.com/pt-br/#more).
+
+Para não lotar o armazenamento do iPhone e do iPad com vídeos de inspeção e fotos de caixas, a distribuidora conecta o ALinkgram ao **NAS** do escritório usando o **Tailscale integrado**, arquivando mídias diretamente do balcão ou consultando lotes antigos em visitas externas.
+
+## Recursos Pro e comunidade
+
+Vale registrar com clareza quais funções pertencem ao ALinkgram Pro: modo Vídeo Curto, IA ilimitada, detecção automática de anúncios, alertas de palavras-chave, múltiplos servidores NAS e Tailscale integrado. Quem quiser tirar dúvidas sobre o uso do ALinkgram no iPhone e no iPad ou sugerir melhorias pode participar da [comunidade ALinkgram no Telegram](https://t.me/ALinkgram_chat).
