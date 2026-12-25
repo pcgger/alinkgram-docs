@@ -7,6 +7,10 @@
       "group": "Notes",
       "pages": [
         {
+          "title": "How a Seattle Audio Hardware Lab Organizes Multi-Account Chats, AI Agent (BYOK), OCR Search and NAS Archives on iPhone and iPad with ALinkgram",
+          "href": "/en-seattle-audio-hardware-lab-multi-account-ai-agent-byok-ocr-chat-export-nas-tailscale-iphone-ipad-alinkgram"
+        },
+        {
           "title": "Comment un bureau d'études en énergie à Lyon organise ses comptes Telegram, résumés IA (BYOK), OCR et archives NAS via Tailscale avec ALinkgram sur iPhone et iPad",
           "href": "/fr-lyon-bureau-etudes-energie-multi-comptes-resume-ia-byok-ocr-export-chat-nas-tailscale-iphone-ipad-alinkgram"
         },
