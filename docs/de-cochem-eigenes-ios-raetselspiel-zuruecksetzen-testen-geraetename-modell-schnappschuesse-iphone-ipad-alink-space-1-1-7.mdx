@@ -1,0 +1,34 @@
+---
+title: "Ein Rätselspiel aus Cochem wiederholt ab demselben Spielstand testen: Gerätemodell und Schnappschüsse mit ALink Space 1.1.7 auf iPhone und iPad"
+description: "Angenommen, eine kleine Gruppe in Cochem an der Mosel entwickelt ein eigenes iOS-Rätselspiel für einen Rundgang durch die Stadt. Im Spiel sammelt man Hinweise, öffnet Schlösser…"
+---
+
+# Ein Rätselspiel aus Cochem wiederholt ab demselben Spielstand testen: Gerätemodell und Schnappschüsse mit ALink Space 1.1.7 auf iPhone und iPad
+
+> Offenlegung: Ich bin der Entwickler, Chao Zhang.
+
+Angenommen, eine kleine Gruppe in Cochem an der Mosel entwickelt ein eigenes iOS-Rätselspiel für einen Rundgang durch die Stadt. Im Spiel sammelt man Hinweise, öffnet Schlösser und kann den Spielstand zurücksetzen. Für die Entwickler ist gerade das Zurücksetzen heikel: Sie müssen prüfen, ob danach wirklich ein neues Spiel beginnt und ob ein abgebrochener Vorgang alte Hinweise hinterlässt. Mit [ALink Space 1.1.7](https://alinkgram.com/de/space/) lässt sich dafür ein eigener Teststand einrichten.
+
+## Installation und Voraussetzungen
+
+ALink Space benötigt ein iPhone oder iPad mit iOS 15 oder neuer. Du installierst es entweder mit TrollStore oder signierst die ipa mit deinem eigenen Entwicklerzertifikat. Auch das Signieren mit einer persönlichen Apple-ID ist möglich. Wie lange die Installation gültig bleibt, hängt von der gewählten Signiermethode ab.
+
+ALink Space liefert selbst keine Apps mit. Du kannst nur unverschlüsselte Pakete installieren, die du verwenden darfst, zum Beispiel dein eigenes Spiel. Verschlüsselte Apps aus dem App Store laufen nicht, und nicht jede App funktioniert einwandfrei. Einige Funktionen benötigen außerdem eine Lizenz, die an das Gerät gebunden ist.
+
+## Einen festen Ausgangspunkt speichern
+
+Lege ein neues ROM an und installiere die ipa deines Spiels über die Dateien-App. Ein ROM hat einen eigenen Home-Bildschirm, eigene Apps und eigene Daten. ALink Space ist dabei keine virtuelle Maschine und emuliert keine Hardware: Die Apps laufen nativ auf deinem iPhone oder iPad.
+
+Starte das Spiel und löse nur die ersten beiden Rätsel. In diesem Zustand erstellst du einen Schnappschuss des ROM. Setze anschließend im Spiel den Fortschritt zurück und prüfe, ob die Hinweise verschwunden sind. Danach kehrst du zum Schnappschuss zurück. Nun kannst du denselben Ausgangspunkt verwenden, um einen anderen Fall zu testen, etwa das Zurücksetzen direkt nach dem Öffnen eines Schlosses.
+
+## Prüfen, was das Spiel über das Gerät anzeigt
+
+Wenn dein Spiel auf einer Diagnoseseite den Gerätenamen oder das Modell ausgibt, kannst du auch das kontrollieren. Für jedes ROM lassen sich ein Name und ein angezeigtes Modell festlegen. Nenne das ROM beispielsweise „Cochem-Test“ und wähle ein Modell aus. Öffne dann die Diagnoseseite und vergleiche die Ausgabe mit deinen Einstellungen.
+
+Diese Einstellungen gelten nur für die Apps im jeweiligen ROM. Die Einstellungen deines eigenen Geräts ändern sich nicht. Ein anderes angezeigtes Modell bedeutet allerdings nicht, dass andere Hardware emuliert wird. Prüfe deshalb nur, wie deine App die angezeigten Angaben verarbeitet, und ziehe daraus keine Schlüsse über die Leistung eines anderen Geräts.
+
+## Nach dem Test aufräumen
+
+Wenn du den Teststand später noch brauchst, kannst du das gesamte ROM als Datei exportieren. Laut offizieller Seite lässt sich ein Datenverlust nicht ausschließen; sichere wichtige Spielstände daher zusätzlich. Löschst du ein ROM, werden seine Daten auf dem Gerät entfernt. Das eignet sich für das Ende einer Testreihe, wenn du die gespeicherten Testdaten nicht mehr brauchst.
+
+Die weiteren Bedingungen findest du auf der [offiziellen Seite von ALink Space](https://alinkgram.com/de/space/).
