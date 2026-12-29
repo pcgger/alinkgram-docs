@@ -1,0 +1,32 @@
+---
+title: "Tre serie di documenti: controllare un'app iOS per l'inventario di una biblioteca con documenti in ROM separate"
+description: "Immagina di aver scritto un'app iOS per gestire i volumi di una piccola biblioteca di quartiere. L'app importa un elenco di libri da un file e permette di consultare le…"
+---
+
+# Tre serie di documenti: controllare un'app iOS per l'inventario di una biblioteca con documenti in ROM separate
+
+> Nota: sono lo sviluppatore, Chao Zhang. La situazione descritta è un esempio inventato.
+
+Immagina di aver scritto un'app iOS per gestire i volumi di una piccola biblioteca di quartiere. L'app importa un elenco di libri da un file e permette di consultare le scansioni delle copertine. Prima di consegnarla ai volontari vuoi capire come reagisce a un inventario completo, a un inventario vuoto e a una cartella in cui mancano alcune immagini. ALink Space consente di preparare questi ambienti su un iPhone o un iPad.
+
+## Preparare ALink Space sul dispositivo
+
+La versione attuale indicata sul sito è ALink Space 1.1.7. Serve iOS 15 o successivo. Puoi installare il pacchetto con TrollStore oppure firmare l'IPA con il tuo certificato sviluppatore e installarlo tramite sideloading; è supportato anche un Apple ID personale. Durata della firma e altri limiti dipendono dal metodo scelto. Il pacchetto si trova nella [pagina di download di ALink Space](https://alinkgram.com/it/space/#download).
+
+ALink Space non è una macchina virtuale e non emula altro hardware: le app di ogni ROM vengono eseguite in modo nativo sull'iPhone o sull'iPad. Non fornisce applicazioni. Puoi installare pacchetti non cifrati che hai il diritto di usare, scegliendo un file .ipa da File oppure indicando un URL.
+
+## Separare i casi di prova
+
+Crea tre ROM e assegna nomi che descrivano il contenuto, per esempio "Biblioteca completa", "Biblioteca vuota" e "Copertine mancanti". Ogni ROM ha le proprie app e i propri dati, quindi la stessa app può essere installata più volte senza mescolare gli inventari.
+
+Su iPad, ogni ROM dispone di una propria app File, con una barra laterale simile a quella dell'app File di sistema. Le app si aprono in finestre che puoi spostare e ridimensionare. Puoi tenere aperta la finestra dell'inventario accanto a un'altra app della stessa ROM, come un lettore di istruzioni che hai creato per i volontari. Questi dettagli sono descritti nella [sezione dedicata all'iPad](https://alinkgram.com/it/space/#ipad); le finestre sono disponibili su iPadOS.
+
+## Una sequenza di controlli
+
+Inizia dalla ROM completa e importa un elenco di libri fittizi. Verifica i titoli, gli autori e il conteggio. Nella ROM vuota, controlla che l'app spieghi cosa fare invece di lasciare una schermata senza indicazioni. Nella terza ROM, usa un elenco che richiama copertine assenti e osserva se il messaggio di errore è comprensibile.
+
+Prima di modificare dati già importati, crea un'istantanea della ROM. Se il test altera l'inventario, puoi tornare a quello stato e ripetere il controllo. Alla fine annota quale serie di documenti ha causato ogni problema, insieme al numero della build.
+
+## Limiti da considerare
+
+Alcune funzioni richiedono una licenza, legata al dispositivo. Non tutte le app funzionano correttamente e le app cifrate scaricate dall'App Store non possono essere eseguite. La separazione riguarda i dati locali nelle ROM: se la tua app sincronizza l'inventario con un server, usa account o raccolte di prova anche sul server. Prima di eliminare una ROM, esporta ciò che vuoi conservare, perché l'eliminazione rimuove i dati dal dispositivo. La politica sulla privacy indica inoltre che ALink Space invia registri di funzionamento per diagnosticare i problemi; evita quindi di inserire nomi di lettori nei nomi dei file di prova.
