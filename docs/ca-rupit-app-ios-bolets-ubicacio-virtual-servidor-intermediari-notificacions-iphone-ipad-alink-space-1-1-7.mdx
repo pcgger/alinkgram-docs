@@ -1,0 +1,36 @@
+---
+title: "A Rupit, provar una app d'iOS per a sortides de bolets amb ubicació virtual i servidor intermediari a ALink Space 1.1.7"
+description: "Imagina que una associació de Rupit ha creat una app d'iOS per anotar sortides a buscar bolets. L'app mostra una zona recomanada segons la ubicació i consulta un servidor de…"
+---
+
+# A Rupit, provar una app d'iOS per a sortides de bolets amb ubicació virtual i servidor intermediari a ALink Space 1.1.7
+
+> Divulgació: soc el desenvolupador, Chao Zhang. Aquest text segueix la pàgina oficial d'[ALink Space](https://alinkgram.com/ca/space/).
+
+Imagina que una associació de Rupit ha creat una app d'iOS per anotar sortides a buscar bolets. L'app mostra una zona recomanada segons la ubicació i consulta un servidor de proves de l'associació. Abans de donar-la als socis, qui la desenvolupa vol comprovar què passa en llocs i condicions de xarxa diferents, sense canviar la configuració del seu iPhone o iPad. Aquest és un exemple de prova amb ALink Space 1.1.7.
+
+## Preparar ALink Space
+
+ALink Space no és una màquina virtual: no emula maquinari i les apps s'executen de manera nativa al dispositiu. Cada ROM és un entorn separat, amb la seva pantalla d'inici, les seves apps i les seves dades. Cal un iPhone o iPad amb iOS 15 o posterior.
+
+Baixa el paquet de la web oficial i instal·la'l amb TrollStore, o signa el fitxer ipa amb el teu propi compte de desenvolupador i instal·la'l. La caducitat i els altres límits depenen del mètode de signatura. La llicència d'ALink Space està lligada al dispositiu.
+
+## Instal·lar l'app de bolets
+
+Crea una ROM i posa-li el nom «Bolets: prova». ALink Space no ofereix cap app, de manera que hi instal·les un paquet sense xifrar que tens dret a fer servir, en aquest cas l'app de l'associació. Ajusta l'idioma i la regió de la ROM al català, encara que el dispositiu principal estigui en una altra llengua.
+
+## Canviar el lloc i la connexió només dins de la ROM
+
+Tria al mapa un punt a prop del salt d'aigua de Rupit com a ubicació virtual. Obre l'app i mira si la pantalla inicial mostra la informació corresponent a aquell punt. Després tria un altre punt, lluny del poble, i comprova que l'app mostra un missatge comprensible quan no té dades per a aquella zona.
+
+A continuació, configura un servidor intermediari HTTP o SOCKS5 propi per a aquesta ROM. Obre una fitxa que carregui dades del servidor de proves i observa com respon l'app. Si el servidor intermediari no respon, anota si l'aplicació informa de l'error o es queda esperant. Després canvia el servidor intermediari per un que funcioni i repeteix la mateixa consulta.
+
+Aquests ajustos només afecten les apps de la ROM. Els ajustos del teu dispositiu no es modifiquen. Això et permet mantenir el teu ús habitual del telèfon mentre fas les proves.
+
+## Revisar les notificacions
+
+Cada ROM té el seu propi Centre de control i les seves notificacions. Si l'app envia un recordatori per a una sortida, revisa'l dins de la ROM de prova i compara el text amb el lloc seleccionat. També pots donar a la ROM un conjunt nou d'identificadors de dispositiu per veure com registra la teva app un dispositiu nou.
+
+## Límits que cal tenir presents
+
+No totes les apps funcionen correctament, i les apps xifrades baixades de l'App Store no es poden executar. A més, aquesta prova no substitueix una sortida real: el comportament de l'app depèn també del seu propi servidor. Abans de fer canvis importants, pots exportar la ROM sencera a un fitxer. Les ROM, les apps i les dades es queden al dispositiu, i ALink Space no recull estadístiques d'ús. Trobaràs els requisits i els passos d'instal·lació a la [pàgina oficial d'ALink Space en català](https://alinkgram.com/ca/space/).
