@@ -1,0 +1,40 @@
+---
+title: "Moustiers : fermer un espace de travail saisonnier dans ALink Space sans perdre les fiches de faïence"
+description: "Imagine un atelier de faïence à Moustiers qui accueille des adultes pendant la saison touristique. Pour organiser les séances de peinture, le responsable a créé sa propre app…"
+---
+
+# Moustiers : fermer un espace de travail saisonnier dans ALink Space sans perdre les fiches de faïence
+
+> Transparence : je suis le développeur, Chao Zhang.
+
+Imagine un atelier de faïence à Moustiers qui accueille des adultes pendant la saison touristique. Pour organiser les séances de peinture, le responsable a créé sa propre app iOS : elle contient les modèles de motifs, les horaires des cours et les notes de chaque groupe. À la fin de l'automne, il ne veut plus garder cet espace sur son iPad, mais il souhaite conserver les notes pour l'année suivante. Voici une façon de préparer cette fermeture avec ALink Space 1.1.7. La situation est fictive.
+
+## Créer un espace distinct pour chaque saison
+
+Dans [ALink Space](https://alinkgram.com/fr/space/#roms), chaque ROM possède son propre écran d'accueil, ses apps et ses données. ALink Space n'est pas une machine virtuelle : les apps s'exécutent directement sur l'iPhone ou l'iPad, sans matériel émulé.
+
+Le responsable peut installer sa même app dans la ROM « Atelier courant », réservée aux cours en cours, et garder une autre ROM pour ses essais de motifs. Cela évite de mélanger les notes des participants avec les brouillons de décor. Nommer chaque ROM selon la saison facilite le tri.
+
+## Revoir ce qui se trouve dans la ROM
+
+Avant la fermeture, ouvre la ROM et parcours les fiches. Vérifie que les dernières séances ont bien été enregistrées. Chaque ROM dispose aussi de sa propre app Fichiers : regarde-y les documents liés aux cours, par exemple des modèles exportés par l'app elle-même. Sur iPad, les apps s'ouvrent dans des fenêtres déplaçables et redimensionnables.
+
+Si une dernière modification est prévue, tu peux prendre un instantané de la ROM pour pouvoir revenir à cet état. Pour conserver une saison hors de l'app, utilise plutôt l'export.
+
+## Exporter, puis seulement supprimer
+
+ALink Space permet d'exporter toute une ROM dans un fichier, afin de la sauvegarder ou de la déplacer vers un autre appareil. Enregistre ce fichier dans un endroit que tu retrouves facilement et note la date de l'export. S'il contient des coordonnées de participants, limite l'accès à ce fichier.
+
+Supprimer une ROM ou supprimer ALink Space efface les données concernées sur l'appareil. Ne procède donc à la suppression qu'une fois l'export terminé et le fichier retrouvé.
+
+## Installer ALink Space
+
+ALink Space demande un iPhone ou un iPad sous iOS 15 ou une version ultérieure. Tu peux l'installer avec TrollStore, ou signer le fichier ipa avec ton propre compte de développeur pour l'installer en sideloading. L'auto-signature avec un identifiant Apple personnel est également possible. La durée de validité dépend de la méthode de signature choisie. Les étapes figurent sur la [page de téléchargement d’ALink Space](https://alinkgram.com/fr/space/#download).
+
+Tes propres apps s'ajoutent ensuite dans une ROM depuis l'app Fichiers, ou par une adresse URL.
+
+## Limites à connaître
+
+Certaines fonctions nécessitent une licence liée à l'appareil. ALink Space ne fournit aucune app : il faut utiliser des paquets non chiffrés que l'on a le droit d'utiliser. Les apps chiffrées téléchargées depuis l'App Store ne peuvent pas fonctionner, et toutes les apps ne s'exécutent pas forcément correctement. Les fonctions propres à l'iPad, comme les fenêtres, demandent iPadOS.
+
+ALink Space envoie des journaux de fonctionnement pour diagnostiquer les problèmes ; ne mets donc pas d'informations personnelles dans les noms de fichiers.
