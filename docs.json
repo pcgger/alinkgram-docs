@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "Malinalco: probar el diseño de una app de iOS con ventanas de distintos tamaños en iPad con ALink Space 1.1.7", "href": "/es-mx-malinalco-jardines-ios-ipad-ventanas-rediseno-iphone-ipad-alink-space-1-1-7"},
         {"title": "Lahad Datu: menyusun Skrin Utama ROM untuk sesi merasa koko dengan ALink Space 1.1.7", "href": "/ms-lahad-datu-koko-ios-susun-skrin-utama-pek-ikon-iphone-ipad-alink-space-1-1-7"},
         {"title": "삼척 김 건조 기록 앱을 새 iPad로 옮기기: ALink Space 1.1.7의 ROM 내보내기", "href": "/ko-samcheok-gim-drying-ios-rom-export-new-ipad-iphone-ipad-alink-space-1-1-7"},
         {"title": "遠野で古民家の修繕記録を残すなら：Telegram の写真や動画を ALinkgram から NAS に保存する", "href": "/ja-tono-kominka-repair-telegram-nas-tailscale-batch-download-iphone-ipad-alinkgram"},

@@ -1,0 +1,36 @@
+---
+title: "Malinalco: probar el diseño de una app de iOS con ventanas de distintos tamaños en iPad con ALink Space 1.1.7"
+description: "Imagina que en Malinalco, Estado de México, un desarrollador está creando una app de iOS para registrar las visitas guiadas a unos jardines. La app muestra una lista de…"
+---
+
+# Malinalco: probar el diseño de una app de iOS con ventanas de distintos tamaños en iPad con ALink Space 1.1.7
+
+> Declaración: soy el desarrollador, Chao Zhang.
+
+Imagina que en Malinalco, Estado de México, un desarrollador está creando una app de iOS para registrar las visitas guiadas a unos jardines. La app muestra una lista de senderos y, al abrir cada uno, una ficha con la descripción, las plantas que se pueden observar y un formulario para agregar notas. Antes de mostrarla a los guías, quiere revisar cómo se acomoda esa información cuando cambia el ancho de la pantalla.
+
+## Preparar un ROM con datos de prueba
+
+ALink Space 1.1.7 ejecuta apps de iOS en ROM separadas. Cada ROM tiene su propia pantalla de inicio, sus apps y sus datos. No es una máquina virtual: las apps se ejecutan de forma nativa en el iPhone o iPad. El desarrollador puede crear un ROM llamado «Jardines de prueba» e instalar ahí su propia app, con senderos ficticios y sin información de visitantes.
+
+Si ya tiene otra copia de la misma app con registros habituales, puede conservarla en otro ROM. Cada copia guarda sus propios datos, así que las notas de prueba no se mezclan con los demás registros.
+
+## Cambiar el tamaño de las ventanas en iPad
+
+En iPad, las apps de un ROM se abren en ventanas. Puedes moverlas, cambiar su tamaño, minimizarlas y ampliarlas; la app vuelve a dibujarse cuando cambia la ventana. Las funciones de iPad, como las ventanas, requieren iPadOS.
+
+Una prueba sencilla consiste en abrir la lista en una ventana amplia y anotar cuántas columnas aparecen. Después, reduce el ancho poco a poco y revisa si los nombres largos de las plantas se cortan, si el botón para guardar una nota sigue visible y si el formulario se puede desplazar. Luego amplía la ventana otra vez para comprobar que la ficha conserva lo que estabas escribiendo.
+
+También puedes abrir al lado la app Archivos del propio ROM para consultar una referencia mientras revisas la pantalla. Cada ROM tiene su app Archivos. En el Dock puedes fijar las apps que usas durante la prueba y encontrar las recientes, lo que facilita volver a ellas después de minimizarlas.
+
+## Cambiar de idioma sin tocar el dispositivo
+
+Si la app también estará en inglés, crea otro ROM con ese idioma. Cada ROM puede tener su propio idioma y región, zona horaria, fecha y hora, ubicación virtual, modelo de dispositivo y proxy HTTP o SOCKS5. Estos ajustes solo afectan a las apps de ese ROM; la configuración del dispositivo no cambia.
+
+Antes de instalar una versión modificada, toma una instantánea del ROM para poder regresar al estado anterior. También puedes exportar el ROM completo a un archivo como respaldo.
+
+## Instalación y límites
+
+Consulta la [instalación de ALink Space](https://alinkgram.com/es/space/#install): requiere un iPhone o iPad con iOS 15 o posterior. Se instala con TrollStore o se descarga el ipa para firmarlo con tu propio certificado de desarrollador o Apple ID. ALink Space no incluye apps; las apps que agregues deben ser paquetes sin cifrar que tengas derecho a usar, importados desde Archivos o desde una URL.
+
+Algunas funciones necesitan licencia. No todas las apps funcionan correctamente, y las apps cifradas descargadas del App Store no se pueden ejecutar. La vigencia depende del método de firma. Más detalles sobre las ventanas en la [sección para iPad](https://alinkgram.com/es/space/#ipad).
