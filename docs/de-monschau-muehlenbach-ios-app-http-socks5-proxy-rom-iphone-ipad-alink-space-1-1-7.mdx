@@ -1,0 +1,39 @@
+---
+title: "Monschau: Netzwerkanfragen einer eigenen iOS-App für Mühlenbäche mit einem Proxy pro ROM prüfen (ALink Space 1.1.7, iPhone und iPad)"
+description: "Stell dir eine Gruppe in Monschau vor, die sich um alte Mühlen und die dazugehörigen Bäche kümmert. Ein Mitglied hat dafür eine iOS-App geschrieben. Mit ihr tragen die Helfer…"
+---
+
+# Monschau: Netzwerkanfragen einer eigenen iOS-App für Mühlenbäche mit einem Proxy pro ROM prüfen (ALink Space 1.1.7, iPhone und iPad)
+
+> Hinweis: Ich bin der Entwickler, Chao Zhang.
+
+Stell dir eine Gruppe in Monschau vor, die sich um alte Mühlen und die dazugehörigen Bäche kümmert. Ein Mitglied hat dafür eine iOS-App geschrieben. Mit ihr tragen die Helfer ein, ob ein Rechen im Bach frei ist, wie hoch das Wasser steht und ob Holz oder Laub entfernt werden muss. Die App schickt diese Einträge an einen eigenen Testserver der Gruppe.
+
+Der Entwickler möchte sehen, welche Anfragen die App beim Speichern tatsächlich sendet. Gleichzeitig soll die App weiterhin ohne Umweg auf demselben Gerät laufen. Dafür eignen sich getrennte ROMs in [ALink Space](https://alinkgram.com/de/space/). Aktuell ist dort Version 1.1.7 angegeben.
+
+## Zwei ROMs für denselben Testablauf
+
+Jedes ROM hat einen eigenen Home-Bildschirm, eigene Apps und eigene Daten. Für ein einzelnes ROM kannst du einen HTTP- oder SOCKS5-Proxy einrichten. Die Geräteeinstellungen eines ROM gelten nur für die Apps darin; die Einstellungen deines iPhones oder iPads bleiben unverändert.
+
+- Lege ein ROM mit dem Namen „Bachkontrolle – direkt“ an und ein zweites mit dem Namen „Bachkontrolle – Proxy“.
+- Trage im zweiten ROM den HTTP-Proxy ein, den der Entwickler in seinem eigenen Netzwerk betreibt.
+- Installiere in beiden ROMs dasselbe unverschlüsselte Paket deiner App. Das geht über die Dateien-App oder über die URL des Pakets.
+- Gib in beiden Kopien einen erfundenen Testeintrag ein, zum Beispiel „Rechen an der oberen Brücke: Laub entfernen“.
+
+ALink Space ist keine virtuelle Maschine und emuliert keine Hardware. Die Apps laufen direkt auf deinem iPhone oder iPad.
+
+## Was du vergleichen kannst
+
+Speichere den Eintrag zuerst im ROM ohne Proxy und prüfe, ob er in der App erscheint. Wiederhole denselben Schritt danach im ROM mit Proxy und sieh dir das Protokoll deines Proxys an. Achte darauf, ob die App die Anfrage beim ersten Tippen sendet oder erst, wenn du die Übersicht öffnest.
+
+Anschließend kannst du testen, wie sich deine App bei einem nicht erreichbaren Proxy verhält. Trage dafür im Test-ROM eine Adresse ein, unter der kein Proxy läuft, und speichere einen weiteren Eintrag. Zeigt deine App eine verständliche Fehlermeldung? Bleibt der Eintrag erhalten? Diese Punkte hängen von deiner eigenen App ab; ALink Space stellt dafür lediglich die separaten Proxy-Einstellungen des jeweiligen ROM bereit.
+
+Mach vor solchen Versuchen einen Schnappschuss des Test-ROM. Danach kannst du zu diesem Stand zurückkehren. Die Daten im anderen ROM bleiben davon getrennt. Wenn du aufhören willst, löschst du das Test-ROM. Dabei werden dessen Daten auf dem Gerät entfernt, also exportiere vorher alles, was du behalten möchtest.
+
+## Installation und Grenzen
+
+Du brauchst ein iPhone oder iPad mit iOS 15 oder neuer. ALink Space installierst du mit TrollStore, oder du signierst die ipa mit deinem eigenen Entwicklerkonto und installierst sie per Sideloading. Auch eine persönliche Apple ID ist möglich. Wie lange die Signatur gültig bleibt, richtet sich nach der gewählten Signiermethode. Einige Funktionen benötigen eine Lizenz, die an das Gerät gebunden ist.
+
+ALink Space bringt keine Apps mit. Du installierst nur unverschlüsselte Pakete, die du nutzen darfst. Verschlüsselte Apps aus dem App Store lassen sich nicht ausführen, und nicht jede App funktioniert einwandfrei. Verwende für den Test einen Proxy, den du selbst kontrollierst, und keine echten Kontaktdaten der Helfer.
+
+Die übrigen Einstellungen pro ROM, etwa Sprache, Zeitzone und virtueller Standort, findest du auf der [Seite zu ALink Space](https://alinkgram.com/de/space/#features).
