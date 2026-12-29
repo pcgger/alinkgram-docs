@@ -1,0 +1,30 @@
+---
+title: "In Dokkum een eigen iOS-app voor leentermijnen testen rond een schrikkeljaar met ALink Space 1.1.7"
+description: "Stel dat de vrijwilligers van een gereedschapsbibliotheek in Dokkum een eigen iOS-app hebben gemaakt. Daarin noteren ze wanneer iemand een boormachine leent en wanneer die…"
+---
+
+# In Dokkum een eigen iOS-app voor leentermijnen testen rond een schrikkeljaar met ALink Space 1.1.7
+
+> Vermelding: ik ben de ontwikkelaar, Chao Zhang.
+
+Stel dat de vrijwilligers van een gereedschapsbibliotheek in Dokkum een eigen iOS-app hebben gemaakt. Daarin noteren ze wanneer iemand een boormachine leent en wanneer die terug moet. Een uitleentermijn van twee weken lijkt eenvoudig, maar rond het einde van februari, in een schrikkeljaar of op de laatste dag van een maand kan een verkeerde berekening ontstaan. Je hoeft niet op die datums te wachten om je app te controleren. Met [ALink Space 1.1.7](https://alinkgram.com/nl/space/) kun je op een iPhone of iPad een aparte testomgeving maken.
+
+## Een ROM met voorbeeldgegevens
+
+ALink Space draait iOS-apps in ROM's. Elke ROM heeft een eigen beginscherm, eigen apps en eigen gegevens. Het is geen virtuele machine: de apps draaien rechtstreeks op je apparaat. Maak een ROM met de naam "Leentermijnen" en installeer daarin het niet-versleutelde .ipa-bestand van je eigen app via de Bestanden-app. Voer een paar verzonnen leningen in, zonder namen van echte leden.
+
+Je kunt voor alleen die ROM een tijdzone, datum en tijd instellen. De instellingen van je iPhone of iPad zelf veranderen daardoor niet. Begin bijvoorbeeld op 25 februari 2028, een schrikkeljaar, en registreer een lening. Kijk welke terugbrengdatum de app berekent en of 29 februari wordt meegeteld zoals je had bedoeld.
+
+## Momenten waarop de tekst moet veranderen
+
+Herhaal de controle met een datum vlak voor en vlak na de terugbrengdatum. Let op korte teksten zoals "vandaag terug", "morgen terug" en "te laat". Juist die teksten gaan soms mis als de app alleen uren telt of geen rekening houdt met middernacht. Stel daarom ook een tijdstip in van 23:55 en daarna van 00:05 op de volgende dag.
+
+Maak daarna een tweede ROM met een andere tijdzone. Gebruik dezelfde beginsituatie en vergelijk wat beide kopieën van je app tonen. Elke kopie bewaart zijn eigen gegevens, dus een lening in de tweede ROM verandert niets aan de eerste.
+
+Moet je tijdens het testen veel leningen wijzigen, maak dan vooraf een snapshot van de ROM. Daarna kun je terugkeren naar die toestand en dezelfde reeks opnieuw doorlopen. Als je serverkant zelf datums berekent, controleer dan apart welke tijd de server gebruikt: de instelling van de ROM geldt voor de apps in die ROM.
+
+## Installeren en beperkingen
+
+Je hebt een iPhone of iPad met iOS 15 of nieuwer nodig. Installeer ALink Space met TrollStore, of onderteken de ipa met je eigen ontwikkelaarscertificaat; ook zelf ondertekenen met een persoonlijke Apple ID is mogelijk. Hoe lang de ondertekening geldig blijft, hangt af van de gekozen methode. ALink Space levert zelf geen apps en versleutelde apps uit de App Store kunnen niet draaien. Niet elke app werkt goed en voor sommige functies is een licentie nodig.
+
+Exporteer een ROM naar een bestand als je de testgegevens wilt bewaren voordat je een nieuwe versie van je app probeert. Meer informatie over de instellingen per ROM staat op de [Nederlandse pagina van ALink Space](https://alinkgram.com/nl/space/).
