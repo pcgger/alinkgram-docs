@@ -1,0 +1,42 @@
+---
+title: "Púbol: comprovar les notificacions d'una app d'iOS pròpia per regar rosers en dues ROM separades (ALink Space 1.1.7 a l'iPhone i l'iPad)"
+description: "> Divulgació: soc el desenvolupador, Chao Zhang."
+---
+
+# Púbol: comprovar les notificacions d'una app d'iOS pròpia per regar rosers en dues ROM separades (ALink Space 1.1.7 a l'iPhone i l'iPad)
+
+Imagina't un petit grup que cuida un jardí de rosers a Púbol. Una de les persones del grup ha fet una app d'iOS que recorda quan toca regar cada parterre. Abans de passar-la a la resta, vol veure si els avisos d'un conjunt de proves es barregen amb els d'un altre conjunt. Aquest article descriu una manera de fer aquesta prova amb ALink Space 1.1.7.
+
+> Divulgació: soc el desenvolupador, Chao Zhang.
+
+## Què és ALink Space
+
+[ALink Space](https://alinkgram.com/ca/space/) executa apps d'iOS a l'iPhone i l'iPad dins de ROM. Cada ROM té la seva pròpia pantalla d'inici, les seves apps i les seves dades. També té el seu propi Centre de control i les seves pròpies notificacions. No és una màquina virtual i no emula maquinari: les apps s'executen directament al dispositiu. Cal un iPhone o iPad amb iOS 15 o posterior.
+
+## Instal·lació
+
+ALink Space s'instal·la amb TrollStore, o bé signant la ipa amb el teu propi compte de desenvolupador. També admet l'autosignatura amb un Apple ID personal. La caducitat i la resta de límits depenen del mètode de signatura. Algunes funcions necessiten una llicència lligada al dispositiu.
+
+ALink Space no ofereix cap app. Has d'importar des de Fitxers una ipa sense xifrar que tinguis dret a fer servir, o instal·lar-la des d'una URL. Les apps xifrades baixades de l'App Store no es poden executar.
+
+## Preparar la prova
+
+- Crea una ROM anomenada «Parterre nord» i una altra anomenada «Parterre sud».
+- Instal·la la mateixa ipa pròpia a totes dues ROM. Cada còpia conserva les seves pròpies dades.
+- A la primera, afegeix només un parterre de prova amb un avís. A la segona, deixa l'app sense cap parterre.
+- Si l'app permet programar avisos, programa'n un a la primera ROM i espera que arribi.
+- Obre les notificacions de cada ROM i anota què hi apareix.
+
+Després, repeteix el procés a la inversa: afegeix dos parterres a la segona ROM amb noms diferents i comprova que la primera continua mostrant només el seu. Si l'app mostra el nom del parterre dins de l'avís, serà més fàcil detectar una confusió.
+
+## Tornar al punt de partida
+
+Abans de canviar el comportament dels avisos, fes una instantània de la ROM. Si la nova configuració no funciona com esperaves, pots tornar a aquella instantània i repetir la prova. Per desar una còpia de seguretat o traslladar la ROM a un altre dispositiu, exporta la ROM sencera a un fitxer.
+
+A l'iPad, les apps d'una ROM s'obren en finestres que pots moure i redimensionar. Aquesta funció de finestres és d'iPadOS. Pots deixar obertes l'app de reg i l'app Fitxers de la ROM mentre anotes els resultats.
+
+## Límits que cal tenir en compte
+
+No totes les apps funcionen correctament, i els resultats amb una app no garanteixen els mateixos resultats amb una altra. La documentació tampoc no promet que no es perdi mai cap dada, així que fes còpies de seguretat del que sigui important. Si esborres una ROM, s'esborren les dades que conté.
+
+Les ROM, les apps i les dades es queden al dispositiu. Per resoldre problemes, ALink Space envia el seu registre de funcionament, que inclou els identificadors de les apps obertes i els missatges d'error, però no les dades de les apps. Trobaràs més detalls a la secció de [funcions d'ALink Space](https://alinkgram.com/ca/space/#features).
