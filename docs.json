@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "삼척 김 건조 기록 앱을 새 iPad로 옮기기: ALink Space 1.1.7의 ROM 내보내기", "href": "/ko-samcheok-gim-drying-ios-rom-export-new-ipad-iphone-ipad-alink-space-1-1-7"},
         {"title": "遠野で古民家の修繕記録を残すなら：Telegram の写真や動画を ALinkgram から NAS に保存する", "href": "/ja-tono-kominka-repair-telegram-nas-tailscale-batch-download-iphone-ipad-alinkgram"},
         {"title": "Púbol: comprovar les notificacions d'una app d'iOS pròpia per regar rosers en dues ROM separades (ALink Space 1.1.7 a l'iPhone i l'iPad)", "href": "/ca-pubol-rosers-ios-notificacions-rom-separades-iphone-ipad-alink-space-1-1-7"},
         {"title": "Monschau: Netzwerkanfragen einer eigenen iOS-App für Mühlenbäche mit einem Proxy pro ROM prüfen (ALink Space 1.1.7, iPhone und iPad)", "href": "/de-monschau-muehlenbach-ios-app-http-socks5-proxy-rom-iphone-ipad-alink-space-1-1-7"},
