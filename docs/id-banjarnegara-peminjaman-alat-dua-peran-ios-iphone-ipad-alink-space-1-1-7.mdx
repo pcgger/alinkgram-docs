@@ -1,0 +1,34 @@
+---
+title: "Banjarnegara: memeriksa aplikasi peminjaman alat dari sisi peminjam dan petugas dengan ALink Space"
+description: "Bayangkan seorang pengembang di Banjarnegara membuat aplikasi iOS untuk perpustakaan alat milik komunitas petani. Anggota komunitas mencatat ketika meminjam cangkul atau…"
+---
+
+# Banjarnegara: memeriksa aplikasi peminjaman alat dari sisi peminjam dan petugas dengan ALink Space
+
+> Pengungkapan: Saya adalah pengembangnya, Chao Zhang.
+
+Bayangkan seorang pengembang di Banjarnegara membuat aplikasi iOS untuk perpustakaan alat milik komunitas petani. Anggota komunitas mencatat ketika meminjam cangkul atau timbangan, sedangkan petugas mencatat pengembaliannya. Pengembang ingin mencoba tampilan kedua peran tersebut pada satu iPhone atau iPad tanpa bercampurnya data contoh. Salah satu cara yang bisa ia gunakan adalah ALink Space, saat ini versi 1.1.7.
+
+## Dua ROM untuk dua peran
+
+ALink Space menjalankan aplikasi iOS di dalam ROM. Setiap ROM memiliki Layar Utama, aplikasi, dan data sendiri. Aplikasi yang sama dapat dipasang di beberapa ROM, dan setiap salinan menyimpan datanya masing-masing. ALink Space bukan mesin virtual: tidak ada perangkat keras yang diemulasikan, dan aplikasi berjalan secara native di perangkat.
+
+Pengembang membuat ROM bernama Peminjam dan ROM bernama Petugas. Ia memilih file IPA buatannya sendiri dari aplikasi File dan memasangnya ke kedua ROM. Penjelasan tentang pemisahan data tersedia di halaman [ROM ALink Space](https://alinkgram.com/id/space/#roms).
+
+## Menjalankan skenario peminjaman
+
+Di ROM Peminjam, ia mengisi formulir dengan nama fiktif dan memilih sebuah cangkul. Aplikasi pada contoh ini menyimpan catatan secara lokal, sehingga pemeriksaan berfokus pada tampilan dan penyimpanan masing-masing peran. Ia menambahkan catatan bahwa gagang cangkul sedikit longgar, lalu menutup dan membuka kembali aplikasi untuk melihat apakah catatan itu masih ada.
+
+Kemudian ia berpindah ke ROM Petugas. Di sana, ia masuk ke tampilan petugas dan membuat daftar pengembalian contoh. Ia memeriksa apakah ROM Petugas dimulai tanpa catatan dari ROM Peminjam. Jika pengembang ingin menguji pertukaran data antarperan melalui server, ia perlu menyiapkan server ujinya sendiri; ROM yang terpisah tidak otomatis menghubungkan kedua salinan aplikasi.
+
+Di iPad, aplikasi dapat ditampilkan dalam jendela. Pada setiap ROM, pengembang dapat memindahkan atau mengubah ukuran jendela untuk melihat apakah formulir tetap mudah dibaca. Fitur jendela seperti ini tersedia di iPadOS.
+
+## Kembali ke kondisi awal
+
+Sebelum mencoba penghapusan catatan, pengembang membuat snapshot ROM Peminjam. Setelah menghapus beberapa catatan contoh, ia kembali ke snapshot tersebut dan mengulang langkah lain, misalnya membatalkan formulir di tengah pengisian. Jika ingin menyimpan seluruh keadaan untuk dipindahkan ke perangkat lain, ia dapat mengekspor ROM menjadi satu file.
+
+## Cara memasang dan batasannya
+
+ALink Space memerlukan iPhone atau iPad dengan iOS 15 atau lebih baru. Pasang melalui TrollStore, atau tandatangani IPA menggunakan akun pengembang sendiri lalu pasang aplikasi tersebut. Apple ID pribadi juga didukung. Masa berlaku tanda tangan dan batas lainnya mengikuti metode yang dipilih. Lihat [cara memasang ALink Space](https://alinkgram.com/id/space/#install) untuk detailnya.
+
+ALink Space tidak menyediakan aplikasi bawaan. Gunakan paket IPA yang berhak Anda gunakan. Aplikasi terenkripsi yang diunduh dari toko aplikasi Apple tidak dapat dijalankan, dan tidak semua aplikasi bekerja dengan baik. Beberapa fitur memerlukan lisensi yang terikat pada perangkat. Menghapus ROM akan menghapus seluruh datanya di perangkat, jadi ekspor data penting sebelum membersihkan ROM uji. ALink Space juga mengirim log berjalan sendiri ke server untuk membantu menemukan masalah; aplikasi yang dipasang di dalam ROM memiliki kebijakan privasinya masing-masing.
