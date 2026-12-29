@@ -1,0 +1,38 @@
+---
+title: "Privacy review before a usability session: tracing diagnostic data in ALink Space"
+description: "Suppose an adult developer has written an iOS app that lets members of a community archive label scanned local maps. Before asking two colleagues to try a prototype, the…"
+---
+
+# Privacy review before a usability session: tracing diagnostic data in ALink Space
+
+Suppose an adult developer has written an iOS app that lets members of a community archive label scanned local maps. Before asking two colleagues to try a prototype, the developer wants to know what information stays on the iPad and what may leave it. This hypothetical session uses ALink Space 1.1.8. The developer wants a separate demonstration environment without everyday data.
+
+## Separate the demonstration from personal work
+
+ALink Space runs iOS apps in ROMs. Each ROM has its own Home Screen, apps and data. ALink Space is not a virtual machine and does not emulate hardware: the apps run natively on the iPhone or iPad. The developer can create a ROM for the session and install an unencrypted build of the archive app there. Another ROM used for development keeps its own data.
+
+Use invented map names and fictional contributor names during the session. A few sample files are enough to demonstrate importing and searching. Write down the tasks so each colleague follows the same sequence.
+
+## Distinguish local data from diagnostic logs
+
+According to the [ALink Space product and support page](https://alinkgram.com/space/#support), ROMs, apps and data stay on the device, and ALink Space does not collect usage statistics. The same page explains that the app connects to check its licence. It also automatically sends its own running log to help diagnose problems; the privacy notice says these logs are deleted after 16 days.
+
+These logs can include installation and signing activity, bundle IDs of opened apps, chosen file names, error messages and app debug output. A separate ROM therefore does not keep every file name local. Name a test file sample-map-01 rather than using a participant's name, and check whether your own prototype writes personal details into debug output.
+
+Each installed app has its own privacy policy. If the prototype uploads maps to a server, ALink Space does not change that behaviour, so review its network settings too.
+
+## Take a snapshot before participants start
+
+Take a snapshot once the demonstration ROM is ready. If a participant deletes a sample record, return to that state. Export anything important separately as well, because data loss cannot be ruled out.
+
+On iPad, apps open in windows that can be moved and resized. Show the participant only the prototype.
+
+## Install and clean up
+
+ALink Space 1.1.8 requires iOS 15 or later on iPhone or iPad; the windowed desktop features are for iPadOS. You can install ALink Space with TrollStore, or sign the ipa with your own developer account and sideload it. A personal Apple ID is also supported. Validity depends on the signing method. See the [installation section](https://alinkgram.com/space/#install) for the options.
+
+ALink Space does not provide apps. Import unencrypted packages you have the right to use from Files or from a URL. Not every app works properly, and encrypted apps downloaded from the App Store cannot run. Some features require a licence tied to the device.
+
+After the session, save any observations without participant identifiers. Deleting a ROM removes its data on the device, so first export the ROM if you need to preserve it for further debugging.
+
+> Disclosure: I'm the developer, Chao Zhang. The archive app and usability session described here are hypothetical.

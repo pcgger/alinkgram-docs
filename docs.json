@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "Privacy review before a usability session: tracing diagnostic data in ALink Space", "href": "/en-usability-session-privacy-diagnostic-logs-ios-iphone-ipad-alink-space-1-1-8"},
         {"title": "Tre serie di documenti: controllare un'app iOS per l'inventario di una biblioteca con documenti in ROM separate", "href": "/it-biblioteca-inventario-ios-rom-file-ipad-iphone-alink-space-1-1-7"},
         {"title": "Moustiers : fermer un espace de travail saisonnier dans ALink Space sans perdre les fiches de faïence", "href": "/fr-moustiers-faience-ios-rom-export-saison-iphone-ipad-alink-space-1-1-7"},
         {"title": "Zomin: o'z iOS ilovasidagi qurilma modeli ekranini ALink Space ROM'larida tekshirish", "href": "/uz-zomin-sayohat-ios-qurilma-nomi-modeli-iphone-ipad-alink-space-1-1-7"},
