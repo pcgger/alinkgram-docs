@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "用 ALink Space 测试放风筝应用的场地范围提示", "href": "/zh-hans-nanjing-ios-kite-flying-geofence-alink-space-1-1-8"},
         {"title": "Due ROM, due documenti con lo stesso nome: provare un'app per il restauro degli affreschi in ALink Space", "href": "/it-lucca-ios-documenti-stesso-nome-file-rom-alink-space-1-1-8"},
         {"title": "Quitter, fermer une app ou tout fermer : tester une app Android personnelle avec ALink Apps+", "href": "/fr-nantes-android-fermer-applications-recentes-alink-apps-plus-1-4-7"},
         {"title": "Как разобрать накопившиеся предложения для библиотеки: ИИ-боты для фильтров в ALinkgram", "href": "/ru-yaroslavl-biblioteka-telegram-ai-boty-filtry-iphone-ipad-alinkgram"},
