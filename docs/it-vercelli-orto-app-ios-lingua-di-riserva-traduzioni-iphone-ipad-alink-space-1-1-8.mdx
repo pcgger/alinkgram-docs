@@ -1,0 +1,30 @@
+---
+title: "Vercelli: verificare il linguaggio di riserva della propria app iOS con ROM in lingue diverse"
+description: "Supponiamo che un gruppo di adulti a Vercelli sviluppi una piccola app iOS per annotare le irrigazioni di un orto condiviso. L'app è tradotta in italiano e in inglese, mentre…"
+---
+
+# Vercelli: verificare il linguaggio di riserva della propria app iOS con ROM in lingue diverse
+
+Supponiamo che un gruppo di adulti a Vercelli sviluppi una piccola app iOS per annotare le irrigazioni di un orto condiviso. L'app è tradotta in italiano e in inglese, mentre per le altre lingue dovrebbe mostrare l'inglese. Un problema frequente da controllare in questo tipo di progetto è una schermata mista: il titolo è in inglese, ma un messaggio di errore o il nome di un pulsante rimangono in un'altra lingua. ALink Space permette di preparare più ambienti separati per verificare questi casi.
+
+## Creare una ROM per ogni configurazione
+
+Con [ALink Space](https://alinkgram.com/it/space/) ogni ROM ha la propria schermata Home, le proprie app e i propri dati. Non è una macchina virtuale e non emula l'hardware: le app vengono eseguite in modo nativo su iPhone o iPad. Puoi installare la stessa app in più ROM, mantenendo separati i dati di ciascuna copia.
+
+Nelle [impostazioni della ROM](https://alinkgram.com/it/space/#environment) ogni ROM usa una propria lingua e zona, anche diverse da quelle del dispositivo. Le impostazioni valgono solo per le app di quella ROM e non modificano quelle del dispositivo stesso. Per il test dell'orto, si potrebbero creare tre ROM: una in italiano, una in inglese e una in una lingua che l'app non supporta. Dai a ciascuna un nome che indichi la configurazione, così non le confondi passando dall'una all'altra.
+
+## Un percorso uguale in ogni ROM
+
+Prepara pochi dati di esempio e ripeti la stessa sequenza: apri l'app, aggiungi una parcella, lascia vuoto un campo obbligatorio per provocare un errore e apri la schermata delle informazioni. Annota le stringhe che non corrispondono a quanto previsto. Controlla anche date e quantità, perché la zona impostata può influire sul modo in cui la tua app le formatta.
+
+Prima di una prova che modifica molti dati, crea un'istantanea della ROM: potrai tornare a quello stato e ripetere il percorso. Ricorda però che tornare a un'istantanea riporta la ROM allo stato precedente, quindi esporta prima i dati che vuoi conservare.
+
+## Installazione
+
+Questa guida si riferisce alla versione 1.1.8, che richiede iOS 15 o successivo. Installa ALink Space con TrollStore su un dispositivo compatibile, oppure firma l'IPA con il tuo account sviluppatore e caricalo tramite sideload; è possibile firmare anche con un Apple ID personale. ALink Space non fornisce app: importi da File o installi da URL pacchetti non cifrati che hai il diritto di usare.
+
+## Limiti da considerare
+
+Non tutte le app funzionano correttamente, e le app cifrate scaricate dall'App Store non possono essere eseguite. La durata della firma dipende dal metodo scelto, ed è necessaria una licenza legata al dispositivo. Una ROM mostra inoltre il comportamento della tua app su quel dispositivo: per controllare schermi di dimensioni diverse o altre versioni di iOS servono prove aggiuntive. Se cambi il codice delle traduzioni, ripeti il test con la nuova build e annota il numero della build insieme ai risultati.
+
+> Dichiarazione: sono lo sviluppatore, Chao Zhang.
