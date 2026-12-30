@@ -1,0 +1,36 @@
+---
+title: "Surveiller les changements de covoiturage vers un four à pain commun avec des alertes de mots-clés"
+description: "Dans un village de Bourgogne, plusieurs adultes se relaient pour faire cuire leur pain dans un four communal. Ils organisent aussi des covoiturages dans un groupe Telegram. La…"
+---
+
+# Surveiller les changements de covoiturage vers un four à pain commun avec des alertes de mots-clés
+
+> Transparence : je suis le développeur, Chao Zhang.
+
+Dans un village de Bourgogne, plusieurs adultes se relaient pour faire cuire leur pain dans un four communal. Ils organisent aussi des covoiturages dans un groupe Telegram. La discussion mélange les recettes, les horaires de cuisson et les questions pratiques. Quand quelqu’un écrit « trajet annulé » ou « départ retardé », le message peut passer inaperçu au milieu des échanges. Voici une manière d’utiliser les alertes de mots-clés d’ALinkgram, sur iPhone et iPad.
+
+## Choisir des expressions précises
+
+Les alertes de mots-clés font partie d’ALinkgram Pro. Elles couvrent les groupes et les discussions privées, et les chaînes peuvent être ajoutées en option. Elles acceptent les expressions régulières.
+
+Pour commencer, le groupe peut convenir de quelques formulations communes : « trajet annulé », « départ retardé » et « passager recherché ». Une expression comme `trajet annulé|départ retardé|passager recherché` permet de regrouper ces cas. Il vaut mieux éviter un mot trop courant comme « pain », qui apparaîtrait dans une grande partie des conversations.
+
+Demandez aux participants d’écrire ces expressions au début de leur message lorsqu’un changement concerne le transport. Pendant la première semaine, relisez les alertes et ajustez la liste si des messages utiles manquent ou si trop de messages sans rapport déclenchent une alerte.
+
+## Transmettre les alertes à son propre service
+
+ALinkgram peut transférer les alertes vers un webhook. Si vous gérez déjà un petit service pour afficher les changements du four communal, vous pouvez lui envoyer les messages correspondants. Faites d’abord un essai avec une phrase fictive pour vérifier que votre service la reçoit et l’affiche comme prévu.
+
+Un webhook transmet des informations à un autre système. Prévenez donc les membres du groupe, limitez les expressions surveillées aux transports et évitez d’y faire circuler des adresses personnelles ou des numéros de téléphone. Si le service de réception est arrêté, vérifiez aussi la discussion d’origine avant de partir : ces alertes ne remplacent pas la confirmation directe entre conducteur et passager.
+
+## Garder le reste de la discussion lisible
+
+Les filtres personnalisés permettent de masquer, de replier ou d’atténuer des messages selon des mots-clés ou des expressions régulières. Par exemple, vous pouvez atténuer les messages répétitifs qui contiennent une formule publicitaire, tout en conservant les échanges sur les horaires. La détection automatique des publicités est également une fonction d’ALinkgram Pro.
+
+Si un conducteur vous demande personnellement de l’attendre, la liste « Needs Reply » (À répondre) rassemble les discussions privées sans réponse ainsi que les mentions et réponses dans les groupes. Vous pouvez aussi programmer un rappel qui vous ramène au message concerné.
+
+Vous trouverez les détails dans la [présentation des fonctions d’ALinkgram](https://alinkgram.com/fr/#features) et sur la [page d’accueil en français](https://alinkgram.com/fr/#more).
+
+[Télécharger ALinkgram sur l’App Store](https://apps.apple.com/us/app/alinkgram/id6834787235) · [Rejoindre la discussion ALinkgram](https://t.me/ALinkgram_chat)
+
+ALinkgram est un client Telegram tiers non officiel pour iPhone et iPad, sans affiliation avec Telegram.
