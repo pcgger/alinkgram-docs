@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "یزد: بررسی حفظ فرم نیمه‌تمام یک اپ iOS هنگام کوچک کردن پنجره‌ها در iPad", "href": "/fa-yazd-ios-app-ipad-minimize-windows-unsaved-form-alink-space-1-1-8"},
         {"title": "Vercelli: verificare il linguaggio di riserva della propria app iOS con ROM in lingue diverse", "href": "/it-vercelli-orto-app-ios-lingua-di-riserva-traduzioni-iphone-ipad-alink-space-1-1-8"},
         {"title": "Privacy review before a usability session: tracing diagnostic data in ALink Space", "href": "/en-usability-session-privacy-diagnostic-logs-ios-iphone-ipad-alink-space-1-1-8"},
         {"title": "Tre serie di documenti: controllare un'app iOS per l'inventario di una biblioteca con documenti in ROM separate", "href": "/it-biblioteca-inventario-ios-rom-file-ipad-iphone-alink-space-1-1-7"},
