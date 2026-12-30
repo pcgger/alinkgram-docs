@@ -10,6 +10,8 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "기존 데이터를 남겨 두고 새 설치 주소로 첫 실행 화면 확인하기: ALink Space의 URL 설치", "href": "/ko-ulsan-yacht-ios-url-install-first-launch-alink-space-1-1-9"},
+        {"title": "把布袋戲後台的多個測試 App 依工作順序排好：ALink Space 主畫面資料夾與還原操作", "href": "/zh-hant-yunlin-budaixi-zhuhuamian-ziliaojia-huanyuan-alink-space-1-1-9"},
         {"title": "博物館の夜間ボランティアで、着信がどのアカウント宛か見分ける：ALinkgramの複数アカウント通話", "href": "/ja-okayama-museum-night-volunteers-telegram-multi-account-calls-iphone-ipad-alinkgram"},
         {"title": "Przenoszenie demonstracyjnej wersji własnej aplikacji iOS na iPada: eksport ROM-u w ALink Space", "href": "/pl-lublin-ios-mapy-przenoszenie-rom-na-ipad-alink-space-1-1-9"},
         {"title": "اختبار تطبيق لتسجيل عادات الرسم بعد تغيّر معرّفات الجهاز: تجربة في ALink Space", "href": "/ar-amman-ios-drawing-log-reset-device-identifiers-alink-space-1-1-8"},
