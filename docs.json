@@ -10,6 +10,8 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "博物館の夜間ボランティアで、着信がどのアカウント宛か見分ける：ALinkgramの複数アカウント通話", "href": "/ja-okayama-museum-night-volunteers-telegram-multi-account-calls-iphone-ipad-alinkgram"},
+        {"title": "Przenoszenie demonstracyjnej wersji własnej aplikacji iOS na iPada: eksport ROM-u w ALink Space", "href": "/pl-lublin-ios-mapy-przenoszenie-rom-na-ipad-alink-space-1-1-9"},
         {"title": "اختبار تطبيق لتسجيل عادات الرسم بعد تغيّر معرّفات الجهاز: تجربة في ALink Space", "href": "/ar-amman-ios-drawing-log-reset-device-identifiers-alink-space-1-1-8"},
         {"title": "用 ALink Space 测试放风筝应用的场地范围提示", "href": "/zh-hans-nanjing-ios-kite-flying-geofence-alink-space-1-1-8"},
         {"title": "Due ROM, due documenti con lo stesso nome: provare un'app per il restauro degli affreschi in ALink Space", "href": "/it-lucca-ios-documenti-stesso-nome-file-rom-alink-space-1-1-8"},
