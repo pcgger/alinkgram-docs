@@ -10,6 +10,7 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "松江：テスターから届いた不具合報告の条件を、ひとつの ROM で再現する", "href": "/ja-matsue-tea-ios-reproduce-tester-bug-report-rom-alink-space-1-1-8"},
         {"title": "یزد: بررسی حفظ فرم نیمه‌تمام یک اپ iOS هنگام کوچک کردن پنجره‌ها در iPad", "href": "/fa-yazd-ios-app-ipad-minimize-windows-unsaved-form-alink-space-1-1-8"},
         {"title": "Vercelli: verificare il linguaggio di riserva della propria app iOS con ROM in lingue diverse", "href": "/it-vercelli-orto-app-ios-lingua-di-riserva-traduzioni-iphone-ipad-alink-space-1-1-8"},
         {"title": "Privacy review before a usability session: tracing diagnostic data in ALink Space", "href": "/en-usability-session-privacy-diagnostic-logs-ios-iphone-ipad-alink-space-1-1-8"},
