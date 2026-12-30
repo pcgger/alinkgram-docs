@@ -1,0 +1,30 @@
+---
+title: "Due ROM, due documenti con lo stesso nome: provare un'app per il restauro degli affreschi in ALink Space"
+description: "Immaginiamo una sviluppatrice di Lucca che prepara un'app iOS per catalogare le schede di restauro degli affreschi. L'app legge un documento chiamato «scheda.txt» e ne mostra…"
+---
+
+# Due ROM, due documenti con lo stesso nome: provare un'app per il restauro degli affreschi in ALink Space
+
+Immaginiamo una sviluppatrice di Lucca che prepara un'app iOS per catalogare le schede di restauro degli affreschi. L'app legge un documento chiamato «scheda.txt» e ne mostra il contenuto. Su un iPad condiviso durante le prove, ogni scheda di lavoro potrebbe avere lo stesso nome di un'altra. La sviluppatrice vuole capire se l'app apre il documento giusto e se mostra per errore dati appartenenti a un altro progetto.
+
+> Dichiarazione: sono lo sviluppatore, Chao Zhang. La situazione descritta è un esempio ipotetico.
+
+## Preparare due ambienti separati
+
+ALink Space 1.1.8 esegue app iOS in ROM. Ogni ROM ha la propria Schermata Home, le proprie app e i propri dati. Non è una macchina virtuale: le app vengono eseguite in modo nativo su iPhone o iPad. Su iPad, ogni ROM ha anche la propria app File.
+
+La sviluppatrice può creare due ROM, chiamandole «Parete nord» e «Parete sud», e installare in ciascuna la stessa app. Poi prepara due documenti di prova con lo stesso nome ma con un contenuto chiaramente diverso: nel primo scrive «intonaco chiaro», nel secondo «cornice blu». Se la sua app consente di salvare o aprire documenti tramite l'app File, può usare questi contenuti per verificare quale file viene letto.
+
+## Osservare il comportamento su iPad
+
+Su iPad le app di una ROM si aprono in finestre, che si possono spostare, ridimensionare e ridurre a icona. La sviluppatrice può tenere aperta l'app di catalogazione accanto all'app File della stessa ROM, aprire il documento e annotare il testo visualizzato. Ripetendo la prova nell'altra ROM, confronta il risultato con quello previsto.
+
+Vale la pena provare anche un caso in cui il documento non esiste. L'app dovrebbe mostrare un messaggio comprensibile oppure consentire di scegliere un altro documento, secondo il comportamento previsto dal suo codice. Se invece continua a visualizzare il contenuto aperto in precedenza, la sviluppatrice ha un problema concreto da correggere.
+
+Prima di cancellare o modificare i documenti di prova, può creare un'istantanea della ROM per tornare alla situazione iniziale. Può anche esportare l'intera ROM in un file, come copia di riserva o per spostarla su un altro dispositivo. La descrizione delle [ROM e delle istantanee](https://alinkgram.com/it/space/#roms) spiega queste possibilità.
+
+## Installazione e limiti
+
+Per installare ALink Space, scarica il pacchetto dalla [pagina di download](https://alinkgram.com/it/space/#download) e installalo con TrollStore, oppure firma il file ipa con il tuo account sviluppatore e installalo tramite sideload. È supportato anche un Apple ID personale. Serve un iPhone o iPad con iOS 15 o successivo; le finestre e le funzioni specifiche per iPad richiedono iPadOS.
+
+ALink Space non fornisce app. Occorre importare da File o installare da URL pacchetti non cifrati che si ha il diritto di usare. Non tutte le app funzionano correttamente e le app cifrate scaricate dall'App Store non possono essere eseguite. La durata della firma dipende dal metodo scelto. Alcune funzioni richiedono una licenza legata al dispositivo. Le ROM, le app e i dati restano sul dispositivo, ma conviene conservare una copia dei documenti importanti prima di eliminare una ROM di prova.
