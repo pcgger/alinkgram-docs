@@ -1,0 +1,32 @@
+---
+title: "Vic: comprovar quan una app de lectura canvia a la vista nocturna"
+description: "> Declaració: soc el desenvolupador, Chao Zhang. La situació que es descriu és hipotètica."
+---
+
+# Vic: comprovar quan una app de lectura canvia a la vista nocturna
+
+> Declaració: soc el desenvolupador, Chao Zhang. La situació que es descriu és hipotètica.
+
+Imagina't que desenvolupes una app d'iOS per a un club de lectura d'adults de Vic. A partir de les nou del vespre, l'app mostra una vista de colors suaus, i al matí torna a la vista diürna. Vols comprovar el canvi a les 20:59, a les 21:00 i durant la matinada, sense haver d'esperar que arribi la nit. [ALink Space 1.1.8](https://alinkgram.com/ca/space/#environment) permet definir la data i l'hora de cada ROM.
+
+## Instal·lació i preparació
+
+Necessites un iPhone o un iPad amb iOS 15 o posterior. Baixa ALink Space i instal·la'l amb TrollStore, o signa l'IPA amb el teu propi compte de desenvolupador i instal·la'l mitjançant sideloading. ALink Space necessita una llicència, que està vinculada al dispositiu.
+
+Crea una ROM i posa-li el nom «Lectura nocturna». ALink Space no inclou cap app: hi instal·les paquets sense xifrar que tens dret a utilitzar. Importa des de Fitxers l'IPA de la teva app de lectura. Un cop configurada la signatura, les apps se signen dins d'ALink Space.
+
+Obre un llibre d'exemple, desa un punt de lectura i deixa activat el canvi automàtic de vista. Fes una instantània de la ROM en aquest estat inicial.
+
+## Provar els moments del canvi
+
+A la configuració de la ROM, fixa el fus horari de Madrid i una data d'exemple. Posa l'hora a les 20:59 i obre l'app. Anota quina vista apareix i si el text continua al mateix punt. Després canvia l'hora a les 21:00 i torna a obrir l'app per veure si mostra la vista nocturna.
+
+Repeteix la comprovació a les 00:05 del dia següent. Si la teva app calcula l'interval nocturn comparant només hores, aquest moment pot revelar un error: la matinada pertany al mateix interval, però l'hora és més petita que les 21:00. Finalment, activa l'opció manual de la teva app que conserva la vista diürna i comprova que preval sobre l'horari.
+
+Els ajustos de la ROM només afecten les apps que conté; els del teu dispositiu no canvien. Pots mantenir una segona ROM amb l'hora habitual com a referència. Cada còpia de l'app conserva les seves dades. A l'iPad, les apps d'una ROM s'obren en finestres, i l'app es redibuixa si canvies la mida de la finestra, de manera que també pots revisar la vista nocturna amb una finestra estreta.
+
+## Què cal tenir en compte
+
+ALink Space no és una màquina virtual: les apps s'executen directament al dispositiu, sense maquinari emulat. Aquesta prova modifica la data i l'hora que rep l'app dins de la ROM. No comprova la brillantor física de la pantalla ni la lectura sota poca llum, i no garanteix que una notificació programada pel sistema es comporti igual. Fes una comprovació addicional a l'hora real abans de distribuir l'app.
+
+No totes les apps funcionen correctament, i les apps xifrades baixades de l'App Store no es poden executar. La caducitat depèn del mètode de signatura. Quan acabis, torna a la instantània inicial si vols repetir el mateix recorregut. Pots consultar les [opcions de baixada d'ALink Space](https://alinkgram.com/ca/space/#download) abans de començar.
