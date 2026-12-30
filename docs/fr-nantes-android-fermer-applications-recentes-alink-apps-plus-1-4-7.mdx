@@ -1,0 +1,32 @@
+---
+title: "Quitter, fermer une app ou tout fermer : tester une app Android personnelle avec ALink Apps+"
+description: "À Nantes, une développeuse a créé une application Android pour une troupe de théâtre amateur. Pendant les répétitions, la personne chargée des accessoires coche les objets…"
+---
+
+# Quitter, fermer une app ou tout fermer : tester une app Android personnelle avec ALink Apps+
+
+À Nantes, une développeuse a créé une application Android pour une troupe de théâtre amateur. Pendant les répétitions, la personne chargée des accessoires coche les objets placés dans chaque coulisse. La développeuse veut savoir ce que l’application conserve selon la manière dont on la quitte : revenir à l’accueil, fermer cette application seule ou fermer toutes les applications récentes.
+
+> Déclaration : je suis le développeur, Chao Zhang. Le scénario ci-dessous est un exemple fictif.
+
+## Préparer trois situations distinctes
+
+ALink Apps+ 1.4.7 installe sur iPhone ou iPad des applications Android à partir des fichiers APK dont tu disposes. Les touches Retour, Accueil et Applications récentes se trouvent en bas de l’écran. Dans les applications récentes, tu peux voir les apps en arrière-plan, les fermer une par une ou toutes en même temps. Ces commandes sont présentées dans les [fonctionnalités d’ALink Apps+](https://alinkgram.com/fr/apps/plus/#features).
+
+Commence avec une liste fictive : une chaise, une lampe, un chapeau. Coche la chaise, qui est enregistrée immédiatement par ton application, puis commence à écrire une note sans l’enregistrer. Cette différence permet d’observer séparément les données déjà sauvegardées et la saisie en cours.
+
+Pour le premier essai, appuie sur Accueil, puis rouvre l’application. Note si la case reste cochée et si la note est encore présente. Pour le deuxième, ouvre une deuxième application Android personnelle, par exemple une liste de costumes. Dans les applications récentes, ferme uniquement celle des accessoires. Rouvre les deux : vérifie les données des accessoires et assure-toi que la liste des costumes fonctionne toujours.
+
+Pour le troisième essai, remets les données de test dans un état connu et ferme toutes les applications récentes. Rouvre ensuite chaque application et compare les résultats avec les essais précédents. Tu peux utiliser le presse-papiers partagé entre iOS et Android pour copier tes observations dans une note iOS.
+
+## Interpréter les différences
+
+Fermer une application depuis les applications récentes n’est pas la même chose que désinstaller l’application. Ce test ne remplace donc pas un essai de mise à jour ou de réinstallation. Si une information non enregistrée disparaît, décide si ton application doit la sauvegarder automatiquement ou prévenir la personne avant qu’elle quitte le formulaire. Note aussi que le comportement observé ici ne garantit pas un résultat identique sur chaque téléphone Android.
+
+## Installation et limites
+
+La version 1.4.7 nécessite un iPhone ou un iPad sous iOS 15 ou version ultérieure. Le paquet fait environ 553 Mo. Selon la [page d’installation d’ALink Apps+](https://alinkgram.com/fr/apps/plus/#install), tu peux le télécharger puis l’ouvrir avec TrollStore depuis l’app Fichiers, sur une version d’iOS compatible avec TrollStore.
+
+Tu peux aussi signer l’ipa avec ton propre compte développeur Apple et l’installer par sideloading. Ce compte demande un abonnement payant, et l’appareil doit d’abord être ajouté à sa liste avec son UDID. La signature dure un an. Sans TrollStore, l’exécution est plus lente. Active Extended Virtual Addressing et Increased Memory Limit pour ton App ID, sinon les applications Android fonctionnent en mode de compatibilité, avec moins de mémoire.
+
+La plateforme Android nécessite une licence à obtenir ou à activer dans l’application, liée à l’appareil. Fais ces essais avec des données fictives avant de confier à l’application les listes utilisées pendant une répétition.
