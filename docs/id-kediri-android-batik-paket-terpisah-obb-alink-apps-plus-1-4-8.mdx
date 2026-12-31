@@ -1,0 +1,34 @@
+---
+title: "Menguji paket terpisah aplikasi Android koleksi batik Kediri di iPad dengan ALink Apps+"
+description: "Bayangkan seorang pengembang di Kediri membuat aplikasi Android sendiri untuk mencatat motif batik dari berbagai periode. Aplikasi utamanya hanya berisi daftar dan formulir,…"
+---
+
+# Menguji paket terpisah aplikasi Android koleksi batik Kediri di iPad dengan ALink Apps+
+
+Bayangkan seorang pengembang di Kediri membuat aplikasi Android sendiri untuk mencatat motif batik dari berbagai periode. Aplikasi utamanya hanya berisi daftar dan formulir, sedangkan gambar contoh beresolusi besar disimpan sebagai data tambahan. Sebelum menyerahkannya kepada rekan sesama perajin dewasa, ia ingin memeriksa apakah paket terpisah itu dapat dibuka di iPad dan apakah gambarnya muncul dengan benar. Ini merupakan contoh skenario pengujian, bukan laporan penggunaan dari pengguna tertentu.
+
+## Menyiapkan pemasangan
+
+ALink Apps+ 1.4.8 menjalankan aplikasi Android dari file APK milik pengguna pada iPhone atau iPad dengan iOS 15 atau lebih baru, dan menyertakan terminal Linux. Catatan versi 1.4.4 menyebutkan dukungan paket terpisah .xapk, .apks, dan .apkm beserta OBB. Gunakan paket yang Anda buat sendiri atau yang memang berhak Anda gunakan.
+
+Unduh ALink Apps+ melalui [petunjuk pemasangan resmi](https://alinkgram.com/id/apps/plus/#install). Jika perangkat mendukung TrollStore, buka paket dari app File menggunakan TrollStore lalu pasang. TrollStore hanya tersedia pada versi iOS tertentu. Cara lainnya adalah menandatangani IPA dengan akun pengembang Apple sendiri dan memasangnya secara sideload. Tambahkan dahulu UDID perangkat, aktifkan Extended Virtual Addressing dan Increased Memory Limit untuk App ID, lalu buat provisioning profile baru.
+
+Dengan penandatanganan akun pengembang, aplikasi berjalan lebih lambat daripada melalui TrollStore. Apple ID pribadi juga dapat dipakai, tetapi Android berjalan dalam mode kompatibilitas dengan memori lebih sedikit, dan tanda tangannya perlu diperbarui setelah tujuh hari. Platform Android memerlukan lisensi yang diaktifkan di dalam aplikasi.
+
+## Memeriksa paket dan data tambahan
+
+Pengembang menyiapkan dua catatan: nama file paket utama dan nama file data tambahan. Setelah memasang paketnya, ia membuka katalog pada iPad, memilih beberapa motif, lalu memeriksa apakah gambar contoh tampil atau diganti dengan kotak kosong. Tampilan ALink Apps+ menyesuaikan layar iPad yang lebih besar. Pengaturan penyimpanan Android dapat disesuaikan jika paket dan datanya besar; pastikan juga iPad sendiri memiliki ruang kosong.
+
+Cobalah pula mode layar penuh untuk aplikasi ini. Sejak versi 1.4.4, tersedia tombol layar penuh untuk setiap aplikasi. Pengembang membuka formulir penambahan motif dan memastikan tombol simpan tidak tertutup. Versi 1.4.8 memperbaiki area aman bawah saat bilah navigasi disembunyikan serta masalah ketukan di bagian bawah WebView.
+
+## Menggunakan terminal Linux
+
+Terminal Linux berguna untuk memeriksa salinan file yang dapat diakses dari terminal tersebut. Misalnya, pengembang dapat menjalankan ls -lh pada folder salinan paket untuk melihat ukuran file, atau unzip -l untuk melihat daftar isi salinan .xapk jika perintah itu tersedia. Jangan menganggap semua folder internal Android dapat dibaca dari terminal.
+
+Jika gambar tidak muncul, ia dapat menutup aplikasi dari layar aplikasi terbaru, lalu membukanya kembali. Catat apakah masalah terjadi pada semua motif atau hanya pada data tambahan tertentu, kemudian bandingkan dengan hasil di ponsel Android.
+
+## Batasan sebelum dibagikan
+
+Keberhasilan memasang satu paket tidak menjamin semua paket terpisah akan bekerja pada perangkat lain. Uji juga kamera, rotasi, dan fitur lain yang benar-benar dipakai oleh aplikasi Anda. Rincian fitur dan perubahan versi tersedia di [halaman ALink Apps+](https://alinkgram.com/id/apps/plus/#features). Simpan salinan paket asli sebelum mengubah data percobaan.
+
+> Pengungkapan: saya adalah pengembangnya, Chao Zhang.

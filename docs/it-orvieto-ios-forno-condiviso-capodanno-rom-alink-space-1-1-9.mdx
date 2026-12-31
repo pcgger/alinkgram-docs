@@ -1,0 +1,34 @@
+---
+title: "Provare il passaggio d’anno in una app iOS per un forno condiviso con ALink Space"
+description: "Immaginiamo uno sviluppatore di Orvieto che abbia creato una app iOS per un gruppo di adulti che gestisce un forno a legna condiviso. Ogni persona prenota un turno e, il primo…"
+---
+
+# Provare il passaggio d’anno in una app iOS per un forno condiviso con ALink Space
+
+Immaginiamo uno sviluppatore di Orvieto che abbia creato una app iOS per un gruppo di adulti che gestisce un forno a legna condiviso. Ogni persona prenota un turno e, il primo gennaio, il conteggio annuale delle prenotazioni riparte da capo. Prima di consegnare una nuova versione, lo sviluppatore vuole verificare cosa succede alle prenotazioni registrate a cavallo tra la fine di dicembre e l’inizio di gennaio. Il seguente è uno scenario ipotetico di test.
+
+## Installazione su iPhone o iPad
+
+ALink Space 1.1.9 richiede un iPhone o un iPad con iOS 15 o successivo. Dalla [pagina di download di ALink Space](https://alinkgram.com/it/space/#download) si può installare con TrollStore, se il dispositivo lo supporta. In alternativa si firma il file IPA con il proprio account sviluppatore e lo si installa tramite sideload; è possibile anche usare un Apple ID personale. La scadenza e gli altri limiti dipendono dal metodo di firma scelto.
+
+ALink Space non fornisce app. Si crea una ROM, si configura la firma e si importa da File l’IPA non cifrato della propria app. È disponibile anche l’installazione da URL. Le app cifrate scaricate dall’App Store non possono essere eseguite e non tutte le app funzionano correttamente.
+
+## Preparare tre ambienti separati
+
+In questa prova si creano tre ROM: «Fine dicembre», «Inizio gennaio» e «Inizio gennaio all’estero». Ogni ROM ha la propria schermata Home, le proprie app e i propri dati, quindi la stessa app può essere installata in tutte e tre senza condividere le prenotazioni locali.
+
+Nelle [impostazioni dell’ambiente](https://alinkgram.com/it/space/#environment) si possono scegliere lingua e regione, fuso orario, data e ora, oltre a modello del dispositivo, posizione virtuale e proxy. Nella prima ROM si imposta il 31 dicembre, con fuso orario italiano. Nella seconda si imposta il primo gennaio, mantenendo lo stesso fuso. Nella terza si lascia il primo gennaio ma si sceglie un fuso orario diverso, per vedere come viene visualizzato un turno prenotato vicino alla mezzanotte. Le impostazioni del dispositivo principale restano invariate.
+
+## Eseguire e ripetere la prova
+
+Lo sviluppatore inserisce in ogni ROM alcune prenotazioni fittizie, usando soltanto dati di prova. Poi confronta il calendario, il conteggio annuale e i messaggi mostrati quando una prenotazione non è consentita. Se l’app salva i turni su un server remoto, occorre ricordare che cambiare la data della ROM non cambia necessariamente l’ora del server: per quel caso serve anche un ambiente di test lato server.
+
+Dopo aver preparato i dati iniziali, si può creare un’istantanea di ciascuna ROM. Lo sviluppatore modifica alcune prenotazioni, annota gli errori e torna all’istantanea per ripetere gli stessi passaggi con una versione corretta. Su iPad le app si aprono in finestre, quindi è possibile affiancare le ROM e confrontare i risultati.
+
+## Conservare una copia
+
+Prima di eliminare una ROM di prova, si può esportare l’intera ROM in un file per conservarla o trasferirla su un altro dispositivo. Eliminare una ROM cancella i suoi dati dal dispositivo.
+
+ALink Space non è una macchina virtuale: le app vengono eseguite in modo nativo sull’iPhone o sull’iPad. Alcune funzioni richiedono una licenza legata al dispositivo. Per diagnosticare i problemi, ALink Space invia automaticamente registri di esecuzione, perciò è opportuno evitare dati personali reali durante questi test.
+
+> Trasparenza: sono lo sviluppatore, Chao Zhang.
