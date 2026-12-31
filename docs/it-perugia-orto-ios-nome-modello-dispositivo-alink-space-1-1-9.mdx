@@ -1,0 +1,32 @@
+---
+title: "Distinguere due copie della stessa app dal nome del dispositivo in ALink Space"
+description: "Uno sviluppatore di Perugia ha realizzato un’app per iOS con cui un gruppo di adulti registra i turni di cura di un orto condiviso. Nella schermata delle impostazioni, l’app…"
+---
+
+# Distinguere due copie della stessa app dal nome del dispositivo in ALink Space
+
+Uno sviluppatore di Perugia ha realizzato un’app per iOS con cui un gruppo di adulti registra i turni di cura di un orto condiviso. Nella schermata delle impostazioni, l’app mostra il nome e il modello del dispositivo, così gli utenti possono capire da quale dispositivo proviene una registrazione. Lo sviluppatore vuole verificare che testi di lunghezza diversa vengano visualizzati correttamente.
+
+Con ALink Space 1.1.9 può installare la propria app in più ROM. Ogni ROM ha la propria schermata Home, le proprie app e i propri dati, e ogni copia della stessa app conserva dati separati. ALink Space non è una macchina virtuale: le app vengono eseguite direttamente su iPhone o iPad.
+
+## Assegnare nomi diversi alle ROM di prova
+
+Ogni ROM può avere un nome e mostrare un modello scelto dall’utente. Lo sviluppatore prepara una ROM con un nome breve e un’altra con un nome più lungo, aggiungendo anche qualche lettera accentata. Queste impostazioni riguardano soltanto le app che si trovano in quella ROM e non modificano le impostazioni del dispositivo reale.
+
+Apre quindi la stessa versione dell’app in entrambe le ROM. Se l’app legge il nome del dispositivo, controlla se il testo viene tagliato, se va a capo in modo leggibile e se lascia spazio agli altri elementi della schermata. Ripete il controllo su iPhone e su iPad.
+
+## Tenere separate le registrazioni di prova
+
+Nella prima ROM inserisce i turni di un orto di esempio piccolo; nella seconda, quelli di un orto con più partecipanti. Il nome della ROM gli permette di riconoscere subito l’ambiente in cui si trova. Prima di modificare l’app per correggere la schermata, crea un’istantanea di ciascuna ROM, così può tornare allo stato precedente.
+
+È utile annotare quale versione dell’app è stata provata e con quali impostazioni. Se dopo una modifica l’app non mostra il nome previsto, lo sviluppatore controlla prima il modo in cui il proprio codice legge quell’informazione, invece di cambiare più impostazioni contemporaneamente. Alla fine esporta la ROM che vuole conservare come copia di riserva.
+
+Le impostazioni sono descritte nella [pagina di ALink Space dedicata all’ambiente delle ROM](https://alinkgram.com/it/space/#environment).
+
+## Installazione e limitazioni
+
+Serve un iPhone o un iPad con iOS 15 o successivo. ALink Space si installa con TrollStore oppure firmando il file IPA con il proprio account sviluppatore; è possibile anche usare un Apple ID personale. La scadenza e gli altri limiti dipendono dal metodo di firma. Le opzioni sono riportate nella [sezione per scaricare ALink Space](https://alinkgram.com/it/space/#download).
+
+ALink Space non fornisce app. Occorre importare pacchetti non cifrati che si ha il diritto di utilizzare. Le app cifrate scaricate dall’App Store non possono essere eseguite e non tutte le app funzionano correttamente. La licenza è legata al dispositivo.
+
+> Nota: sono lo sviluppatore, Chao Zhang. La situazione descritta è ipotetica.
