@@ -1,0 +1,36 @@
+---
+title: "Menguji notifikasi jadwal berbagi perahu layar dalam satu aplikasi iOS dengan ALink Space"
+description: "Bayangkan seorang pengembang di Makassar membuat aplikasi iOS untuk kelompok dewasa yang berlatih berlayar. Aplikasi itu mengingatkan anggota saat jadwal pemakaian perahu…"
+---
+
+# Menguji notifikasi jadwal berbagi perahu layar dalam satu aplikasi iOS dengan ALink Space
+
+Bayangkan seorang pengembang di Makassar membuat aplikasi iOS untuk kelompok dewasa yang berlatih berlayar. Aplikasi itu mengingatkan anggota saat jadwal pemakaian perahu bersama akan dimulai. Pengembang ingin melihat perbedaan notifikasi untuk kelompok pagi dan kelompok sore, tanpa mencampurkan jadwal keduanya. Contoh berikut adalah skenario fiktif.
+
+Pengungkapan: saya pengembangnya, Chao Zhang.
+
+## Memasang ALink Space
+
+ALink Space 1.1.9 memerlukan iPhone atau iPad dengan iOS 15 atau lebih baru. Anda dapat memasangnya melalui TrollStore, atau menandatangani IPA menggunakan akun pengembang sendiri maupun Apple ID pribadi lalu memasangnya secara sideload. Masa berlaku pemasangan mengikuti aturan metode penandatanganan yang digunakan. Paket tersedia di [bagian unduhan ALink Space](https://alinkgram.com/id/space/#download).
+
+## Menyiapkan dua lingkungan
+
+Buat ROM bernama "Perahu pagi" dan "Perahu sore". Setiap ROM memiliki Layar Utama, aplikasi, dan data sendiri. ALink Space bukan mesin virtual: aplikasi berjalan secara native di iPhone atau iPad Anda.
+
+ALink Space tidak menyediakan aplikasi. Impor IPA buatan sendiri yang tidak terenkripsi dari aplikasi File ke kedua ROM, atau pasang melalui URL. Setelah metode penandatanganan diatur, aplikasi yang dimasukkan ke ALink Space akan ditandatangani secara otomatis. Pilih paket yang memang berhak Anda gunakan.
+
+Di ROM pagi, buat jadwal untuk perahu pertama pada pukul sembilan. Di ROM sore, buat jadwal untuk perahu kedua pada pukul empat sore. Gunakan nama perahu yang berbeda agar mudah mengetahui ROM asal sebuah pesan. Karena kedua salinan menyimpan data terpisah, perubahan jadwal di ROM pagi seharusnya tidak mengubah daftar di ROM sore.
+
+## Memeriksa notifikasi
+
+Setiap ROM memiliki Pusat Kontrol dan notifikasinya sendiri. Buka notifikasi di masing-masing ROM dan periksa apakah teksnya sesuai dengan jadwal yang dibuat. Catat jika sebuah notifikasi menampilkan nama perahu dari kelompok lain atau membuka halaman yang keliru. Pengujian ini membantu memeriksa isi aplikasi; hasil dan waktu munculnya notifikasi tetap bergantung pada cara aplikasi menjadwalkannya serta batasan perangkat.
+
+Selanjutnya, atur bahasa dan wilayah yang berbeda pada kedua ROM. Misalnya, ROM pagi menggunakan bahasa Indonesia dan ROM sore menggunakan bahasa Inggris, jika aplikasi Anda menyediakan kedua bahasa tersebut. Setiap ROM juga dapat diberi model perangkat, zona waktu, lokasi virtual, dan proksi HTTP atau SOCKS5 sendiri. Pengaturan ini tidak mengubah pengaturan perangkat utama. Rinciannya ada di [pengaturan lingkungan ALink Space](https://alinkgram.com/id/space/#environment).
+
+## Menyimpan keadaan awal
+
+Sebelum mengubah atau menghapus jadwal, buat snapshot kedua ROM. Jika percobaan membuat data tidak sesuai, Anda dapat kembali ke snapshot tersebut. Anda juga dapat mengekspor seluruh ROM sebagai file untuk cadangan atau untuk memindahkannya ke perangkat lain.
+
+Beberapa fitur memerlukan lisensi. Tidak semua aplikasi berfungsi dengan baik, dan aplikasi terenkripsi yang diunduh dari App Store tidak dapat dijalankan. Untuk percobaan bersama, gunakan jadwal contoh dan hindari memasukkan informasi pribadi anggota kelompok.
+
+> Pengungkapan: saya pengembangnya, Chao Zhang.
