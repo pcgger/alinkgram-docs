@@ -1,0 +1,34 @@
+---
+title: "Testando a adaptação de uma interface da direita para a esquerda no ALink Space"
+description: "Imagine que você desenvolveu um aplicativo de iOS para um grupo de adultos que organiza trocas de livros em Natal. O aplicativo mostra listas de livros, botões para avançar…"
+---
+
+# Testando a adaptação de uma interface da direita para a esquerda no ALink Space
+
+Imagine que você desenvolveu um aplicativo de iOS para um grupo de adultos que organiza trocas de livros em Natal. O aplicativo mostra listas de livros, botões para avançar entre telas e um formulário de cadastro. Depois de preparar uma tradução para o árabe, você precisa verificar como a interface se comporta quando o idioma é escrito da direita para a esquerda. O ALink Space permite criar ROMs com idiomas e regiões diferentes. O exemplo a seguir é hipotético.
+
+## Como instalar
+
+O ALink Space 1.1.9 requer um iPhone ou iPad com iOS 15 ou posterior. Baixe o pacote no site oficial e instale-o com o TrollStore, se o seu dispositivo for compatível, ou assine o IPA com sua própria conta de desenvolvedor e faça a instalação por sideload. A validade e os limites da instalação dependem do método de assinatura. Alguns recursos exigem uma licença vinculada ao dispositivo. Veja as opções em [download do ALink Space](https://alinkgram.com/pt-br/space/#download).
+
+O ALink Space não fornece aplicativos. Você pode importar pelo app Arquivos um IPA não criptografado que tenha o direito de usar, como uma compilação feita por você, ou instalá-lo por URL. O ALink Space não é uma máquina virtual: os aplicativos são executados nativamente no iPhone ou iPad.
+
+## Preparar duas ROMs
+
+Crie uma ROM chamada "Referência" e configure o idioma como português do Brasil. Crie outra chamada "Árabe" e escolha árabe nas configurações de idioma e região. Instale a mesma compilação nas duas. Cada ROM tem seus próprios aplicativos e dados, de modo que os livros cadastrados em uma não aparecem automaticamente na outra.
+
+Essas configurações valem para os aplicativos dentro da respectiva ROM e não alteram os ajustes do seu iPhone ou iPad. Os detalhes estão na seção de [configurações de cada ROM](https://alinkgram.com/pt-br/space/#environment).
+
+## Percorrer as mesmas telas
+
+Cadastre nas duas ROMs um livro fictício com o título "Atlas 2026" e outro com um título em árabe. Abra a lista, entre nos detalhes e volte ao formulário. Na ROM em árabe, observe se o alinhamento do texto, a posição dos ícones de navegação e a direção dos botões acompanham o idioma. Confira também se números, nomes próprios e sinais de pontuação continuam legíveis quando aparecem junto a textos em árabe.
+
+Se um elemento tiver sido posicionado com coordenadas fixas no seu código, ele pode permanecer do mesmo lado nas duas ROMs. Nesse caso, anote a tela e o elemento para corrigir o layout. Não basta verificar apenas a primeira tela: mensagens de erro do formulário e janelas de confirmação também podem ter problemas diferentes.
+
+Antes de cadastrar os dados, faça um snapshot de cada ROM. Assim, você pode voltar ao estado inicial e repetir o teste depois de ajustar o aplicativo. No iPad, os aplicativos de uma ROM abrem em janelas; redimensione a janela para conferir a interface traduzida em outro tamanho.
+
+## Limitações
+
+Nem todos os aplicativos funcionam corretamente no ALink Space. Aplicativos criptografados baixados da App Store não podem ser executados. A mudança de idioma também depende de o próprio aplicativo oferecer suporte a esse idioma. Se a revisão de texto for importante, peça a uma pessoa que leia árabe para conferir as telas e teste também em outros dispositivos.
+
+> Declaração: sou o desenvolvedor, Chao Zhang.
