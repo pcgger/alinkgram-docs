@@ -1,0 +1,34 @@
+---
+title: "Cuando los mismos anuncios llenan un grupo de restauradores de máquinas de coser: filtros contra spam en ALinkgram"
+description: "Imaginemos un grupo de Telegram en Aguascalientes donde personas adultas intercambian consejos para reparar máquinas de coser antiguas. Durante la semana se comparten preguntas…"
+---
+
+# Cuando los mismos anuncios llenan un grupo de restauradores de máquinas de coser: filtros contra spam en ALinkgram
+
+Imaginemos un grupo de Telegram en Aguascalientes donde personas adultas intercambian consejos para reparar máquinas de coser antiguas. Durante la semana se comparten preguntas sobre correas, tensiones del hilo y piezas descontinuadas. De pronto empiezan a aparecer anuncios repetidos: primero un mensaje con un enlace de invitación, después el mismo texto con algunas palabras cambiadas y, más tarde, una imagen que ya se había visto en otros grupos. Este escenario es hipotético.
+
+Aclaración: soy el desarrollador, Chao Zhang. ALinkgram es un cliente de Telegram de terceros, no oficial, y no está afiliado con Telegram.
+
+## Reconocer anuncios que cambian un poco
+
+ALinkgram detecta enlaces de invitación, mensajes enviados en ráfaga, spam que se repite en varios grupos y cuentas desechables. También reconoce textos parecidos e imágenes recomprimidas. Si marcas un anuncio una vez, sus copias reformuladas y sus imágenes recomprimidas también se detectan. La detección automática de anuncios forma parte de ALinkgram Pro. Puedes revisar estos detalles en las [funciones de ALinkgram](https://alinkgram.com/es/#features).
+
+Volvamos al grupo de costura. Una persona puede empezar marcando únicamente el anuncio que se repite con más frecuencia. Antes de hacerlo, conviene distinguir entre publicidad invasiva y lo que el grupo sí permite. Por ejemplo, una persona que pregunta si alguien tiene una aguja para una máquina específica no está haciendo lo mismo que una cuenta que pega el mismo mensaje en varios grupos. Si la comunidad acepta publicaciones de venta en ciertos días, esas publicaciones legítimas merecen revisarse por separado.
+
+## Crear filtros propios para mensajes concretos
+
+Además de la detección automática, existen filtros personalizados con palabras clave y expresiones regulares. Cada filtro puede ocultar, contraer o atenuar los mensajes que coinciden. La elección depende de cuánta duda tengas sobre una regla.
+
+Supongamos que durante unos días llegan mensajes con la frase «únete a nuestro canal» y variantes como «únete a mi canal». Una expresión regular como «únete a (nuestro|mi) canal» puede reunir ambas. Al principio, atenuar esos mensajes permite comprobar si la regla afecta conversaciones normales. Si después de revisar no aparecen errores, se puede optar por contraerlos u ocultarlos.
+
+En cambio, filtrar una palabra demasiado general, como «venta», podría esconder avisos útiles de integrantes que ofrecen piezas sobrantes. Es mejor usar frases completas y revisar las reglas cuando cambie la actividad del grupo.
+
+## Qué revisar después de ajustar los filtros
+
+Pasados unos días, vale la pena mirar si todavía llegan versiones nuevas de los mismos anuncios. Ningún filtro garantiza que desaparezca cada mensaje no deseado, y una regla demasiado amplia puede ocultar algo que sí querías leer. Los filtros ayudan a ordenar lo que ves en tu propia aplicación; las reglas de convivencia del grupo y las decisiones sobre sus integrantes siguen correspondiendo a quienes lo administran.
+
+Si mientras tanto encuentras una explicación útil para cambiar una correa, puedes guardarla en favoritos. Los favoritos admiten categorías y subcategorías, por ejemplo «Máquinas › Correas», y se sincronizan entre dispositivos. Otras opciones aparecen en [más funciones de ALinkgram](https://alinkgram.com/es/#more).
+
+ALinkgram funciona en iPhone and iPad. Puedes descargarlo desde el [App Store](https://apps.apple.com/us/app/alinkgram/id6834787235) y conversar sobre el uso de la aplicación en el [grupo de ALinkgram en Telegram](https://t.me/ALinkgram_chat).
+
+> Aclaración: soy el desarrollador, Chao Zhang. ALinkgram es un cliente de Telegram de terceros, no oficial, y no está afiliado con Telegram.

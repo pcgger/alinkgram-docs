@@ -1,0 +1,32 @@
+---
+title: "Filmer une démonstration de jonglage : tester la caméra et le micro d’une app Android avec ALink Apps+ sur iPhone"
+description: "Imaginons qu’à Rouen, un adulte qui pratique le jonglage ait développé sa propre application Android pour enregistrer de courtes démonstrations. Il filme ses mains, explique à…"
+---
+
+# Filmer une démonstration de jonglage : tester la caméra et le micro d’une app Android avec ALink Apps+ sur iPhone
+
+Imaginons qu’à Rouen, un adulte qui pratique le jonglage ait développé sa propre application Android pour enregistrer de courtes démonstrations. Il filme ses mains, explique à voix haute le rythme des lancers et conserve les clips pour ses répétitions. Il possède un iPhone et un iPad et veut tester cette application à partir de son fichier APK. L’exemple ci-dessous est fictif.
+
+Transparence : je suis le développeur, Chao Zhang.
+
+## Installer ALink Apps+ et l’APK
+
+ALink Apps+ 1.4.8 installe des applications Android sur iPhone et iPad à partir des fichiers APK que tu possèdes, et comprend un terminal Linux. Il faut iOS 15 ou une version ultérieure. Télécharge le paquet depuis le site. Si ton appareil est compatible avec TrollStore, ouvre le paquet avec TrollStore depuis l’app Fichiers. Sinon, tu peux signer l’IPA avec ton propre compte développeur Apple et l’installer par sideloading. Il faut d’abord ajouter l’UDID de l’appareil à ce compte. Les étapes figurent dans les [instructions d’installation d’ALink Apps+](https://alinkgram.com/fr/apps/plus/#install).
+
+Avec un compte développeur, active Extended Virtual Addressing et Increased Memory Limit pour l’App ID, puis crée un nouveau profil de provisionnement. Sans ces deux options, les applications Android fonctionnent en mode de compatibilité, plus lent et avec moins de mémoire. Même avec ces options, l’installation par compte développeur est plus lente qu’avec TrollStore. La plateforme Android nécessite une licence.
+
+## Enregistrer quelques clips de test
+
+Une fois ALink Apps+ installé, ajoute l’APK de ton application de jonglage. Les applications Android peuvent utiliser les caméras de l’iPhone ou de l’iPad. Depuis la version 1.4.4, ALink Apps+ dispose aussi d’un encodeur matériel H.264 Apple VideoToolbox et de la capture du microphone en direct. Cette version a corrigé des problèmes d’enregistrement vidéo Camera2 : retard important, durées incorrectes et écrans noirs.
+
+Place-toi devant un mur uni et enregistre un premier clip de quelques secondes en comptant à voix haute pendant que tu lances une balle. Lis ensuite le résultat et vérifie trois choses : l’image est-elle visible dès le début, entend-on la voix, et la durée affichée correspond-elle à ce que tu as enregistré ? Fais un deuxième essai en tenant l’appareil à l’horizontale. Les vidéos en paysage tournent avec l’appareil, et l’affichage s’adapte au grand écran de l’iPad.
+
+Cette préparation permet de comparer les résultats sans filmer d’autres personnes. Si ton application utilise un format vidéo différent, vérifie-le séparément : les indications du site concernant le matériel varient selon les appareils. Par exemple, le décodage matériel AV1 est activé automatiquement sur certaines puces récentes seulement.
+
+## Utiliser le terminal Linux entre deux essais
+
+Dans le terminal Linux intégré, tu peux préparer une petite liste de tests, avec une ligne par clip : numéro de l’essai, orientation et résultat observé. Utilise le presse-papiers partagé pour copier une note de l’application Android vers iOS, ou dans l’autre sens. Tu peux ainsi noter « clip 2, horizontal, son correct » sans ressaisir le texte. Les autres fonctions sont présentées sur la page des [fonctionnalités d’ALink Apps+](https://alinkgram.com/fr/apps/plus/#features).
+
+Tes fichiers et les données de tes applications restent sur ton appareil. Les statistiques d’utilisation et les rapports d’incident peuvent être désactivés dans les réglages. Si les vidéos occupent beaucoup de place, la taille du stockage Android se règle également dans les paramètres. Toutes les applications ne se comportent pas nécessairement de la même manière ; garde donc un essai sur un appareil Android avant de distribuer ta propre application.
+
+> Transparence : je suis le développeur, Chao Zhang.
