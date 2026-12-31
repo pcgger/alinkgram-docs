@@ -1,0 +1,30 @@
+---
+title: "Den Jahreswechsel in einer eigenen iOS-App prüfen: Kalenderwochen und Jahressummen mit ALink Space"
+description: "Eine selbst entwickelte iOS-App zählt für einen Ruderverein, wie viele Kilometer die erwachsenen Mitglieder im Laufe eines Jahres zurückgelegt haben. Am 31. Dezember soll ein…"
+---
+
+# Den Jahreswechsel in einer eigenen iOS-App prüfen: Kalenderwochen und Jahressummen mit ALink Space
+
+Eine selbst entwickelte iOS-App zählt für einen Ruderverein, wie viele Kilometer die erwachsenen Mitglieder im Laufe eines Jahres zurückgelegt haben. Am 31. Dezember soll ein neuer Eintrag noch zur alten Jahressumme gehören, am 1. Januar beginnt eine neue. Schwieriger wird es bei Kalenderwochen: Der 1. Januar 2027 ist ein Freitag, und nach der ISO-Zählung gehört dieser Tag noch zur Kalenderwoche 53 des Jahres 2026. Solche Übergänge lassen sich vor dem eigentlichen Termin prüfen.
+
+> Offenlegung: Ich bin der Entwickler, Chao Zhang. Der Verein und die App in diesem Beispiel sind erfunden.
+
+## Zwei ROMs mit unterschiedlichen Daten vorbereiten
+
+ALink Space 1.1.9 führt iOS-Apps in getrennten ROMs aus. Jedes ROM hat einen eigenen Home-Bildschirm, eigene Apps und eigene Daten. Es handelt sich nicht um eine virtuelle Maschine; die Apps laufen direkt auf dem Gerät.
+
+In den [Geräteeinstellungen eines ROM](https://alinkgram.com/de/space/#environment) kannst du Zeitzone, Datum und Uhrzeit festlegen, ohne die Einstellungen deines iPhones oder iPads zu ändern. Lege für diesen Test zwei ROMs an, beide mit deutscher Sprache und der Zeitzone für Berlin. Das erste erhält das Datum 31. Dezember 2026, das zweite den 1. Januar 2027. Installiere in beiden dieselbe unverschlüsselte Version deiner App.
+
+Trage in jedem ROM einen erfundenen Trainingseintrag ein, zum Beispiel acht Kilometer. Prüfe anschließend, welches Jahr die App beim Speichern verwendet, welche Kalenderwoche sie anzeigt und ob die Jahressumme korrekt beginnt. Wenn deine App zusätzlich Daten exportiert, vergleiche auch die Datumsangaben in der exportierten Datei. Ein Fehler kann in der Oberfläche verborgen bleiben und trotzdem in einer Exportdatei auftauchen.
+
+## Mit einem bekannten Ausgangspunkt wiederholen
+
+Erstelle vor weiteren Änderungen einen Schnappschuss. Danach kannst du etwa die Sprache oder Region ändern und beobachten, ob sich nur die Schreibweise des Datums oder auch die Berechnung ändert. Kehre anschließend zum Schnappschuss zurück, wenn du den Test mit denselben Ausgangsdaten wiederholen möchtest. Wichtige Teststände lassen sich außerdem durch den Export eines ganzen ROM sichern.
+
+## Installation und Grenzen
+
+ALink Space benötigt iOS 15 oder neuer. Du kannst [ALink Space herunterladen](https://alinkgram.com/de/space/#download) und mit TrollStore installieren oder die IPA-Datei mit deinem eigenen Entwicklerzertifikat signieren. Auch eine persönliche Apple ID ist möglich. Wie lange die Installation gültig bleibt, richtet sich nach der gewählten Signiermethode.
+
+ALink Space liefert selbst keine Apps mit. Verwende nur unverschlüsselte IPA-Pakete, die du nutzen darfst, etwa deine eigene App. Verschlüsselte Apps aus dem App Store lassen sich nicht ausführen, und nicht jede App funktioniert einwandfrei. Manche Funktionen erfordern eine Lizenz, die an dein Gerät gebunden ist.
+
+Ein ROM mit einem fest eingestellten Datum ersetzt außerdem keinen Test, bei dem deine App während des tatsächlichen Wechsels um Mitternacht geöffnet bleibt. Notiere deshalb, ob du die App nach dem Einstellen des Datums neu geöffnet hast. Sichere wichtige Daten vor dem Test, denn ein vollständiger Schutz vor Datenverlust lässt sich nicht zusagen.

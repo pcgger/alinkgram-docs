@@ -10,6 +10,8 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "Vérifier la langue de repli d’une app iOS partiellement traduite avec ALink Space", "href": "/fr-lille-ios-dentelle-langue-de-repli-alink-space-1-1-9"},
+        {"title": "Den Jahreswechsel in einer eigenen iOS-App prüfen: Kalenderwochen und Jahressummen mit ALink Space", "href": "/de-ios-ruderverein-jahreswechsel-kalenderwochen-alink-space-1-1-9"},
         {"title": "Checking how an iPad app redraws when its window changes size", "href": "/en-madison-ios-orchestra-ipad-window-resize-alink-space-1-1-9"},
         {"title": "Aynı iOS hatırlatma uygulamasının bildirimlerini farklı ROM'larda ayırt etmek", "href": "/tr-bursa-ios-seramik-firini-rom-bildirimleri-alink-space-1-1-9"},
         {"title": "Distinguere due copie della stessa app dal nome del dispositivo in ALink Space", "href": "/it-perugia-orto-ios-nome-modello-dispositivo-alink-space-1-1-9"},

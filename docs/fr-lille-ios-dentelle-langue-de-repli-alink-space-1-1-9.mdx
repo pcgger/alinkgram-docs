@@ -1,0 +1,37 @@
+---
+title: "Vérifier la langue de repli d’une app iOS partiellement traduite avec ALink Space"
+description: "Une association de Lille prépare sa propre app iOS pour présenter un atelier de dentelle ouvert aux adultes. L’interface existe en français et en anglais, mais pas en…"
+---
+
+# Vérifier la langue de repli d’une app iOS partiellement traduite avec ALink Space
+
+Une association de Lille prépare sa propre app iOS pour présenter un atelier de dentelle ouvert aux adultes. L’interface existe en français et en anglais, mais pas en néerlandais. Le développeur veut savoir ce qui s’affiche lorsqu’une personne utilise une autre langue : l’app revient-elle à l’anglais partout, ou mélange-t-elle plusieurs langues selon les écrans ?
+
+> Transparence : je suis le développeur, Chao Zhang. L’association et l’app décrites ici sont fictives.
+
+## Préparer des environnements distincts
+
+ALink Space 1.1.9 exécute des apps iOS dans des ROM séparées. Chaque ROM possède son écran d’accueil, ses apps et ses données. Ce n’est pas une machine virtuelle : les apps fonctionnent directement sur l’iPhone ou l’iPad.
+
+Dans les [réglages propres à chaque ROM](https://alinkgram.com/fr/space/#environment), tu peux choisir une langue et une région différentes de celles de ton appareil. Crée trois ROM pour cet essai : français avec la région France, anglais avec la région Royaume-Uni, et néerlandais avec la région Belgique. Le troisième environnement permet d’observer le comportement prévu par ton app lorsque la langue demandée manque.
+
+## Parcourir les mêmes écrans
+
+Installe dans chaque ROM la même version non chiffrée de ton app. Commence par le français afin de noter les textes de référence, puis ouvre les mêmes écrans dans les deux autres ROM.
+
+- Regarde l’écran d’accueil et les boutons principaux.
+- Ouvre une fiche d’atelier qui contient une date et un nombre de places.
+- Déclenche un message d’erreur avec une donnée fictive, par exemple un champ obligatoire laissé vide.
+- Vérifie les textes d’une fenêtre de confirmation et ceux d’une liste vide.
+
+Note séparément la langue des phrases et le format des dates. Une phrase en anglais peut apparaître à côté d’une date mise en forme selon la région choisie. Ce n’est pas forcément une erreur : cela dépend de la manière dont ton app a été développée. L’essentiel est de comparer le résultat au comportement que tu avais prévu.
+
+Si tu modifies les données de démonstration pendant le test, elles restent dans la ROM concernée. Tu peux prendre un instantané avant une série de modifications pour revenir ensuite au même point. Sur iPad, les apps d’une ROM s’ouvrent dans des fenêtres, ce qui permet de garder une fiche et un écran de notes visibles ensemble si ton autre app de test est installée dans cette ROM.
+
+## Installation et limites
+
+ALink Space nécessite iOS 15 ou une version ultérieure. Depuis la [page de téléchargement](https://alinkgram.com/fr/space/#download), tu peux l’installer avec TrollStore ou signer le fichier ipa avec ton propre certificat de développeur. Une Apple ID personnelle est également possible. La durée de validité dépend de la méthode de signature.
+
+ALink Space ne fournit aucune app. Utilise uniquement des paquets non chiffrés que tu as le droit d’installer. Les apps chiffrées téléchargées depuis l’App Store ne fonctionnent pas, et toutes les apps ne s’exécutent pas correctement. Certaines fonctionnalités nécessitent une licence liée à l’appareil.
+
+Enfin, ALink Space n’ajoute aucune traduction à ton app : il permet seulement de lui présenter un autre réglage de langue et de région. Si ton app possède son propre sélecteur de langue, vérifie aussi la priorité entre ce choix interne et le réglage de la ROM. Exporte les ROM importantes avant de les supprimer, car la suppression efface leurs données.
