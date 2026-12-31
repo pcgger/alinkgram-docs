@@ -1,0 +1,38 @@
+---
+title: "Konum ve saat dilimi uyuşmadığında gözlem uygulamasını test etmek"
+description: "Eskişehir'de, yetişkin bir doğa gözlem grubu için kendi iOS uygulamanızı geliştirdiğinizi düşünün. Uygulama, kaydedilen her gözleme cihazın konumunu ve yerel saatini ekliyor.…"
+---
+
+# Konum ve saat dilimi uyuşmadığında gözlem uygulamasını test etmek
+
+> Açıklama: Bu uygulamanın geliştiricisiyim, Chao Zhang. Aşağıdaki örnek kurgusaldır.
+
+Eskişehir'de, yetişkin bir doğa gözlem grubu için kendi iOS uygulamanızı geliştirdiğinizi düşünün. Uygulama, kaydedilen her gözleme cihazın konumunu ve yerel saatini ekliyor. Bir kullanıcı telefonunda farklı bir saat dilimi bırakmış olabilir veya başka bir şehirde bulunan bir kayıt üzerinde çalışabilir. ALink Space 1.1.9 ile konum ve saat dilimini birbirinden ayrı ayarlayarak uygulamanın bu durumda ne gösterdiğini inceleyebilirsiniz.
+
+## İki ROM hazırlama
+
+ALink Space, iOS uygulamalarını ROM adı verilen ayrı ortamlarda çalıştırır. Her ROM'un kendi ana ekranı, uygulamaları ve verileri vardır. ALink Space bir sanal makine değildir; uygulamalar iPhone veya iPad üzerinde yerel olarak çalışır. [ROM'ların işleyişini](https://alinkgram.com/tr/space/#roms) ilgili sayfada görebilirsiniz.
+
+İlk ROM'u referans olarak kullanın. Bu ROM'da haritadan Eskişehir'de bir nokta seçin ve saat dilimini Türkiye olarak ayarlayın. İkinci ROM'da aynı konumu seçin, ancak saat dilimini Londra olarak değiştirin. Her iki ROM'da da aynı tarihi ve dili kullanın. Karşılaştırmayı kolaylaştırmak için test tarihini kış aylarından bir gün olarak belirleyin. Bu ayarlar yalnızca ilgili ROM'daki uygulamaları etkiler.
+
+## Gözlemleri karşılaştırma
+
+Her iki ROM'a uygulamanızın aynı test sürümünü yükleyin ve örnek bir gözlem oluşturun. Kayıt ekranında şu alanları kontrol edin:
+
+- Seçilen konumun uygulamanın beklediği şehirle eşleşip eşleşmediği.
+- Gösterilen saatin ROM'un saat dilimine karşılık gelip gelmediği.
+- Kaydın dışa aktarılan sürümünde saat dilimi bilgisinin bulunup bulunmadığı.
+
+ALink Space konumu ve zamanı sağlar; bu değerlerin nasıl yorumlanacağı sizin uygulamanıza bağlıdır. Örneğin uygulamanızın konuma göre saat dilimi önermesini istiyorsanız, bu davranışı kendi kodunuzda uygulamanız ve test etmeniz gerekir.
+
+## Gece yarısına yakın bir kayıt
+
+İkinci aşamada, gece yarısına yakın bir saat seçerek iki ROM'da farklı takvim günlerinin oluştuğu bir durumu deneyin. Uygulamanın günlük listesinde kayıtların hangi güne eklendiğine bakın. Testten önce her ROM'un anlık görüntüsünü alın. Böylece değişikliklerden sonra başlangıç durumuna dönüp aynı adımları tekrarlayabilirsiniz. Sonuçları saklamak isterseniz ROM'un tamamını bir dosyaya aktarabilirsiniz.
+
+Her denemeden sonra hangi ROM'da hangi ayarı kullandığınızı not edin. Bir sonraki denemede yalnızca bir ayarı değiştirirseniz, farklılığın kaynağını daha kolay belirleyebilirsiniz. Örnek kayıtlara da ayırt edici adlar vererek iki ROM'un sonuçlarını ayrı ayrı inceleyin.
+
+## Kurulum ve sınırlamalar
+
+ALink Space için iOS 15 veya üzeri bir iPhone ya da iPad gerekir. [İndirme sayfasında](https://alinkgram.com/tr/space/#download) belirtildiği gibi uygulamayı TrollStore ile yükleyebilir veya IPA dosyasını kendi geliştirici sertifikanızla ya da kişisel Apple ID'nizle imzalayarak yandan yükleyebilirsiniz. Geçerlilik süresi seçtiğiniz imzalama yöntemine bağlıdır.
+
+ALink Space uygulama sağlamaz. Yalnızca kullanma hakkınız olan şifrelenmemiş paketleri yükleyin; App Store'dan indirilen şifreli uygulamalar çalışmaz. Her uygulama düzgün çalışmayabilir ve cihazla ilişkilendirilen bir lisans gerekir. Sanal konum belirli bir noktayı gösterir; açık alanda hareket eden bir kullanıcının gerçek GPS davranışının yerini tutmaz. Testlerde kişisel gözlem kayıtları yerine örnek veriler kullanın.
