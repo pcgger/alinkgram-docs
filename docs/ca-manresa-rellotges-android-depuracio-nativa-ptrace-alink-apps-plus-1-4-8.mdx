@@ -1,0 +1,32 @@
+---
+title: "ALink Apps+ 1.4.8: depurar una app Android pròpia amb ptrace des d'una compilació de prova"
+description: "Suposem que mantens una aplicació Android en codi natiu per a un grup d'adults que ajusten rellotges mecànics a Manresa. L'aplicació escolta el tic-tac i calcula l'interval…"
+---
+
+# ALink Apps+ 1.4.8: depurar una app Android pròpia amb ptrace des d'una compilació de prova
+
+> Declaració: soc el desenvolupador, Chao Zhang. El cas següent és un escenari d'exemple.
+
+Suposem que mantens una aplicació Android en codi natiu per a un grup d'adults que ajusten rellotges mecànics a Manresa. L'aplicació escolta el tic-tac i calcula l'interval entre sons. En algunes proves, el resultat canvia sobtadament. Si l'error apareix dins de la part nativa, llegir els missatges de la interfície pot no ser suficient, i aleshores pot ajudar seguir l'execució amb un depurador.
+
+[ALink Apps+ 1.4.8](https://alinkgram.com/ca/apps/plus/#changelog) executa aplicacions Android a partir d'arxius APK en un iPhone o un iPad. Les notes d'aquesta versió esmenten millores de compatibilitat amb ptrace en aplicacions exigents, jocs i APK empaquetats. Això és un motiu per tornar a provar una sessió de depuració pròpia, però les notes no prometen que tots els depuradors o totes les operacions funcionin.
+
+## Preparar una compilació depurable
+
+Crea una compilació de prova de la teva aplicació amb símbols de depuració i amb l'opció de depuració activada. Prepara també tres enregistraments que hagis fet tu: un de regular, un amb pauses llargues i un amb soroll de fons. Així podràs repetir la mateixa entrada sense dependre del so de l'habitació.
+
+A partir de la versió 1.4.7, ALink Apps+ inclou depuració sense fil amb un servidor TCP adbd al port 5555. Està desactivada per defecte i és compatible amb l'adb oficial de Google per a shell, enviament i recepció d'arxius, instal·lació i redirecció de ports TCP. Activa-la durant la prova, preferiblement en una xarxa de confiança, i connecta-hi l'ordinador.
+
+## Una sessió curta, pas a pas
+
+Instal·la la compilació i envia els enregistraments a una carpeta de prova. Si el teu depurador permet connectar-se a un procés de la mateixa aplicació, posa un punt d'interrupció a la funció que calcula l'interval. Comença per l'enregistrament regular: comprova que el procés s'atura, llegeix els valors d'entrada i continua l'execució. Després repeteix-ho amb l'enregistrament que provoca el resultat estrany.
+
+Anota tres resultats per separat: si el depurador s'ha pogut connectar, si el punt d'interrupció ha funcionat i si l'aplicació ha continuat correctament després de desconnectar-lo. Aquesta separació ajuda a descriure el problema si alguna part falla. Si no pots adjuntar el depurador, no cal activar l'accés root per continuar aquest exercici; pots afegir temporalment missatges de registre a la teva compilació.
+
+Quan acabis, desactiva la depuració sense fil i elimina els arxius de prova que ja no necessitis. Pots copiar una línia breu del resultat amb el porta-retalls compartit i enganxar-la a les notes de l'iPhone. Abans de compartir registres, revisa que no continguin dades personals.
+
+## Instal·lació i limitacions
+
+Cal iOS 15 o posterior. La [pàgina d'instal·lació](https://alinkgram.com/ca/apps/plus/#install) explica com baixar el paquet i obrir-lo amb TrollStore des de l'app Fitxers, si la versió d'iOS admet TrollStore. També pots signar l'IPA amb el teu propi compte d'Apple Developer i instal·lar-lo mitjançant càrrega lateral. En aquest cas, afegeix primer l'UDID del dispositiu, activa Extended Virtual Addressing i Increased Memory Limit a l'App ID i crea un perfil de provisió nou.
+
+Amb la signatura de desenvolupador, les aplicacions van més lentes que amb TrollStore, de manera que una pausa del depurador no serveix per mesurar el rendiment. La plataforma Android necessita una llicència vinculada al dispositiu. Una vegada corregit el càlcul, torna a executar els tres enregistraments en un telèfon Android.
