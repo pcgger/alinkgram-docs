@@ -10,6 +10,8 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "Checking how an iPad app redraws when its window changes size", "href": "/en-madison-ios-orchestra-ipad-window-resize-alink-space-1-1-9"},
+        {"title": "Aynı iOS hatırlatma uygulamasının bildirimlerini farklı ROM'larda ayırt etmek", "href": "/tr-bursa-ios-seramik-firini-rom-bildirimleri-alink-space-1-1-9"},
         {"title": "Distinguere due copie della stessa app dal nome del dispositivo in ALink Space", "href": "/it-perugia-orto-ios-nome-modello-dispositivo-alink-space-1-1-9"},
         {"title": "Tancar l’entorn de prova d’una app d’iOS després d’una exposició temporal a Lleida", "href": "/ca-lleida-ios-exposicio-tancament-exportar-suprimir-rom-alink-space-1-1-9"},
         {"title": "기존 데이터를 남겨 두고 새 설치 주소로 첫 실행 화면 확인하기: ALink Space의 URL 설치", "href": "/ko-ulsan-yacht-ios-url-install-first-launch-alink-space-1-1-9"},

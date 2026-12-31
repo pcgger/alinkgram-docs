@@ -1,0 +1,38 @@
+---
+title: "Aynı iOS hatırlatma uygulamasının bildirimlerini farklı ROM'larda ayırt etmek"
+description: "Bursa'da kendi iOS uygulamasını geliştiren birini düşünelim. Uygulama, yetişkinlerin katıldığı seramik atölyeleri için fırın açılış saatlerini hatırlatıyor. Geliştirici, bir…"
+---
+
+# Aynı iOS hatırlatma uygulamasının bildirimlerini farklı ROM'larda ayırt etmek
+
+Bursa'da kendi iOS uygulamasını geliştiren birini düşünelim. Uygulama, yetişkinlerin katıldığı seramik atölyeleri için fırın açılış saatlerini hatırlatıyor. Geliştirici, bir ROM'da gerçekçi örnek verilerle günlük kullanım akışını, başka bir ROM'da ise henüz hiç kayıt eklenmemiş bir başlangıç durumunu incelemek istiyor. Bildirimler geldiğinde hangi ortamdan geldiklerini karıştırmaması gerekiyor.
+
+## Ayrı cihazlar gibi çalışan ROM'lar
+
+[ALink Space](https://alinkgram.com/tr/space/#roms), iPhone ve iPad'de iOS uygulamalarını ROM adı verilen ayrı ortamlarda çalıştırır. Her ROM'un kendi Ana Ekranı, uygulamaları ve verileri vardır. Bu bir sanal makine değildir; uygulamalar cihazınızda doğrudan çalışır. Aynı uygulamayı birkaç ROM'a yüklediğinizde her kopya kendi verilerini saklar.
+
+Her ROM'un ayrıca kendi Denetim Merkezi ve bildirimleri bulunur. Bu örnekte geliştirici iki ROM oluşturup bunlara "Atölye denemesi" ve "Boş başlangıç" adını verebilir. Ardından kendi uygulamasının aynı paketini her iki ROM'a yükler.
+
+## Deneme için hazırlık
+
+İlk ROM'da birkaç hayali fırın kaydı ekleyin ve her biri için uygulamanın kendi hatırlatma özelliğini açın. İkinci ROM'da herhangi bir kayıt oluşturmayın. Böylece ikinci ROM, bildirim beklenmeyen karşılaştırma ortamı olur.
+
+Her ROM için tarih ve saat, saat dilimi, dil ve bölge ayrı ayrı ayarlanabilir. Bu ayarlar yalnızca o ROM'daki uygulamalara uygulanır; fiziksel cihazın ayarlarını değiştirmez. İlk denemede iki ROM'u aynı saat diliminde tutmak, sonucu yorumlamayı kolaylaştırır. Daha sonra yalnızca bir ROM'un ayarını değiştirerek farkın nereden kaynaklandığına bakabilirsiniz.
+
+Denemeye başlamadan önce ilk ROM'un anlık görüntüsünü alın. Kayıtları silip farklı bir düzen denedikten sonra bu anlık görüntüye dönebilirsiniz. Uzun süre saklamak istediğiniz bir durum varsa ROM'un tamamını dosya olarak dışa aktarabilirsiniz.
+
+## Gözlem yaparken
+
+Her iki ROM'u sırayla açın ve bildirimlerin ilgili ortamda görünüp görünmediğini not edin. Bildirimi açtığınızda uygulamanın doğru kaydı gösterip göstermediğini kontrol edin. İkinci ROM boş kaldığı sürece orada ilk ROM'daki fırın adlarının görünmemesi gerekir.
+
+iPad kullanıyorsanız bir ROM içindeki uygulamalar pencerelerde açılır. Pencereleri taşıyabilir ve boyutlandırabilirsiniz. Bu özellik iPadOS'a özeldir. Notlarınızı tutarken ROM adını ve gözlem saatini yazmanız, sonraki tekrarlarda hangi sonucu hangi ortamda gördüğünüzü hatırlamanıza yardımcı olur.
+
+## Kurulum ve sınırlar
+
+[ALink Space'i resmî siteden indirin](https://alinkgram.com/tr/space/#download). Sitedeki güncel sürüm 1.1.9'dur ve iOS 15 veya üzeri gerekir. Paketi TrollStore ile yükleyebilir ya da kişisel Apple ID'niz veya geliştirici sertifikanızla imzalayabilirsiniz.
+
+ALink Space uygulama sağlamaz. Kullanma hakkınız olan şifrelenmemiş .ipa paketlerini Dosyalar'dan veya bir adresten yüklersiniz. Uygulamalar için TrollStore, kişisel Apple ID ya da geliştirici sertifikası arasından bir imzalama yöntemi seçersiniz.
+
+Her uygulama düzgün çalışmayabilir ve App Store'dan indirilen şifreli uygulamalar çalışmaz. İmzanın geçerlilik süresi kullandığınız imzalama yöntemine bağlıdır. Lisans tek bir cihaza bağlıdır. Bu nedenle önemli verileri yedekleyin ve bildirim davranışını yayımlamadan önce uygulamanızı kendi normal kurulum ortamında da kontrol edin.
+
+> Açıklama: Ben geliştirici Chao Zhang. Buradaki örnek kurgusaldır.

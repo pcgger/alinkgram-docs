@@ -1,0 +1,40 @@
+---
+title: "Checking how an iPad app redraws when its window changes size"
+description: "Suppose a developer in Madison maintains an iPad app for community orchestras. The app shows a rehearsal schedule beside a list of musicians. On a wide screen, the two parts…"
+---
+
+# Checking how an iPad app redraws when its window changes size
+
+Suppose a developer in Madison maintains an iPad app for community orchestras. The app shows a rehearsal schedule beside a list of musicians. On a wide screen, the two parts sit next to each other. On a narrow screen, the list should collapse into a single column. Before distributing a new build to other adults in the orchestra, the developer wants to see what happens at several intermediate widths.
+
+## Setting up a separate environment
+
+[ALink Space](https://alinkgram.com/space/#ipad) runs iOS apps on iPhone and iPad inside ROMs. Each ROM has its own Home Screen, apps and data. It is not a virtual machine: the apps run natively on the device. On iPad, apps in a ROM open in windows that you can move, resize, minimize and zoom. An app redraws as its window changes.
+
+The current version on the website is 1.1.9. It requires an iPhone or iPad running iOS 15 or later. Windows and the other desktop-style features are available on iPadOS, so this particular test needs an iPad.
+
+## Installing the app
+
+[Download the IPA from the official website](https://alinkgram.com/space/#download). Install it with TrollStore, or sign it with a personal Apple ID or a developer certificate. Validity periods and other signing limits depend on the method you choose.
+
+ALink Space does not supply apps. Create a ROM and import an unencrypted IPA that you have the right to use from Files, or install it from a URL. Inside ALink Space, choose one signing method: a personal Apple ID, a developer certificate or TrollStore.
+
+## Moving through different widths
+
+Add a few fictional rehearsals to the app, including one with an unusually long title. Take a snapshot of the ROM so you can return to this starting state later.
+
+Start with the window zoomed and note the layout. Then make the window narrower in small steps. Watch the point where the two columns become one. Common things to check are text running off the edge, buttons overlapping, and the selected rehearsal changing unexpectedly during the transition.
+
+With a rehearsal open for editing, resize the window again before saving. This shows whether the app keeps the text you entered while redrawing. Next, minimize the window and reopen the app from the Dock, which holds pinned apps, recently used apps and the App Library. Check whether the app returns to the screen you expected.
+
+## Comparing a second configuration
+
+The same app can run in several ROMs with separate data. A second ROM can use a different language or region, such as one whose translations produce longer labels. Repeat the resize sequence there to see whether a translated button still fits. Settings for a ROM apply only to the apps in that ROM and do not change the settings of your device.
+
+If you make unwanted changes while rearranging icons on the ROM's Home Screen, you can undo those editing steps. That undo history concerns the Home Screen, though; use the snapshot to return the app's test data to its earlier state.
+
+## Limitations
+
+Not every app works properly in ALink Space, and encrypted apps downloaded from the App Store cannot run. Some features need a licence, which is tied to your device. Resizing windows manually is useful for spotting visual problems, but it does not replace testing on the devices your users actually have. Export the ROM to a file if you need to keep the prepared test data as a backup.
+
+> Disclosure: I'm the developer, Chao Zhang. The situation described here is fictional.
