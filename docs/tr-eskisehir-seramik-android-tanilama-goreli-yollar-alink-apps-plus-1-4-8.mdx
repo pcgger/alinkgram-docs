@@ -1,0 +1,28 @@
+---
+title: "Kendi Android tanılama uygulamanızda göreli sistem yollarını ALink Apps+ ile denemek"
+description: "Açıklama: Ben geliştirici Chao Zhang."
+---
+
+# Kendi Android tanılama uygulamanızda göreli sistem yollarını ALink Apps+ ile denemek
+
+Açıklama: Ben geliştirici Chao Zhang.
+
+Eskişehir'de, küçük bir seramik atölyesindeki tablete kurulacak bir Android tanılama uygulaması geliştirdiğinizi düşünün. Uygulama, atölyedeki kayıt programının çalışma ortamını incelemek için bazı sistem dosyalarını okuyor. Kodun bir bölümü mutlak yollar kullanırken başka bir bölümü /proc, /sys veya /dev altındaki kaynaklara geçerli çalışma dizininden göreli yollarla ulaşıyor. İki yöntem farklı sonuç verirse hata raporu da yanıltıcı olabilir. Aşağıdaki senaryo, bu durumu ALink Apps+ 1.4.8 üzerinde nasıl karşılaştırabileceğinizi anlatıyor.
+
+## Sürüm 1.4.8'deki ilgili değişiklik
+
+ALink Apps+, elinizdeki APK dosyalarından Android uygulamalarını iPhone veya iPad'e yükler ve bir Linux terminali içerir. 1.4.8 sürüm notlarına göre /proc, /sys ve /dev için göreli yol çözümlemesi eklendi. Aynı sürümde /proc altında fdinfo, sched ve numa_maps desteği eklendi; /system ve /data izin yalıtımı da sıkılaştırıldı. Ayrıntılar [ALink Apps+ değişiklik notlarında](https://alinkgram.com/tr/apps/plus/#changelog) yer alıyor.
+
+## Karşılaştırmalı bir deneme hazırlamak
+
+Kendi uygulamanıza basit bir tanılama ekranı ekleyin. Bu ekran, önce mutlak bir yolla /proc/self/stat dosyasını okusun, ardından çalışma dizinini /proc olarak değiştirip self/stat göreli yolunu okusun. İki sonuçta da uygulamanın süreç kimliğinin aynı olup olmadığını karşılaştırın. Okumalar arasında zaman veya sayaç gibi alanlar değişebileceği için dosyanın tamamını birebir karşılaştırmak yerine önceden belirlediğiniz alanları seçin.
+
+Çalışma dizini süreç genelinde etkili olabileceğinden, denemeden önce mevcut dizini kaydedin ve deneme bitince geri alın. Bu sırada başka iş parçacıklarının dosya açması karışıklığa yol açabilir; bu nedenle ilk denemeyi uygulamanın boşta olduğu bir anda yapın. Uygulamanız /sys veya /dev altında salt okunur kaynaklara bakıyorsa, aynı karşılaştırmayı kendi test cihazınızda erişebildiğiniz kaynaklarla tekrarlayın.
+
+Üç sonucu ayrı ayrı not edin: başarıyla okunan kaynaklar, uygulamanın izin hatası aldığı kaynaklar ve bulunamayan yollar. Bir kaynağa erişilememesi tek başına göreli yol hatası anlamına gelmez; mutlak yolda da aynı izin hatası varsa neden erişim kısıtlaması olabilir. Gömülü Linux terminalinden çalışma dizinini kontrol edebilir, örnek dosyalar hazırlayabilirsiniz. Ekrandaki sonuçları paylaşmak için ortak pano ile Android uygulamasından kopyalayıp iOS'taki bir nota yapıştırabilirsiniz.
+
+## Kurulum ve sınırlar
+
+ALink Apps+ 1.4.8, iOS 15 veya sonraki bir sürümün yüklü olduğu iPhone ya da iPad gerektirir; paket yaklaşık 554 MB boyutundadır. TrollStore destekleyen bir cihazda paketi indirip Dosyalar uygulamasından TrollStore ile açarak kurabilirsiniz. Alternatif olarak IPA dosyasını kendi Apple geliştirici hesabınızla imzalayıp yandan yükleyebilirsiniz. Bunun için cihazı hesabınızın cihaz listesine ekleyin ve App ID için Extended Virtual Addressing ile Increased Memory Limit seçeneklerini etkinleştirin.
+
+Geliştirici imzasıyla kurulumda uygulama TrollStore'a göre daha yavaş çalışır. İki özellik etkin değilse uyumluluk modu kullanılır ve kullanılabilir bellek azalır. Android platformu cihaza bağlı bir lisans gerektirir. Bu tek deneme, farklı Android paketlerinin tüm sistem çağrılarını kapsamadığından kendi uygulamanızın kullandığı yolları ayrıca sınayın. Kurulum adımları için [kurulum bölümüne](https://alinkgram.com/tr/apps/plus/#install) bakabilirsiniz.
