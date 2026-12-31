@@ -1,0 +1,28 @@
+---
+title: "在 iPad 上核對離線地圖資料：用 ALink Apps+ 安裝自製 Android APK"
+description: "假設花蓮有一群成年的地質愛好者，自己寫了一個 Android 應用程式，用來記錄海邊的岩石與地層。資料包括離線地圖和照片，必須先放進應用程式才能在現場使用。開發者手邊有一支 iPhone 和一台 iPad，想確認 iPad 上的畫面和資料都能正常使用。下面以這個假設情境說明 ALink Apps+ 的操作。"
+---
+
+# 在 iPad 上核對離線地圖資料：用 ALink Apps+ 安裝自製 Android APK
+
+假設花蓮有一群成年的地質愛好者，自己寫了一個 Android 應用程式，用來記錄海邊的岩石與地層。資料包括離線地圖和照片，必須先放進應用程式才能在現場使用。開發者手邊有一支 iPhone 和一台 iPad，想確認 iPad 上的畫面和資料都能正常使用。下面以這個假設情境說明 ALink Apps+ 的操作。
+
+## 選擇安裝方式
+
+官方頁面目前顯示的版本是 ALink Apps+ 1.4.8，安裝檔約 554 MB，需要 iOS 15 或更新版本的 iPhone 或 iPad。若裝置的系統支援 TrollStore，可以下載安裝檔，在「檔案」App 裡用 TrollStore 開啟並安裝。這種方式速度較快，簽署也不會到期。
+
+如果無法使用 TrollStore，就用自己的 Apple 開發者帳號簽署 IPA 後側載。裝置要先以 UDID 加入該帳號的裝置清單。建議為 App ID 開啟 Extended Virtual Addressing 和 Increased Memory Limit，再產生新的描述檔；否則會進入較慢、可用記憶體較少的相容模式。開發者簽署一年有效，執行速度仍比 TrollStore 慢。個人 Apple ID 也能簽署，但會使用相容模式，而且每七天要重新簽署。Android 平台需要在 App 內啟用綁定裝置的授權。詳情請看 [ALink Apps+ 安裝說明](https://alinkgram.com/zh-hant/apps/plus/#install)。
+
+## 安裝自己的 APK 並檢查資料
+
+接著安裝自己建置的地質記錄應用程式 APK。如果這個應用程式分成多個安裝包，並附帶 OBB 資料，ALink Apps+ 支援 .xapk、.apks、.apkm 分包與 OBB。離線地圖比較大時，可以先在設定中調整 Android 的儲存容量。
+
+地圖準備好後，開啟幾個不同區域，轉動 iPad 看看畫面是否配合大螢幕。再到戶外用手機的相機拍攝一塊岩石，確認 Android 應用程式能使用相機，並把照片存進對應的觀察紀錄。iPad 與 iPhone 的安裝方式和系統條件可能不同，測試時建議記下每台裝置用的是哪一種安裝方式。
+
+## 用 Linux 終端機比對校驗碼
+
+ALink Apps+ 內建 Linux 終端機。開發者可以在終端機裡保存一份測試用的資料檔副本，執行 sha256sum 計算校驗碼，再和電腦上產生的值比對。如果兩邊一致，代表這份副本與原始檔案相同；這只能證明檔案內容一致，不能證明應用程式一定能讀懂檔案格式，所以仍要回到應用程式裡開啟地圖。終端機中的結果可以記下來，之後換成另一版資料時再做同樣的檢查。
+
+使用時也要注意，程式、檔案和應用程式資料留在裝置上；使用統計與當機報告可以在設定中關閉。各款 Android 應用程式的相容情況不同，建議到沒有網路的現場之前，先在室內把整個流程試一遍。更多功能見 [ALink Apps+ 功能介紹](https://alinkgram.com/zh-hant/apps/plus/#features)。
+
+> 揭露：我是開發者 Chao Zhang。文中情境為假設的示範。
