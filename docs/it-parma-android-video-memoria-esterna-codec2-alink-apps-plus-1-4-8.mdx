@@ -1,0 +1,34 @@
+---
+title: "Salvare un video nella memoria esterna durante l’elaborazione: una prova con ALink Apps+ 1.4.8"
+description: "Immagina di sviluppare un’app Android per un circolo di Parma che raccoglie brevi video delle proprie attività teatrali. L’app converte una clip di prova in più passaggi…"
+---
+
+# Salvare un video nella memoria esterna durante l’elaborazione: una prova con ALink Apps+ 1.4.8
+
+> Dichiarazione: sono lo sviluppatore, Chao Zhang. L’app e la situazione descritte sono un esempio inventato.
+
+Immagina di sviluppare un’app Android per un circolo di Parma che raccoglie brevi video delle proprie attività teatrali. L’app converte una clip di prova in più passaggi paralleli e, nello stesso momento, salva un file video e un file di testo nella memoria esterna di Android. Se la memoria esterna non viene montata, il salvataggio può rimanere in attesa anche quando la conversione sembra procedere.
+
+ALink Apps+ 1.4.8 ha corretto un crash multithread di Codec2 che poteva bloccare il montaggio della memoria esterna emulata (emulated;0). Puoi usare questa versione per controllare il comportamento della tua app su iPhone o iPad.
+
+## Installazione
+
+Serve un iPhone o un iPad con iOS 15 o successivo. Scarica il pacchetto dalle [istruzioni di installazione di ALink Apps+](https://alinkgram.com/it/apps/plus/#install). Con un dispositivo compatibile, apri il pacchetto dall’app File tramite TrollStore e installalo. In alternativa, firma l’IPA con il tuo account Apple Developer: prima devi aggiungere l’UDID del dispositivo al tuo account. Poi installa l’APK della tua applicazione.
+
+## Preparare la prova
+
+Usa una clip breve che hai registrato tu, senza persone che non abbiano dato il consenso. Prepara la tua app in modo che registri tre eventi distinti: memoria esterna disponibile, conversione terminata e scrittura dei file completata. Separare gli eventi aiuta a capire in quale punto si ferma un’eventuale prova.
+
+- Esegui prima una conversione che salvi il risultato nella memoria interna dell’app, come riferimento.
+- Ripeti la stessa conversione salvando video e testo nella memoria esterna.
+- Infine, avvia la conversione e, mentre è in corso, prova a leggere un file già presente nella memoria esterna.
+
+Per ogni tentativo annota il tempo e il risultato. Al termine, apri il video salvato e controlla che abbia la durata prevista e che il file di testo contenga i dati corretti. Puoi copiare gli appunti dalla tua app Android negli appunti condivisi e incollarli in una nota di iOS.
+
+Se qualcosa non va, chiudi l’app dalle applicazioni recenti e ripeti un solo caso alla volta. Evita di cambiare contemporaneamente clip, formato e destinazione del salvataggio.
+
+## Limiti
+
+La correzione riguarda un problema specifico e non garantisce che ogni codec o ogni app funzioni. Se la memoria risulta insufficiente, puoi regolare la dimensione dello spazio Android nelle impostazioni, ma aumentare lo spazio non risolve necessariamente un errore dell’app. La piattaforma Android richiede una licenza da attivare nell’app. Con la firma tramite account sviluppatore le app sono più lente rispetto a TrollStore; TrollStore, invece, funziona solo sulle versioni di iOS che lo supportano.
+
+Il dettaglio della correzione si trova nel [registro delle modifiche di ALink Apps+](https://alinkgram.com/it/apps/plus/#changelog).

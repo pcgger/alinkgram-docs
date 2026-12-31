@@ -1,0 +1,28 @@
+---
+title: "Mateixa llengua, unitats diferents: provar una app d’iOS amb ALink Space"
+description: "Una aplicació pot tenir tota la interfície en anglès i, tot i això, mostrar les quantitats de manera diferent segons la regió. Imagina que desenvolupes una app d’iOS perquè un…"
+---
+
+# Mateixa llengua, unitats diferents: provar una app d’iOS amb ALink Space
+
+> Declaració: soc el desenvolupador, Chao Zhang. L’aplicació i la situació d’aquest article són un exemple fictici.
+
+Una aplicació pot tenir tota la interfície en anglès i, tot i això, mostrar les quantitats de manera diferent segons la regió. Imagina que desenvolupes una app d’iOS perquè un grup de ciclistes adults de Reus anoti les seves sortides. L’app desa internament la distància en quilòmetres i, si l’usuari no ha triat cap unitat, proposa quilòmetres o milles segons la regió del dispositiu. Si només canvies l’idioma durant les proves, aquest comportament pot passar desapercebut.
+
+## Preparar dos entorns
+
+A ALink Space 1.1.9, cada ROM té la seva pròpia pantalla d’inici, apps i dades, i també idioma i regió propis. Crea dues ROM amb l’anglès com a idioma: una amb la regió dels Estats Units i l’altra amb la regió de l’Índia, per exemple. Comprova abans quines unitats espera la teva app per a cada combinació; el resultat depèn de com hagis programat aquesta lògica.
+
+Necessites un iPhone o un iPad amb iOS 15 o posterior. Pots instal·lar ALink Space amb TrollStore o signar l’IPA amb el teu propi compte de desenvolupador. Cada manera de signar té les seves regles de validesa. Després, instal·la a cada ROM el paquet sense xifrar de la teva app des de Fitxers.
+
+## Un recorregut, diverses comprovacions
+
+Introdueix a les dues ROM una sortida de 10 quilòmetres, si la unitat proposada és el quilòmetre, o de 6,2 milles, si és la milla, i anota el valor que mostra la fitxa. Obre també un registre que contingui un valor conegut per comprovar la conversió. No facis servir només el mateix número arreu sense mirar la unitat que hi ha al costat: 10 quilòmetres i 10 milles són distàncies diferents.
+
+Fes una instantània de cada ROM abans de continuar. Després, si la teva app permet escollir manualment les unitats, selecciona quilòmetres a totes dues. Tanca i torna a obrir l’app per veure si respecta la tria de l’usuari per damunt de la preferència regional. També pots canviar la regió d’una ROM i comprovar que els registres existents no es converteixen dues vegades.
+
+## Límits de la prova
+
+Els ajustos de cada ROM només afecten les apps d’aquella ROM i no canvien els ajustos del dispositiu. ALink Space no és una màquina virtual: les apps s’executen directament al dispositiu, de manera que aquesta prova no reprodueix un altre maquinari. No totes les apps funcionen correctament, i les apps xifrades baixades de l’App Store no s’hi poden executar. ALink Space no proporciona apps; cal fer servir paquets que tinguis dret a utilitzar.
+
+Trobaràs els ajustos disponibles a la secció d’[entorn d’ALink Space](https://alinkgram.com/ca/space/#environment) i el paquet a la [pàgina de baixada](https://alinkgram.com/ca/space/#download).
