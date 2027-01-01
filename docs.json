@@ -10,6 +10,9 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "직접 선택한 동네와 현재 위치가 다를 때: 전주 장터 안내 iOS 앱 테스트", "href": "/ko-jeonju-sijang-seontaek-hyeonjae-wichi-ios-alink-space-1-1-9"},
+        {"title": "Exportdateien über Kindprozesse: eine eigene Android-App in Weimar testen", "href": "/de-weimar-kindprozesse-export-android-alink-apps-plus-1-4-8"},
+        {"title": "Cómo separar los comentarios privados de una novela inédita en Querétaro", "href": "/es-mx-queretaro-novela-inedita-chat-secreto-telegram-alinkgram"},
         {"title": "Konum ve saat dilimi uyuşmadığında gözlem uygulamasını test etmek", "href": "/tr-eskisehir-konum-saat-dilimi-uyusmazligi-ios-alink-space-1-1-9"},
         {"title": "Проверка перехода между меню и полноэкранным видео в ALink Apps+ 1.4.8", "href": "/ru-saratov-polnoekrannoe-video-povorot-android-alink-apps-plus-1-4-8"},
         {"title": "Ręczne zapisywanie wybranych wiadomości z rozmowy o renowacji dworca w Siedlcach", "href": "/pl-siedlce-reczne-zapisywanie-wiadomosci-nas-telegram-alinkgram"},

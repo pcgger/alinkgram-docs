@@ -1,0 +1,34 @@
+---
+title: "Exportdateien über Kindprozesse: eine eigene Android-App in Weimar testen"
+description: "Angenommen, du entwickelst für eine Drechslerwerkstatt in Weimar eine Android-App, die Messwerte von Holzstücken erfasst. Beim Export startet die App einen Kindprozess, der aus…"
+---
+
+# Exportdateien über Kindprozesse: eine eigene Android-App in Weimar testen
+
+> Offenlegung: Ich bin der Entwickler, Chao Zhang. Das beschriebene Szenario ist ein angenommenes Beispiel.
+
+Angenommen, du entwickelst für eine Drechslerwerkstatt in Weimar eine Android-App, die Messwerte von Holzstücken erfasst. Beim Export startet die App einen Kindprozess, der aus den gespeicherten Werten eine Datei erzeugt. Gleichzeitig liest ein weiterer Thread neue Messwerte ein. Gerade bei mehreren aktiven Threads kann das Starten eines Kindprozesses hängen bleiben. Hier geht es darum, diesen Ablauf gezielt zu prüfen.
+
+## ALink Apps+ installieren
+
+ALink Apps+ 1.4.8 läuft auf iPhone und iPad mit iOS 15 oder neuer. Das Installationspaket ist etwa 554 MB groß. Unterstützt dein Gerät TrollStore, lädst du das Paket herunter und öffnest es in der Dateien-App mit TrollStore. Andernfalls signierst du die IPA-Datei mit deinem eigenen Apple-Entwicklerkonto und installierst sie per Sideloading. Dafür musst du das Gerät vorher mit seiner UDID in die Geräteliste deines Entwicklerkontos eintragen. Mit Entwicklersignatur läuft die Umgebung langsamer als mit TrollStore, weil der Code nicht vorab in den Code des Geräts übersetzt wird. Für Android ist eine Lizenz erforderlich.
+
+## Was sich in Version 1.4.8 geändert hat
+
+Laut [Änderungsprotokoll von ALink Apps+](https://alinkgram.com/de/apps/plus/#changelog) wurde in Version 1.4.8 ein Deadlock bei fork in mehrthreadigen Prozessen behoben. Außerdem enthält die Version eine Isolierung von Dateideskriptoren pro Thread. Ob deine eigene App davon profitiert, zeigt erst ein Test mit ihrem tatsächlichen Exportablauf.
+
+## Einen wiederholbaren Test aufbauen
+
+Installiere die APK deiner App und lege einen festen Satz von Testdaten an, zum Beispiel zwanzig Holzstücke mit Länge, Durchmesser und Holzart. Schreibe in dein Testprotokoll, welche Version von ALink Apps+ du verwendest und wie du sie installiert hast.
+
+Exportiere zunächst einmal, während keine Messung läuft. Notiere, ob der Kindprozess startet, ob er sich beendet und ob die Datei alle zwanzig Einträge enthält. Starte danach die Erfassung und exportiere mehrmals hintereinander, während weiterhin neue Werte hinzukommen. Baue in deine App eine Zeitbegrenzung für den Export ein, damit ein hängender Vorgang als Fehler sichtbar wird und du nicht unbegrenzt warten musst.
+
+Wiederhole den Test mit einer leeren Datenliste und mit einer deutlich größeren Liste. Prüfe außerdem, was passiert, wenn der Export abgebrochen wird: Bleibt eine unvollständige Datei zurück, und kann der nächste Export trotzdem starten? Das sind Fragen an deine eigene App; das Update beantwortet sie nicht automatisch.
+
+Über die gemeinsame Zwischenablage kannst du Fehlermeldungen zwischen Android und iOS kopieren. Mit dem integrierten Linux-Terminal lassen sich zusätzliche Testdaten vorbereiten. Schließe die App zwischendurch über die Ansicht der zuletzt verwendeten Apps, um auch einen erneuten Start einzubeziehen.
+
+## Grenzen des Tests
+
+Ein erfolgreicher Durchlauf beweist nicht, dass nie wieder ein Hänger auftritt, denn solche Fehler hängen oft vom zeitlichen Ablauf ab. Vermerke deshalb, wie viele Durchläufe du gemacht hast. Nicht jede Android-App funktioniert in ALink Apps+, und die Ergebnisse können je nach Installationsart abweichen. Teste wichtige Änderungen zusätzlich auf einem Android-Gerät.
+
+Die Voraussetzungen und Installationsschritte findest du unter [ALink Apps+ installieren](https://alinkgram.com/de/apps/plus/#install).
