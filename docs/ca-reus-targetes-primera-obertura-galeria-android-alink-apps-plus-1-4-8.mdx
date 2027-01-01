@@ -1,0 +1,32 @@
+---
+title: "La primera obertura d'una aplicació Android: provar l'inici i l'accés a la galeria amb ALink Apps+"
+description: "Imagina que a Reus desenvolupes una aplicació Android amb què adults poden crear targetes amb frases escrites a mà per a un club de lectura. La primera vegada que s'obre,…"
+---
+
+# La primera obertura d'una aplicació Android: provar l'inici i l'accés a la galeria amb ALink Apps+
+
+> Declaració: soc el desenvolupador, Chao Zhang.
+
+Imagina que a Reus desenvolupes una aplicació Android amb què adults poden crear targetes amb frases escrites a mà per a un club de lectura. La primera vegada que s'obre, encara no hi ha cap targeta desada. Vols comprovar tot el recorregut inicial: obrir l'aplicació, crear una targeta, desar-la com a imatge i trobar-la després a la galeria. Aquest exemple mostra com organitzar aquesta prova amb ALink Apps+ 1.4.8.
+
+## Anota què ha de veure una persona nova
+
+ALink Apps+ instal·la aplicacions Android a partir dels APK que tens. La versió actual és la 1.4.8, ocupa uns 554 MB i necessita iOS 15 o posterior. Abans de començar, escriu els passos de la prova i el resultat esperat de cadascun. Per exemple, la pantalla inicial hauria de mostrar una llista buida i un botó per crear la primera targeta, sense deixar espais que semblin un error de càrrega.
+
+Obre l'aplicació acabada d'instal·lar i observa la transició fins a la pantalla inicial. La versió 1.4.5 va corregir tancaments inesperats del fil de renderització en obrir per primera vegada la galeria o la pantalla d'inici. També va reduir els flaixos negres breus en tocar aplicacions i navegar pels ajustos natius d'Android. Si la teva aplicació es tanca, anota en quin pas passa i conserva aquesta informació per revisar el teu codi.
+
+## Crea i desa la primera targeta
+
+Escriu una frase de prova sense dades personals i desa la targeta amb la funció d'exportació de la teva aplicació. Si Android demana permís per accedir a fotografies o fitxers, anota quin permís sol·licita i què fa l'aplicació si el rebutges. Aquest comportament depèn també de com hagis implementat els permisos.
+
+ALink Apps+ inclou una aplicació pròpia de fotos i galeria des de la versió 1.4.4. Obre-la i comprova si hi apareix la imatge, si el text es llegeix i si l'orientació és correcta. Repeteix la prova amb una targeta horitzontal. Si la imatge no hi és, revisa on la desa la teva aplicació; el terminal Linux inclòs pot ajudar-te a examinar els fitxers i els registres de prova.
+
+## Torna a obrir l'aplicació
+
+Fes servir la tecla d'inici i torna a l'aplicació de targetes. Després, tanca-la des de les aplicacions recents i obre-la de nou. La versió 1.4.8 va afegir un botó per tancar cada targeta de la vista d'aplicacions recents i va corregir fotogrames antics o negres en canviar d'aplicació. Comprova que ara l'aplicació mostra la targeta desada en lloc de la pantalla buida inicial. Pots consultar els canvis a l'[historial de versions](https://alinkgram.com/ca/apps/plus/#changelog).
+
+## Instal·lació i limitacions
+
+Descarrega ALink Apps+ des de la [pàgina d'instal·lació](https://alinkgram.com/ca/apps/plus/#install). Amb TrollStore, obre el paquet des de l'app Fitxers i instal·la'l; TrollStore només funciona en determinades versions d'iOS. També pots signar l'IPA amb el teu compte de desenvolupador d'Apple i instal·lar-lo lateralment. Cal afegir-hi abans el dispositiu i activar Extended Virtual Addressing i Increased Memory Limit per a l'App ID.
+
+La instal·lació amb signatura de desenvolupador és més lenta que amb TrollStore, perquè no tradueix el codi al codi natiu del dispositiu. Si falten aquestes capacitats, o si utilitzes un Apple ID personal, funciona en mode de compatibilitat, amb menys memòria i menys velocitat. La signatura d'un Apple ID personal caduca al cap de set dies. Android necessita una llicència vinculada al dispositiu.
