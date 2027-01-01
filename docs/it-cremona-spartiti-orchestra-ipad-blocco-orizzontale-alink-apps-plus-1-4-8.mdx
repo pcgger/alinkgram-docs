@@ -1,0 +1,36 @@
+---
+title: "Un leggio digitale per un'orchestra amatoriale: provare il blocco orizzontale su iPad con ALink Apps+"
+description: "Immagina di sviluppare a Cremona un'app Android per un'orchestra amatoriale di adulti. L'app mostra gli spartiti e permette di cambiare pagina. Durante le prove, alcuni…"
+---
+
+# Un leggio digitale per un'orchestra amatoriale: provare il blocco orizzontale su iPad con ALink Apps+
+
+> Dichiarazione: sono lo sviluppatore, Chao Zhang. La situazione descritta è un esempio ipotetico.
+
+Immagina di sviluppare a Cremona un'app Android per un'orchestra amatoriale di adulti. L'app mostra gli spartiti e permette di cambiare pagina. Durante le prove, alcuni musicisti appoggiano l'iPad su un leggio inclinato, mentre altri lo tengono quasi in piano per annotare le diteggiature. Vuoi capire come si comporta l'app quando il dispositivo cambia orientamento, senza interrompere la lettura della musica.
+
+## Preparare gli spartiti di prova
+
+[ALink Apps+](https://alinkgram.com/it/apps/plus/#features) esegue app Android a partire dai file APK forniti dall'utente. La versione 1.4.8 richiede iOS 15 o successivo. Prepara una build con qualche brano che hai il diritto di usare: una pagina in formato verticale, una in formato orizzontale e un brano composto da più pagine. Aggiungi a ogni pagina un numero ben visibile, così è facile accorgersi se l'app torna all'inizio dopo una rotazione.
+
+Nella versione 1.4.3 è stato corretto un problema per cui la rotazione di contenuti orizzontali o a schermo intero poteva riportare alla schermata iniziale. La versione 1.4.6 ha aggiunto il blocco della modalità orizzontale su iPad, chiamato iPad Lock Landscape.
+
+## Confrontare le due configurazioni
+
+Inizia con l'iPad senza blocco dell'orientamento. Apri il secondo spartito, vai a una pagina centrale e ruota lentamente il dispositivo. Controlla se la pagina resta la stessa e se il contenuto si adatta allo schermo più grande. Poi attiva iPad Lock Landscape e ripeti la prova, inclinando l'iPad come farebbe un musicista durante una pausa.
+
+Annota in una piccola tabella la configurazione, la pagina aperta prima del movimento e quella visibile dopo. Se nella tua app esiste anche un'impostazione interna per l'orientamento, provala separatamente: in questo modo puoi capire quale controllo influenza il risultato.
+
+La modalità a schermo intero si può attivare per singola app dal menu introdotto con la versione 1.4.4. Prova uno spartito con entrambe le impostazioni e osserva i margini. Nelle parti chiare della pagina, verifica che i numeri e le indicazioni musicali ai bordi non risultino difficili da distinguere vicino alle icone di stato di iOS.
+
+## Passare a un'altra schermata tra un brano e l'altro
+
+Apri l'elenco dei brani, torna allo spartito e usa il tasto Recenti di Android per passare a un'altra app, per esempio un accordatore che hai realizzato tu. La versione 1.4.8 ha corretto la visualizzazione di fotogrammi residui dell'app precedente durante il passaggio tra app e ha aggiunto un pulsante per chiudere le singole schede delle app recenti.
+
+Se ti servono annotazioni scritte in un'app iOS, puoi copiarle e incollarle nell'app Android tramite gli appunti condivisi. Prova per esempio una breve indicazione come "ripetere dalla battuta dodici" e controlla che venga salvata insieme al brano corretto.
+
+## Come installare e quali limiti considerare
+
+Dalla [pagina di installazione di ALink Apps+](https://alinkgram.com/it/apps/plus/#install) scarica il pacchetto. Se il dispositivo supporta TrollStore, apri il file dall'app File con TrollStore e installalo. In alternativa, firma l'ipa con il tuo account sviluppatore Apple e installala. In questo secondo caso devi prima registrare il UDID del dispositivo e attivare per l'App ID le funzionalità Extended Virtual Addressing e Increased Memory Limit. Senza queste funzionalità le app usano una modalità di compatibilità più lenta, con meno memoria.
+
+La firma con account sviluppatore comporta un'esecuzione più lenta rispetto a TrollStore, perché il codice non viene tradotto nel codice nativo del dispositivo. La piattaforma Android richiede una licenza.

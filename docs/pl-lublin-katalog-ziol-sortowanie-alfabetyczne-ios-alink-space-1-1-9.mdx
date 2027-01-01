@@ -1,0 +1,36 @@
+---
+title: "Od Ą do Ż: sprawdzanie sortowania polskich nazw ziół w osobnych ROM-ach ALink Space"
+description: "Załóżmy, że w Lublinie tworzysz aplikację na iOS dla dorosłych uczestników warsztatów zielarskich. Aplikacja zawiera katalog roślin, który można sortować alfabetycznie i…"
+---
+
+# Od Ą do Ż: sprawdzanie sortowania polskich nazw ziół w osobnych ROM-ach ALink Space
+
+> Informacja: jestem twórcą aplikacji, Chao Zhang. Opisana sytuacja jest przykładem fikcyjnym.
+
+Załóżmy, że w Lublinie tworzysz aplikację na iOS dla dorosłych uczestników warsztatów zielarskich. Aplikacja zawiera katalog roślin, który można sortować alfabetycznie i przeszukiwać po nazwie. Chcesz sprawdzić, jak zachowają się polskie litery, gdy urządzenie jest ustawione na język polski, a jak wtedy, gdy użytkownik wybierze inny język.
+
+## Lista testowa z trudniejszymi nazwami
+
+Przygotuj niewielki zestaw danych ze zwykłymi nazwami roślin, takimi jak arcydzięgiel, biedrzeniec, czosnek, łoboda, lubczyk, łopian, melisa, żywokost i szałwia. Dodaj też tę samą nazwę zapisaną wielkimi i małymi literami oraz wariant bez znaków diakrytycznych. Zapisz wcześniej kolejność, której oczekujesz od swojej aplikacji.
+
+[ALink Space](https://alinkgram.com/pl/space/#environment) w wersji 1.1.9 pozwala uruchamiać aplikacje iOS w oddzielnych ROM-ach na iPhonie i iPadzie z systemem iOS 15 lub nowszym. Każdy ROM ma własny język i region. Ustawienie to dotyczy tylko aplikacji w danym ROM-ie i nie zmienia ustawień urządzenia.
+
+## Porównanie języka polskiego i angielskiego
+
+Utwórz jeden ROM z językiem polskim i regionem Polska, a drugi z językiem angielskim. Zainstaluj w obu tę samą wersję swojej aplikacji. Ponieważ każdy ROM przechowuje własne dane, możesz wczytać identyczny katalog początkowy i później zmieniać wpisy w jednym środowisku bez wpływu na drugie.
+
+Otwórz katalog w obu ROM-ach i porównaj wyniki z zapisaną kolejnością. Sprawdź, czy twoja aplikacja sortuje według bieżących ustawień regionalnych, czy według stałego języka. Następnie wyszukaj "lopian" bez polskich znaków. Wynik zależy od tego, jak zaprojektowano wyszukiwarkę: zdecyduj, czy użytkownik powinien znaleźć "łopian", i zapisz tę decyzję w przypadkach testowych.
+
+Przed zmianą danych zrób migawkę każdego ROM-u. Jeśli dodasz nowy wpis lub zmienisz sposób sortowania i zechcesz rozpocząć od początku, przywróć wcześniejszy stan. Możesz też wyeksportować cały ROM do pliku jako kopię zapasową.
+
+## Więcej miejsca na porównanie na iPadzie
+
+Na iPadzie aplikacje w ROM-ie otwierają się w oknach. Możesz zmienić rozmiar okna katalogu i sprawdzić, czy po przejściu z listy do szczegółów rośliny oraz po powrocie zachowana zostaje wybrana kolejność. Okna są funkcją iPadOS; na iPhonie wykonaj tę samą próbę na pełnym ekranie.
+
+ALink Space nie jest maszyną wirtualną. Aplikacje działają bezpośrednio na urządzeniu, więc ustawienia ROM-u służą do sprawdzania zachowania konkretnej aplikacji, a nie do emulowania innego sprzętu.
+
+## Instalacja i ograniczenia
+
+Pobierz ALink Space ze [strony pobierania](https://alinkgram.com/pl/space/#download). Zainstaluj go przez TrollStore albo podpisz plik ipa własnym kontem deweloperskim i zainstaluj metodą sideloading. Czas ważności podpisu zależy od wybranej metody.
+
+ALink Space nie dostarcza aplikacji. Możesz dodawać niezaszyfrowane pliki ipa, do których masz prawa, na przykład własną kompilację, z aplikacji Pliki lub z adresu URL. Zaszyfrowane aplikacje pobrane z App Store nie uruchomią się. Nie każda aplikacja działa prawidłowo. Potrzebna jest też licencja przypisana do urządzenia, a ważne dane warto regularnie eksportować.
