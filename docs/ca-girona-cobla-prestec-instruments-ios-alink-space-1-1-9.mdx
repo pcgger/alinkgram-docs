@@ -1,0 +1,32 @@
+---
+title: "Preparar la demostració d’una app d’iOS per a una cobla amb ALink Space"
+description: "Imaginem una desenvolupadora de Girona que ha creat una app d’iOS perquè una cobla organitzi els préstecs d’instruments. Els músics hi consulten quin instrument tenen assignat,…"
+---
+
+# Preparar la demostració d’una app d’iOS per a una cobla amb ALink Space
+
+> Aquest article l’ha escrit el desenvolupador d’ALink Space. La situació que es descriu és un exemple.
+
+Imaginem una desenvolupadora de Girona que ha creat una app d’iOS perquè una cobla organitzi els préstecs d’instruments. Els músics hi consulten quin instrument tenen assignat, i la persona responsable hi registra les devolucions. Abans d’un assaig, vol ensenyar l’app tant des del punt de vista d’un músic com des del de la persona responsable. Pot preparar-ho amb ALink Space 1.1.9.
+
+## Dos dispositius separats al mateix iPhone o iPad
+
+ALink Space executa apps d’iOS a l’iPhone i a l’iPad dins de ROM. Cada ROM és un dispositiu independent, amb la seva pantalla d’inici, les seves apps i les seves dades. També té el seu propi model de dispositiu, idioma, zona horària, ubicació i servidor intermediari. No és una màquina virtual: les apps s’executen de manera nativa al dispositiu.
+
+La desenvolupadora crea una ROM anomenada «Músic» i una altra anomenada «Responsable». Instal·la la mateixa app en totes dues i hi inicia sessions de prova diferents. Cada còpia conserva les seves dades, de manera que pot mostrar primer la llista d’un músic i després el registre complet de préstecs. A [la secció de ROM d’ALink Space](https://alinkgram.com/ca/space/#roms) s’explica aquesta separació.
+
+Per a la presentació, tria un model diferent per a cada ROM. Posa l’app principal a la pantalla d’inici i agrupa les apps auxiliars en una carpeta. Si vol canviar l’aspecte de les icones, pot importar un paquet d’icones en format ZIP per a aquella ROM.
+
+## Descarregar i instal·lar
+
+La versió actual, 1.1.9, requereix un iPhone o un iPad amb iOS 15 o posterior. Es pot descarregar el fitxer IPA d’ALink Space des del lloc web oficial, on també hi ha l’opció d’instal·lar-lo amb TrollStore. ALink Space admet tres maneres de signar: un Apple ID personal, un certificat de desenvolupador o TrollStore. Un cop configurat, es poden importar altres fitxers IPA des de l’app Fitxers o instal·lar-los mitjançant una URL. Algunes funcions necessiten una llicència vinculada al dispositiu. Tota aquesta informació és a la [pàgina de descàrrega d’ALink Space](https://alinkgram.com/ca/space/#download).
+
+## Conservar l’estat inicial de la demostració
+
+Quan les dues ROM tenen les dades fictícies preparades, la desenvolupadora fa una instantània de cadascuna. Durant la presentació, registra la devolució d’un flaviol a la ROM de la persona responsable. Després pot tornar a la instantània per repetir el mateix recorregut amb un altre grup de músics.
+
+Si una altra persona del grup ha de fer la presentació amb un dispositiu diferent, es pot exportar tota la ROM a un fitxer. L’exportació també serveix com a còpia de seguretat. A l’iPad, les apps es poden obrir en finestres i mostrar les dues perspectives costat a costat; les finestres són una funció d’iPadOS.
+
+## Limitacions que cal tenir en compte
+
+No totes les apps funcionen correctament. Les apps xifrades descarregades de l’App Store no es poden executar, i la caducitat de la signatura depèn del mètode utilitzat. Cal fer servir paquets que tinguis dret a instal·lar, com ara una app pròpia. Les ROM, les apps i les dades es queden al dispositiu, i ALink Space no recull estadístiques d’ús.
