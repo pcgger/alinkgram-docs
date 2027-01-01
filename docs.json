@@ -10,6 +10,9 @@
     {
       "group": "Notes",
       "pages": [
+        {"title": "Streaming a rehearsal recording from your home NAS at another venue with ALinkgram", "href": "/en-bristol-orchestra-rehearsal-video-remote-nas-tailscale-telegram-alinkgram"},
+        {"title": "Einen abgeschlossenen Testlauf entfernen, ohne die Arbeitsdaten zu verlieren: ALink Space 1.1.9", "href": "/de-kassel-orchester-workshop-rom-exportieren-loeschen-alink-space-1-1-9"},
+        {"title": "二つの自作Androidアプリに別々のテストデータを渡す：ALink Apps+ 1.4.8のワイヤレスデバッグ", "href": "/ja-hakodate-tetsudo-mokei-wireless-adb-file-transfer-alink-apps-plus-1-4-8"},
         {"title": "İki kulüpte ödünç verilen eşyaları tek listede takip etmek: ALinkgram ile soruları ve hatırlatmaları ayırmak", "href": "/tr-eskisehir-tiyatro-kostum-needs-reply-remind-me-telegram-alinkgram"},
         {"title": "Od Ą do Ż: sprawdzanie sortowania polskich nazw ziół w osobnych ROM-ach ALink Space", "href": "/pl-lublin-katalog-ziol-sortowanie-alfabetyczne-ios-alink-space-1-1-9"},
         {"title": "Un leggio digitale per un'orchestra amatoriale: provare il blocco orizzontale su iPad con ALink Apps+", "href": "/it-cremona-spartiti-orchestra-ipad-blocco-orizzontale-alink-apps-plus-1-4-8"},

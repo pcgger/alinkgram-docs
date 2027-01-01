@@ -1,0 +1,37 @@
+---
+title: "Streaming a rehearsal recording from your home NAS at another venue with ALinkgram"
+description: "Imagine you help run rehearsals for an adult community orchestra in Bristol. At the previous rehearsal, someone sent a video of the brass section's entrance to the group's…"
+---
+
+# Streaming a rehearsal recording from your home NAS at another venue with ALinkgram
+
+> Disclosure: I'm the developer, Chao Zhang. ALinkgram is an unofficial third-party Telegram client and is not affiliated with Telegram. The following is a hypothetical example.
+
+Imagine you help run rehearsals for an adult community orchestra in Bristol. At the previous rehearsal, someone sent a video of the brass section's entrance to the group's Telegram chat, and you saved that video to your home NAS. Tonight the orchestra is rehearsing in a borrowed hall across town. The conductor asks to see the recording, but you didn't download it to your iPad before leaving. This is one situation where remote access to a NAS can be useful.
+
+## Save the recording before you need it
+
+[ALinkgram](https://alinkgram.com/#features) connects to a NAS over WebDAV or SMB and supports self-signed certificates. You can save a single message or an entire chat, or set the NAS as default storage, where items are filed by chat and month. For a rehearsal group, saving selected messages lets you keep the useful recordings without archiving every casual photo.
+
+Ask the people in a recording before saving or showing it elsewhere. If you keep several months of material, note which chat the video came from, because default storage files items by chat and month.
+
+## Connect from the other venue
+
+At home, your iPhone or iPad and the NAS can connect through the same network. In the borrowed hall, it can't rely on that local connection. ALinkgram includes built-in Tailscale, which connects back home without a separate app. Built-in Tailscale is an ALinkgram Pro feature, as is connecting multiple NAS devices.
+
+Set up and test the remote connection before the evening of the rehearsal. A short test on a different network will tell you whether you can open the file you need. Saved videos can stream straight from the NAS, playing while they load, so you don't have to wait for the whole recording to transfer before starting.
+
+## Show only the relevant part
+
+The conductor may only want the few seconds before the brass entrance. ALinkgram's video player supports changing playback speed, external subtitles and Picture in Picture. It also supports DLNA casting if the hall has a compatible display. Whether casting works in that particular room depends on the equipment there, so have the iPad itself ready as a fallback.
+
+If the video cannot be opened, check the connection rather than saving another copy of the same message. ALinkgram's support information lists the common checks: the phone and NAS should be on the same network, ALinkgram needs Local Network access, or Tailscale can be used for remote access. See the [ALinkgram support section](https://alinkgram.com/#support) for details.
+
+## Know the limits
+
+Streaming depends on the connection at the venue and on your home NAS being reachable. If the hall has unreliable internet, download important material beforehand. Tailscale also doesn't replace permission controls on the NAS itself; use an account with access only to the folders you need.
+
+ALinkgram works on iPhone and iPad. You sign in with your own Telegram account, and your chats stay in sync with the official apps.
+
+- [ALinkgram on the App Store](https://apps.apple.com/us/app/alinkgram/id6834787235)
+- [ALinkgram discussion chat](https://t.me/ALinkgram_chat)

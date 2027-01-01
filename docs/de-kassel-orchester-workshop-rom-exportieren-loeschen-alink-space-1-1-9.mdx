@@ -1,0 +1,34 @@
+---
+title: "Einen abgeschlossenen Testlauf entfernen, ohne die Arbeitsdaten zu verlieren: ALink Space 1.1.9"
+description: "Stellen Sie sich vor, Sie entwickeln in Kassel eine iOS-App, mit der ein Orchester aus erwachsenen Musikerinnen und Musikern seine Instrumente verwaltet. Für einen Workshop…"
+---
+
+# Einen abgeschlossenen Testlauf entfernen, ohne die Arbeitsdaten zu verlieren: ALink Space 1.1.9
+
+> Offenlegung: Ich bin der Entwickler, Chao Zhang. Das folgende Szenario ist ein angenommenes Beispiel.
+
+Stellen Sie sich vor, Sie entwickeln in Kassel eine iOS-App, mit der ein Orchester aus erwachsenen Musikerinnen und Musikern seine Instrumente verwaltet. Für einen Workshop haben Sie eine Übungsumgebung mit erfundenen Instrumenten und Beispielausleihen vorbereitet. Der Workshop ist vorbei, und Sie möchten diese Umgebung vom iPhone entfernen. Die ROM, in der Sie weiterhin an der App arbeiten, soll dabei unverändert bleiben.
+
+## Arbeitsumgebung und Übungsumgebung unterscheiden
+
+[ALink Space 1.1.9](https://alinkgram.com/de/space/) läuft unter iOS 15 oder neuer auf iPhone und iPad. Jede ROM besitzt einen eigenen Home-Bildschirm, eigene Apps und eigene Daten. ALink Space ist keine virtuelle Maschine; die Apps laufen nativ auf dem Gerät.
+
+Installieren Sie ALink Space mit TrollStore über die offizielle Website. Alternativ signieren Sie die IPA mit Ihrem eigenen Entwicklerkonto und installieren sie per Sideloading. Auch eine persönliche Apple-ID wird zum Signieren unterstützt. Die Gültigkeitsdauer richtet sich nach der gewählten Signierungsmethode.
+
+Benennen Sie die beiden ROMs für diesen Ablauf eindeutig, zum Beispiel „Instrumente – Arbeit“ und „Instrumente – Workshop Oktober“. Öffnen Sie vor dem Aufräumen beide ROMs und prüfen Sie jeweils einen bekannten Eintrag. Ein ähnlicher Name allein ist kein zuverlässiger Hinweis darauf, welche ROM die richtigen Daten enthält. Bei Bedarf können Sie die Symbole mit einem eigenen Icon-Paket unterscheiden; Icon-Pakete werden als ZIP-Datei importiert.
+
+## Vor dem Löschen exportieren
+
+Fragen Sie sich zuerst, ob Sie die Beispieldaten später noch einmal benötigen, etwa für einen weiteren Workshop. Wenn ja, exportieren Sie die gesamte Workshop-ROM in eine Datei. ALink Space unterstützt den Export einer ROM zur Sicherung oder zum Übertragen auf ein anderes Gerät. Ein Snapshot innerhalb der ROM ist für diesen Zweck kein Ersatz für eine separat aufbewahrte Datei, denn beim Löschen einer ROM werden deren Daten auf dem Gerät gelöscht.
+
+Speichern Sie die exportierte Datei an einem Ort, den Sie wiederfinden, und notieren Sie Datum und Inhalt. Verwenden Sie in der Übungsumgebung von Anfang an nur erfundene Daten. Dann müssen Sie vor dem Weitergeben der Sicherungsdatei keine echten Namen von Vereinsmitgliedern entfernen.
+
+## Die richtige ROM löschen und danach nachsehen
+
+Löschen Sie anschließend nur die Workshop-ROM. Öffnen Sie danach die Arbeits-ROM und kontrollieren Sie dort einige Einträge, zum Beispiel eine Geige, ein Cello und eine noch offene Ausleihe. Prüfen Sie außerdem, ob die exportierte Datei noch an dem von Ihnen gewählten Speicherort liegt. So unterscheiden Sie zwischen dem Entfernen der Testumgebung und dem Verlust einer gewünschten Sicherung.
+
+## Grenzen
+
+ALink Space bringt keine Apps mit. Sie installieren unverschlüsselte IPA-Dateien, die Sie verwenden dürfen. Nicht jede App funktioniert einwandfrei, und verschlüsselte Apps aus dem App Store lassen sich nicht ausführen.
+
+Laut Datenschutzerklärung bleiben ROMs, Apps und Daten auf dem Gerät. ALink Space sendet allerdings für die Lizenzprüfung Daten und übermittelt automatisch Ausführungsprotokolle zur Fehlersuche. Das Löschen einer ROM sollte daher nicht mit dem Löschen dieser getrennt übertragenen Informationen gleichgesetzt werden. Weitere Angaben finden Sie im [Support-Bereich von ALink Space](https://alinkgram.com/de/space/#support).
